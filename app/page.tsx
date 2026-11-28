@@ -126,13 +126,30 @@ export default function Home() {
         <div className="container">
           <p className="eyebrow eyebrow-army">Recent work</p>
           <h2 className="section-title">Sites I&apos;ve built and run.</h2>
-          <div className="cards-2">
+          <p className="section-lead">
+            Each one is built and hosted the same way your site would be: code on GitHub, deployed on Vercel, updated by me.
+          </p>
+          <div className="work-grid">
             {work.map((w) => (
               <a key={w.name} href={w.url} target="_blank" rel="noopener" className="work-card">
-                <p className="work-type">{w.type}</p>
-                <h3>{w.name}</h3>
-                <p>{w.body}</p>
-                <span className="work-link">Visit site ↗</span>
+                <div className="browser" aria-hidden="true">
+                  <div className="browser-bar">
+                    <span className="browser-dots"><i /><i /><i /></span>
+                    <span className="browser-url">{w.domain}</span>
+                  </div>
+                  <div className="browser-shot">
+                    <Image src={w.image} alt="" width={1200} height={750} sizes="(min-width: 960px) 340px, (min-width: 680px) 45vw, 92vw" />
+                  </div>
+                </div>
+                <div className="work-body">
+                  <p className="work-type">{w.type}</p>
+                  <h3>{w.name}</h3>
+                  <p>{w.body}</p>
+                  <ul className="work-tags">
+                    {w.tags.map((t) => <li key={t}>{t}</li>)}
+                  </ul>
+                  <span className="work-link">Visit {w.domain} ↗</span>
+                </div>
               </a>
             ))}
           </div>

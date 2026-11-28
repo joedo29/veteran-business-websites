@@ -71,13 +71,28 @@ export const work = [
     name: 'Corchos Hardwood Floors',
     type: 'Local service business · Auburn, WA',
     url: 'https://www.corchoshardwoodfloors.com',
+    domain: 'corchoshardwoodfloors.com',
+    image: '/images/work/corchos.jpg',
     body: 'Moved the business off a paid site builder onto a custom site. Photo portfolio, product collections and a contact form that emails the owner directly.',
+    tags: ['Business site', 'Photo gallery', 'Contact form'],
   },
   {
     name: 'Soldier to Millionaire',
     type: 'My own brand · Personal finance',
     url: 'https://soldiertomillionaire.com',
+    domain: 'soldiertomillionaire.com',
+    image: '/images/work/stm.jpg',
     body: 'My personal finance site for service members. Blog, newsletter and free calculators for military retirement, promotion points and mortgage payoff.',
+    tags: ['Blog', 'Newsletter', 'Calculators'],
+  },
+  {
+    name: 'Hẹn Hò',
+    type: 'Web app · Online community',
+    url: 'https://henho.co',
+    domain: 'henho.co',
+    image: '/images/work/henho.jpg',
+    body: 'A bilingual Vietnamese and English community for singles. Member accounts, profile photos, real-time messaging and safety tools for reporting and blocking.',
+    tags: ['Member accounts', 'Messaging', 'Bilingual'],
   },
 ]
 
