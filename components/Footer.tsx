@@ -1,0 +1,28 @@
+import Link from 'next/link'
+import Logo from './Logo'
+import { site } from '@/lib/site'
+
+export default function Footer() {
+  return (
+    <footer className="footer">
+      <div className="container footer-grid">
+        <div>
+          <Logo />
+          <p className="footer-tag">{site.tagline}</p>
+        </div>
+        <nav className="footer-links" aria-label="Footer">
+          <Link href="/#included">What&apos;s Included</Link>
+          <Link href="/#process">How It Works</Link>
+          <Link href="/about">About Joe</Link>
+          <Link href="/contact">Contact</Link>
+          <Link href="/privacy">Privacy</Link>
+          <a href={site.soldierToMillionaire} target="_blank" rel="noopener">Soldier to Millionaire ↗</a>
+        </nav>
+      </div>
+      <div className="container footer-base">
+        <span>© {new Date().getFullYear()} {site.name}. Built and run by {site.owner}.</span>
+        <span className="stencil">Mission first. People always.</span>
+      </div>
+    </footer>
+  )
+}
