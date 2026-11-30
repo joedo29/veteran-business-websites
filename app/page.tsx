@@ -125,7 +125,7 @@ export default function Home() {
       <section id="work" className="section section-cream">
         <div className="container">
           <p className="eyebrow eyebrow-army">Recent work</p>
-          <h2 className="section-title">Sites I&apos;ve built and run.</h2>
+          <h2 className="section-title">Sites I&apos;ve built.</h2>
           <p className="section-lead">
             Each one is built and hosted the same way your site would be: code on GitHub, deployed on Vercel, updated by me.
           </p>
@@ -142,7 +142,7 @@ export default function Home() {
                   </div>
                 </div>
                 <div className="work-body">
-                  {i === 0 && <span className="work-badge">★ Veteran-owned client</span>}
+                  {'badge' in w && w.badge && <span className="work-badge">{w.badge}</span>}
                   <p className="work-type">{w.type}</p>
                   <h3>{w.name}</h3>
                   <p>{w.body}</p>
