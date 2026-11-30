@@ -16,6 +16,7 @@ export const nav = [
   { href: '/#included', label: "What's Included" },
   { href: '/#process', label: 'How It Works' },
   { href: '/#work', label: 'Work' },
+  { href: '/#samples', label: 'Samples' },
   { href: '/about', label: 'About' },
   { href: '/#faq', label: 'FAQ' },
 ]
@@ -67,16 +68,6 @@ export const steps = [
 ]
 
 export const work = [
-  {
-    name: 'Olive & Valor',
-    type: 'Restaurant · Veteran-owned concept',
-    badge: '★ Sample site',
-    url: 'https://restaurant-business-rho.vercel.app/',
-    domain: 'restaurant-business-rho.vercel.app',
-    image: '/images/work/olive-valor.jpg',
-    body: 'A sample I built to show what your site could look like if you run a veteran-owned restaurant. Brand, online menu with dietary tags, a military discount program, catering info, hours and map, plus a print-ready PDF menu.',
-    tags: ['Restaurant site', 'Online menu', 'Print menu'],
-  },
   {
     name: 'Corchos Hardwood Floors',
     type: 'Local service business · Auburn, WA',

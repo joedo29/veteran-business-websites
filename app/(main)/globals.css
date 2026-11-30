@@ -126,7 +126,7 @@ h3 { font-size: 26px; margin-bottom: 8px; }
 .drawer-link:hover { color: var(--gold); }
 .drawer-cta { margin-top: 24px; }
 
-@media (min-width: 960px) {
+@media (min-width: 1080px) {
   .nav { padding: 0 28px; }
   .nav-desktop { display: flex; }
   .nav-hamburger { display: none; }
@@ -247,6 +247,9 @@ h3 { font-size: 26px; margin-bottom: 8px; }
 .work-type { font-size: 12px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--army-light) !important; margin-bottom: 8px; }
 .work-tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
 .work-tags li { font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: var(--army-dim); color: var(--army); }
+@media (min-width: 960px) { .work-grid-2 { grid-template-columns: 1fr 1fr; } }
+.sample-card .work-body p:not(.work-type) { font-size: 15px; }
+.text-link { color: var(--army-light); text-decoration: underline; text-underline-offset: 3px; }
 .work-badge { align-self: flex-start; font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; padding: 5px 10px; border-radius: 4px; background: var(--gold); color: var(--dark); margin-bottom: 12px; }
 .work-featured { border-top-color: var(--gold); }
 @media (min-width: 680px) { .work-featured { grid-column: 1 / -1; } }

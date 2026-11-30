@@ -1,6 +1,32 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { faqs, included, site, steps, work } from '@/lib/site'
+import { samples, sectors } from '@/lib/samples'
+
+const host = new URL(site.url).host
+
+const gallery = [
+  {
+    name: 'Olive & Valor',
+    sector: 'Food Service',
+    industry: 'Mediterranean restaurant',
+    city: 'Colorado Springs, CO',
+    href: 'https://restaurant-business-rho.vercel.app/',
+    domain: 'restaurant-business-rho.vercel.app',
+    image: '/images/work/olive-valor.jpg',
+    external: true,
+  },
+  ...samples.map((s) => ({
+    name: s.name,
+    sector: s.sector,
+    industry: s.industry,
+    city: s.city,
+    href: `/samples/${s.slug}`,
+    domain: `${host}/samples/${s.slug}`,
+    image: `/images/samples/${s.slug}.jpg`,
+    external: false,
+  })),
+]
 
 export default function Home() {
   return (
@@ -128,20 +154,19 @@ export default function Home() {
           <p className="section-lead">
             Each one is built and hosted the same way your site would be: code on GitHub, deployed on Vercel, updated by me.
           </p>
-          <div className="work-grid">
-            {work.map((w, i) => (
-              <a key={w.name} href={w.url} target="_blank" rel="noopener" className={`work-card${i === 0 ? ' work-featured' : ''}`}>
+          <div className="work-grid work-grid-2">
+            {work.map((w) => (
+              <a key={w.name} href={w.url} target="_blank" rel="noopener" className="work-card">
                 <div className="browser" aria-hidden="true">
                   <div className="browser-bar">
                     <span className="browser-dots"><i /><i /><i /></span>
                     <span className="browser-url">{w.domain}</span>
                   </div>
                   <div className="browser-shot">
-                    <Image src={w.image} alt="" width={1200} height={750} sizes={i === 0 ? '(min-width: 960px) 440px, (min-width: 680px) 90vw, 92vw' : '(min-width: 960px) 340px, (min-width: 680px) 45vw, 92vw'} />
+                    <Image src={w.image} alt="" width={1200} height={750} sizes="(min-width: 680px) 45vw, 92vw" />
                   </div>
                 </div>
                 <div className="work-body">
-                  {'badge' in w && w.badge && <span className="work-badge">{w.badge}</span>}
                   <p className="work-type">{w.type}</p>
                   <h3>{w.name}</h3>
                   <p>{w.body}</p>
@@ -149,6 +174,50 @@ export default function Home() {
                     {w.tags.map((t) => <li key={t}>{t}</li>)}
                   </ul>
                   <span className="work-link">Visit site ↗</span>
+                </div>
+              </a>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── SAMPLES ── */}
+      <section id="samples" className="section">
+        <div className="container">
+          <p className="eyebrow eyebrow-army">Sample sites</p>
+          <h2 className="section-title">A sample for the industries veterans run most.</h2>
+          <p className="section-lead">
+            Veterans owned 304,823 U.S. employer businesses in 2021. The most common sectors were professional services
+            ({sectors[0].firms.toLocaleString('en-US')} firms), construction ({sectors[1].firms.toLocaleString('en-US')}), health care
+            ({sectors[2].firms.toLocaleString('en-US')}) and retail ({sectors[3].firms.toLocaleString('en-US')}), according to the{' '}
+            <a href="https://www.census.gov/library/stories/2024/11/veteran-owned-businesses.html" target="_blank" rel="noopener" className="text-link">
+              U.S. Census Bureau&apos;s 2022 Annual Business Survey
+            </a>
+            . I built a sample site for each. The businesses are fictional. Yours would be built around your real business.
+          </p>
+          <div className="work-grid">
+            {gallery.map((g, i) => (
+              <a
+                key={g.name}
+                href={g.href}
+                {...(g.external ? { target: '_blank', rel: 'noopener' } : {})}
+                className={`work-card sample-card${i === 0 ? ' work-featured' : ''}`}
+              >
+                <div className="browser" aria-hidden="true">
+                  <div className="browser-bar">
+                    <span className="browser-dots"><i /><i /><i /></span>
+                    <span className="browser-url">{g.domain}</span>
+                  </div>
+                  <div className="browser-shot">
+                    <Image src={g.image} alt="" width={1200} height={750} sizes={i === 0 ? '(min-width: 960px) 440px, (min-width: 680px) 90vw, 92vw' : '(min-width: 960px) 340px, (min-width: 680px) 45vw, 92vw'} />
+                  </div>
+                </div>
+                <div className="work-body">
+                  <span className="work-badge">★ Sample site</span>
+                  <p className="work-type">{g.sector}</p>
+                  <h3>{g.name}</h3>
+                  <p>{g.industry} · {g.city}</p>
+                  <span className="work-link">View sample {g.external ? '↗' : '→'}</span>
                 </div>
               </a>
             ))}
