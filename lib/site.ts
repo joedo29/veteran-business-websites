@@ -68,6 +68,15 @@ export const steps = [
 
 export const work = [
   {
+    name: 'Olive & Valor',
+    type: 'Veteran-owned restaurant · Colorado Springs, CO',
+    url: 'https://restaurant-business-rho.vercel.app/',
+    domain: 'restaurant-business-rho.vercel.app',
+    image: '/images/work/olive-valor.jpg',
+    body: 'Brand, website and menu for a veteran-owned Mediterranean grill. Online menu with dietary tags, a military discount program, catering info, hours and map, plus a print-ready PDF menu.',
+    tags: ['Restaurant site', 'Online menu', 'Print menu'],
+  },
+  {
     name: 'Corchos Hardwood Floors',
     type: 'Local service business · Auburn, WA',
     url: 'https://www.corchoshardwoodfloors.com',
@@ -75,6 +84,15 @@ export const work = [
     image: '/images/work/corchos.jpg',
     body: 'Moved the business off a paid site builder onto a custom site. Photo portfolio, product collections and a contact form that emails the owner directly.',
     tags: ['Business site', 'Photo gallery', 'Contact form'],
+  },
+  {
+    name: 'Do Quang Sang',
+    type: 'Author & personal site',
+    url: 'https://doquangsang.vercel.app/',
+    domain: 'doquangsang.vercel.app',
+    image: '/images/work/doquangsang.jpg',
+    body: 'Moved a writer’s site off Strikingly onto a fast custom site. 65 philosophy essays carried over with their original links, plus quotes, poems and a book page.',
+    tags: ['Site migration', 'Blog', 'Vietnamese'],
   },
   {
     name: 'Soldier to Millionaire',

@@ -254,6 +254,15 @@ h3 { font-size: 26px; margin-bottom: 8px; }
 .work-type { font-size: 12px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--army-light) !important; margin-bottom: 8px; }
 .work-tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
 .work-tags li { font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: var(--army-dim); color: var(--army); }
+.work-badge { align-self: flex-start; font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; padding: 5px 10px; border-radius: 4px; background: var(--gold); color: var(--dark); margin-bottom: 12px; }
+.work-featured { border-top-color: var(--gold); }
+@media (min-width: 680px) { .work-featured { grid-column: 1 / -1; } }
+@media (min-width: 960px) {
+  .work-featured { grid-column: span 2; flex-direction: row; }
+  .work-featured .browser { flex: 0 0 58%; display: flex; flex-direction: column; }
+  .work-featured .browser-shot { flex: 1; aspect-ratio: auto; min-height: 260px; }
+  .work-featured .browser-shot img { object-position: left top; }
+}
 .work-link { margin-top: auto; padding-top: 16px; font-weight: 600; color: var(--army); overflow-wrap: anywhere; }
 
 /* About */

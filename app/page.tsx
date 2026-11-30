@@ -130,25 +130,26 @@ export default function Home() {
             Each one is built and hosted the same way your site would be: code on GitHub, deployed on Vercel, updated by me.
           </p>
           <div className="work-grid">
-            {work.map((w) => (
-              <a key={w.name} href={w.url} target="_blank" rel="noopener" className="work-card">
+            {work.map((w, i) => (
+              <a key={w.name} href={w.url} target="_blank" rel="noopener" className={`work-card${i === 0 ? ' work-featured' : ''}`}>
                 <div className="browser" aria-hidden="true">
                   <div className="browser-bar">
                     <span className="browser-dots"><i /><i /><i /></span>
                     <span className="browser-url">{w.domain}</span>
                   </div>
                   <div className="browser-shot">
-                    <Image src={w.image} alt="" width={1200} height={750} sizes="(min-width: 960px) 340px, (min-width: 680px) 45vw, 92vw" />
+                    <Image src={w.image} alt="" width={1200} height={750} sizes={i === 0 ? '(min-width: 960px) 440px, (min-width: 680px) 90vw, 92vw' : '(min-width: 960px) 340px, (min-width: 680px) 45vw, 92vw'} />
                   </div>
                 </div>
                 <div className="work-body">
+                  {i === 0 && <span className="work-badge">★ Veteran-owned client</span>}
                   <p className="work-type">{w.type}</p>
                   <h3>{w.name}</h3>
                   <p>{w.body}</p>
                   <ul className="work-tags">
                     {w.tags.map((t) => <li key={t}>{t}</li>)}
                   </ul>
-                  <span className="work-link">Visit {w.domain} ↗</span>
+                  <span className="work-link">Visit site ↗</span>
                 </div>
               </a>
             ))}
