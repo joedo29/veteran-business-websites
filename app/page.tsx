@@ -45,7 +45,6 @@ export default function Home() {
             <Link href="/contact" className="btn btn-army btn-block">Enlist Your Business</Link>
           </div>
         </div>
-        <div className="chevrons" aria-hidden="true" />
       </section>
 
       {/* ── PROBLEM ── */}

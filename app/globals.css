@@ -139,7 +139,7 @@ h3 { font-size: 26px; margin-bottom: 8px; }
     radial-gradient(ellipse at 85% 10%, rgba(61,100,41,0.55), transparent 55%),
     linear-gradient(180deg, var(--dark) 0%, var(--dark-2) 100%);
   color: #fff;
-  padding: 48px 0 88px;
+  padding: 48px 0 64px;
   overflow: hidden;
 }
 .hero::before {
@@ -152,13 +152,6 @@ h3 { font-size: 26px; margin-bottom: 8px; }
 .hero-proof { list-style: none; display: flex; flex-wrap: wrap; gap: 10px 20px; margin-top: 28px; font-size: 14px; color: rgba(255,255,255,0.7); }
 .hero-proof span { color: var(--gold); margin-right: 4px; }
 
-/* rank chevrons divider */
-.chevrons {
-  position: absolute; left: 0; right: 0; bottom: 0; height: 28px;
-  background:
-    linear-gradient(135deg, var(--bg) 25%, transparent 25%) -14px 0 / 28px 28px,
-    linear-gradient(225deg, var(--bg) 25%, transparent 25%) -14px 0 / 28px 28px;
-}
 
 /* Dog tag pricing card */
 .dogtag {
@@ -183,7 +176,7 @@ h3 { font-size: 26px; margin-bottom: 8px; }
   .hero-actions { flex-direction: row; }
 }
 @media (min-width: 900px) {
-  .hero { padding: 88px 0 120px; }
+  .hero { padding: 88px 0 96px; }
   .hero-grid { grid-template-columns: 1.3fr 1fr; align-items: center; gap: 56px; }
   .dogtag { transform: rotate(2deg); }
 }
