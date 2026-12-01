@@ -10,11 +10,17 @@ Deployed on Vercel from `main`.
 - Two route groups with separate root layouts: `app/(main)` is the marketing site (header, footer,
   `globals.css`); `app/(samples)` holds the fictional sample sites at `/samples/<slug>` with their own
   `samples.css` and fonts. Navigating between the two groups does a full page load; that is expected.
-- Sample sites: one template (`app/(samples)/samples/[slug]/page.tsx`), data in `lib/samples.ts`
-  (copy, colors, fonts, hero variant). Every sample shows a "Sample site / fictional business" banner,
-  is `noindex`, has no JSON-LD, uses 555-01xx phone numbers, and its form sends nothing. Keep it that way.
+- Sample sites: each of the 10 samples is its own small site in `app/(samples)/samples/<slug>/` with its
+  own `layout.tsx` (header, nav, footer), `site.module.css`, page count (1 to 6 pages) and information
+  architecture. Do not merge them back into a shared template; the point is that they look unrelated.
+  Shared pieces live in `components/samples/` only: `SampleBanner` (required at the top of every sample),
+  `SampleForm` (never sends anything) and `NavLinks` (active-page marking). Fonts for all samples are
+  declared in `app/(samples)/layout.tsx`. `lib/samples.ts` only holds gallery card data and page lists;
+  keep `pages` in sync when adding or removing a sample page.
+  Every sample is `noindex`, has no JSON-LD, uses 555-01xx phone numbers, and says it is fictional.
   Photos are public domain / CC0 from Openverse, in `public/images/samples/photos/`, credited in
-  `public/images/samples/photos/CREDITS.md`. Card screenshots live in `public/images/samples/<slug>.jpg`.
+  `public/images/samples/photos/CREDITS.md`. Card screenshots live in `public/images/samples/<slug>.jpg`
+  (1200x750, desktop home page with the sample banner hidden).
 - Work section = real projects only. Samples section = sample sites, always badged "Sample site".
 - Palette and fonts match soldiertomillionaire.com (army `#2D4A1E`, gold `#C9A84C`, Bebas Neue + DM Sans).
 - Mobile first. Check every change at phone width (390px) with no horizontal scroll.

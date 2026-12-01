@@ -249,6 +249,8 @@ h3 { font-size: 26px; margin-bottom: 8px; }
 .work-tags li { font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: var(--army-dim); color: var(--army); }
 @media (min-width: 960px) { .work-grid-2 { grid-template-columns: 1fr 1fr; } }
 .sample-card .work-body p:not(.work-type) { font-size: 15px; }
+.sample-card .work-body p.sample-pages { font-size: 13px; color: var(--muted); margin-top: 6px; }
+.sample-pages b { color: var(--army); }
 .text-link { color: var(--army-light); text-decoration: underline; text-underline-offset: 3px; }
 .work-badge { align-self: flex-start; font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; padding: 5px 10px; border-radius: 4px; background: var(--gold); color: var(--dark); margin-bottom: 12px; }
 .work-featured { border-top-color: var(--gold); }

@@ -15,6 +15,7 @@ const gallery = [
     domain: 'restaurant-business-rho.vercel.app',
     image: '/images/work/olive-valor.jpg',
     external: true,
+    pages: ['Home', 'Menu', 'Print menu'],
   },
   ...samples.map((s) => ({
     name: s.name,
@@ -25,6 +26,7 @@ const gallery = [
     domain: `${host}/samples/${s.slug}`,
     image: `/images/samples/${s.slug}.jpg`,
     external: false,
+    pages: s.pages,
   })),
 ]
 
@@ -217,6 +219,10 @@ export default function Home() {
                   <p className="work-type">{g.sector}</p>
                   <h3>{g.name}</h3>
                   <p>{g.industry} · {g.city}</p>
+                  <p className="sample-pages">
+                    <b>{g.pages.length === 1 ? 'Single page' : `${g.pages.length} pages`}</b>
+                    {g.pages.length > 1 && <> · {g.pages.join(' · ')}</>}
+                  </p>
                   <span className="work-link">View sample {g.external ? '↗' : '→'}</span>
                 </div>
               </a>
