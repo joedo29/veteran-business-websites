@@ -1,6 +1,7 @@
-# Daily 1% improvement backlog
+# Weekly improvement backlog
 
-Goal: make dogtagsites.com a little better every day. One small, shippable improvement per run.
+Goal: make dogtagsites.com a little better every week. One small, shippable improvement per run
+(runs Mondays 3:17 AM Central; Joe switched from daily to weekly on 2026-12-02).
 Benchmark: the first Google result for "website design near me" (a Colorado Springs agency,
 reviewed 2026-12-02). Our edge over them: $50/month with no upfront fee vs. their $1,850+ one-time
 price, and a focus on veteran-owned businesses.
@@ -43,8 +44,6 @@ price, and a focus on veteran-owned businesses.
 
 ## Needs Joe (blocked until he answers)
 
-- [ ] **Business phone number** for click-to-call buttons (a free Google Voice number works). The
-      top competitor shows its phone number in five places; we show none.
 - [ ] **Free mockup offer?** The competitor's main hook is "free custom mockup, pay only if you
       approve." Decide if you want an equivalent, e.g. "free homepage preview before your first
       payment."
@@ -66,6 +65,9 @@ price, and a focus on veteran-owned businesses.
 - [x] 2026-12-02 FAQPage structured data so search engines and AI answers can read the FAQ.
 - [x] 2026-12-02 Contact form "What do you need?" choice (new website / replace / refresh / not sure);
       the answer is added to the email subject so requests arrive pre-sorted.
+- [x] 2026-12-02 Phone number (425) 449-3635 with tap-to-call: header, mobile menu, hero, closing
+      call-to-action, contact page, footer and structured data.
+
 
 ## Log
 
@@ -73,3 +75,4 @@ price, and a focus on veteran-owned businesses.
   FAQs and FAQ structured data. Created this backlog.
 - 2026-12-02 (daily run, test): Replaced the "Current website" question with "What do you need?" and
   put the answer in the email subject line, so Joe can see the type of job before opening the email.
+- 2026-12-02: Joe provided his phone number; added call/text links site-wide. Schedule changed to weekly.

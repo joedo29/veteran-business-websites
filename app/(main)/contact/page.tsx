@@ -28,6 +28,9 @@ export default function Contact() {
               <li>I build the site and send you a private preview link.</li>
               <li>You approve, we launch, and billing starts at ${site.price}/mo.</li>
             </ol>
+            <p className="brief-call">
+              Prefer to talk? Call or text <a href={site.phoneHref}>{site.phone}</a>
+            </p>
           </aside>
         </div>
       </section>

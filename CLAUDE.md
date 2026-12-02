@@ -32,5 +32,5 @@ Deployed on Vercel from `main`.
   no unsupported claims, no decorative em dashes. Joe enlisted in the U.S. Army in January 2026;
   describe him as a soldier, never as a veteran.
 - `git add` specific files, never `-A`. Push to `origin main` after every commit.
-- Ongoing improvements: `docs/improvement-backlog.md` holds the prioritized daily "1% better" list, the
+- Ongoing improvements: `docs/improvement-backlog.md` holds the prioritized weekly improvement list, the
   items blocked on Joe, and a log. Follow its rules when picking up an improvement.

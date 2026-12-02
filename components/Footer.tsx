@@ -9,6 +9,7 @@ export default function Footer() {
         <div>
           <Logo />
           <p className="footer-tag">{site.tagline}</p>
+          <p className="footer-phone">Call or text <a href={site.phoneHref}>{site.phone}</a></p>
         </div>
         <nav className="footer-links" aria-label="Footer">
           <Link href="/#included">What&apos;s Included</Link>

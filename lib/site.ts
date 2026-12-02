@@ -19,6 +19,9 @@ export const site = {
   short: 'Dogtag',
   url: siteUrl(process.env.NEXT_PUBLIC_SITE_URL),
   owner: 'Joe Do',
+  phone: '(425) 449-3635',
+  phoneHref: 'tel:+14254493635',
+  smsHref: 'sms:+14254493635',
   price: 50,
   tagline: 'Websites for veteran-owned businesses. Built, hosted and maintained for $50 a month.',
   description:

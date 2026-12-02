@@ -30,6 +30,9 @@ export default function Home() {
               <Link href="/contact" className="btn btn-gold">Request Your Website</Link>
               <Link href="/#included" className="btn btn-ghost">See What&apos;s Included</Link>
             </div>
+            <p className="hero-call">
+              Prefer to talk? Call or text <a href={site.phoneHref}>{site.phone}</a>
+            </p>
             <ul className="hero-proof">
               <li><span>★</span> Built by a U.S. Army soldier</li>
               <li><span>★</span> Software engineer by trade</li>
@@ -215,7 +218,10 @@ export default function Home() {
         <div className="container cta-inner">
           <h2 className="display">Ready to get your business online?</h2>
           <p>Tell me about your business. I&apos;ll reply within 2 business days to set up a 20-minute briefing call.</p>
-          <Link href="/contact" className="btn btn-gold">Request Your Website</Link>
+          <div className="cta-actions">
+            <Link href="/contact" className="btn btn-gold">Request Your Website</Link>
+            <a href={site.phoneHref} className="btn btn-ghost">Call {site.phone}</a>
+          </div>
         </div>
       </section>
     </>

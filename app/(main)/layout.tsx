@@ -34,6 +34,7 @@ const jsonLd = {
   '@type': 'ProfessionalService',
   name: site.name,
   url: site.url,
+  telephone: '+1-425-449-3635',
   description: site.description,
   founder: { '@type': 'Person', name: site.owner },
   offers: { '@type': 'Offer', price: site.price, priceCurrency: 'USD', description: 'Website design, hosting and maintenance, billed monthly' },
