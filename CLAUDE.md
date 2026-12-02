@@ -15,8 +15,8 @@ Deployed on Vercel from `main`.
   architecture. Do not merge them back into a shared template; the point is that they look unrelated.
   Shared pieces live in `components/samples/` only: `SampleBanner` (required at the top of every sample),
   `SampleForm` (never sends anything) and `NavLinks` (active-page marking). Fonts for all samples are
-  declared in `app/(samples)/layout.tsx`. `lib/samples.ts` holds sample card data and page lists (fed into `lib/portfolio.ts`);
-  keep `pages` in sync when adding or removing a sample page.
+  declared in `app/(samples)/layout.tsx`. `lib/samples.ts` lists each sample's slug and pages for reference;
+  homepage card copy (name, category, location, description, order) lives in `lib/portfolio.ts`.
   Every sample is `noindex`, has no JSON-LD, uses 555-01xx phone numbers, and says it is fictional.
   Photos are public domain / CC0 from Openverse, in `public/images/samples/photos/`, credited in
   `public/images/samples/photos/CREDITS.md`. Card screenshots live in `public/images/samples/<slug>.jpg`

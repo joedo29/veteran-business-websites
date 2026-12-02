@@ -38,15 +38,9 @@ export default function Portfolio() {
               </div>
             </div>
             <div className="work-body">
-              <p className="work-type">{p.category}</p>
+              <p className="work-type">{p.category}{p.location && <> · {p.location}</>}</p>
               <h3>{p.name}</h3>
               <p>{p.desc}</p>
-              {p.pages && (
-                <p className="work-pages">
-                  <b>{p.pages.length === 1 ? 'Single page' : `${p.pages.length} pages`}</b>
-                  {p.pages.length > 1 && <> · {p.pages.join(' · ')}</>}
-                </p>
-              )}
               <span className="work-link">Visit site ↗<span className="sr-only"> (opens in a new tab)</span></span>
             </div>
           </a>
