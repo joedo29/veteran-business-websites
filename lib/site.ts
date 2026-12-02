@@ -16,7 +16,6 @@ export const nav = [
   { href: '/#included', label: "What's Included" },
   { href: '/#process', label: 'How It Works' },
   { href: '/#work', label: 'Work' },
-  { href: '/#samples', label: 'Samples' },
   { href: '/about', label: 'About' },
   { href: '/#faq', label: 'FAQ' },
 ]
@@ -64,45 +63,6 @@ export const steps = [
   {
     title: 'Maintain',
     body: 'Every month after launch I keep the site online and make your updates. Your job is running the business.',
-  },
-]
-
-export const work = [
-  {
-    name: 'Corchos Hardwood Floors',
-    type: 'Local service business · Auburn, WA',
-    url: 'https://www.corchoshardwoodfloors.com',
-    domain: 'corchoshardwoodfloors.com',
-    image: '/images/work/corchos.jpg',
-    body: 'Moved the business off a paid site builder onto a custom site. Photo portfolio, product collections and a contact form that emails the owner directly.',
-    tags: ['Business site', 'Photo gallery', 'Contact form'],
-  },
-  {
-    name: 'Do Quang Sang',
-    type: 'Author & personal site',
-    url: 'https://doquangsang.vercel.app/',
-    domain: 'doquangsang.vercel.app',
-    image: '/images/work/doquangsang.jpg',
-    body: 'Moved a writer’s site off Strikingly onto a fast custom site. 65 philosophy essays carried over with their original links, plus quotes, poems and a book page.',
-    tags: ['Site migration', 'Blog', 'Vietnamese'],
-  },
-  {
-    name: 'Soldier to Millionaire',
-    type: 'My own brand · Personal finance',
-    url: 'https://soldiertomillionaire.com',
-    domain: 'soldiertomillionaire.com',
-    image: '/images/work/stm.jpg',
-    body: 'My personal finance site for service members. Blog, newsletter and free calculators for military retirement, promotion points and mortgage payoff.',
-    tags: ['Blog', 'Newsletter', 'Calculators'],
-  },
-  {
-    name: 'Hẹn Hò',
-    type: 'Web app · Online community',
-    url: 'https://henho.co',
-    domain: 'henho.co',
-    image: '/images/work/henho.jpg',
-    body: 'A bilingual Vietnamese and English community for singles. Member accounts, profile photos, real-time messaging and safety tools for reporting and blocking.',
-    tags: ['Member accounts', 'Messaging', 'Bilingual'],
   },
 ]
 

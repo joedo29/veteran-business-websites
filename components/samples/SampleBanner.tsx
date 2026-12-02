@@ -9,7 +9,7 @@ export default function SampleBanner({ name }: { name: string }) {
         <strong>Sample site.</strong> {name} is a fictional business, built by {site.name} to show what your site could look like.
       </span>
       <span className="sample-banner-links">
-        <Link href="/#samples">All samples</Link>
+        <Link href="/#work">More sites</Link>
         <Link href="/contact">Get a site like this for ${site.price}/mo →</Link>
       </span>
     </div>

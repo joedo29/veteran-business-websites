@@ -15,13 +15,16 @@ Deployed on Vercel from `main`.
   architecture. Do not merge them back into a shared template; the point is that they look unrelated.
   Shared pieces live in `components/samples/` only: `SampleBanner` (required at the top of every sample),
   `SampleForm` (never sends anything) and `NavLinks` (active-page marking). Fonts for all samples are
-  declared in `app/(samples)/layout.tsx`. `lib/samples.ts` only holds gallery card data and page lists;
+  declared in `app/(samples)/layout.tsx`. `lib/samples.ts` holds sample card data and page lists (fed into `lib/portfolio.ts`);
   keep `pages` in sync when adding or removing a sample page.
   Every sample is `noindex`, has no JSON-LD, uses 555-01xx phone numbers, and says it is fictional.
   Photos are public domain / CC0 from Openverse, in `public/images/samples/photos/`, credited in
   `public/images/samples/photos/CREDITS.md`. Card screenshots live in `public/images/samples/<slug>.jpg`
   (1200x750, desktop home page with the sample banner hidden).
-- Work section = real projects only. Samples section = sample sites, always badged "Sample site".
+- Homepage `#work` ("Sites I've built") shows real projects and sample sites together in one grid, data in
+  `lib/portfolio.ts`, rendered by `components/Portfolio.tsx` with category filters. No "Sample site" badge on
+  the cards (owner's decision); every card opens in a new tab. The "fictional business" banner stays at the
+  top of every sample site itself. Never describe the samples as clients or add reviews/results for them.
 - Palette and fonts match soldiertomillionaire.com (army `#2D4A1E`, gold `#C9A84C`, Bebas Neue + DM Sans).
 - Mobile first. Check every change at phone width (390px) with no horizontal scroll.
 - Copy rules (same as soldiertomillionaire.com): no negative parallelism ("not just X, it's Y"),
