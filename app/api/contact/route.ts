@@ -18,7 +18,7 @@ export async function POST(req: NextRequest) {
   const email = field(body?.email, 200).toLowerCase()
   const phone = field(body?.phone, 50)
   const connection = field(body?.connection, 100)
-  const current = field(body?.current, 100)
+  const need = field(body?.need, 100)
   const message = field(body?.message, 5000)
 
   // Honeypot: real visitors never fill this in. Pretend success so bots move on.
@@ -47,7 +47,7 @@ export async function POST(req: NextRequest) {
     from,
     to,
     replyTo: email,
-    subject: `New website request: ${business}`,
+    subject: `New website request: ${business}${need ? ` (${need})` : ''}`,
     html: `
       <div style="font-family:Helvetica,Arial,sans-serif;font-size:15px;line-height:1.6;color:#222;">
         ${row('Name', name)}
@@ -55,7 +55,7 @@ export async function POST(req: NextRequest) {
         ${row('Email', email)}
         ${row('Phone', phone)}
         ${row('Military connection', connection)}
-        ${row('Current website', current)}
+        ${row('What they need', need)}
         <hr style="border:none;border-top:1px solid #ddd;margin:16px 0;" />
         <p>${esc(message)}</p>
       </div>`,

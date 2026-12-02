@@ -57,12 +57,13 @@ export default function ContactForm() {
           </select>
         </label>
         <label>
-          Current website
-          <select name="current" defaultValue="">
+          What do you need?
+          <select name="need" defaultValue="">
             <option value="" disabled>Select one</option>
-            <option>I don&apos;t have one</option>
-            <option>I have one I want replaced</option>
-            <option>Not sure</option>
+            <option>A new website (I don&apos;t have one)</option>
+            <option>Replace my current website</option>
+            <option>Refresh my current website</option>
+            <option>Not sure yet</option>
           </select>
         </label>
       </div>

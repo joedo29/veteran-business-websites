@@ -20,8 +20,6 @@ price, and a focus on veteran-owned businesses.
 
 ## Up next (Claude can do these)
 
-- [ ] Contact form: add a "What do you need?" choice (new website / replace my current site /
-      redesign) so requests arrive pre-sorted.
 - [ ] Hero trust strip: replace "Month to month" with three short facts visitors scan first:
       no setup fee, month to month, your domain stays yours.
 - [ ] Mobile sticky call-to-action bar on the homepage ("Request your website"), hidden on desktop.
@@ -66,8 +64,12 @@ price, and a focus on veteran-owned businesses.
 - [x] 2026-12-02 Four new buyer FAQs (agency cost, hosting, keeping Google rankings on a rebuild,
       timeline).
 - [x] 2026-12-02 FAQPage structured data so search engines and AI answers can read the FAQ.
+- [x] 2026-12-02 Contact form "What do you need?" choice (new website / replace / refresh / not sure);
+      the answer is added to the email subject so requests arrive pre-sorted.
 
 ## Log
 
 - 2026-12-02: Reviewed the top "website design near me" result. Added the comparison section, four
   FAQs and FAQ structured data. Created this backlog.
+- 2026-12-02 (daily run, test): Replaced the "Current website" question with "What do you need?" and
+  put the answer in the email subject line, so Joe can see the type of job before opening the email.
