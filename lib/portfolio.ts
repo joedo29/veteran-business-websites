@@ -21,6 +21,14 @@ const sample = (slug: string) => ({ href: `/samples/${slug}`, domain: `${host}/s
 
 export const portfolio: PortfolioItem[] = [
   {
+    name: 'Soldier to Millionaire',
+    category: 'Personal & Community',
+    desc: 'My personal finance site for service members, with a blog, newsletter and free military money calculators.',
+    href: 'https://soldiertomillionaire.com',
+    domain: 'soldiertomillionaire.com',
+    image: '/images/work/stm.jpg',
+  },
+  {
     name: 'Olive & Valor',
     category: 'Retail & Food',
     location: 'Colorado Springs, CO',
@@ -73,14 +81,6 @@ export const portfolio: PortfolioItem[] = [
     location: 'Huntsville, AL',
     desc: 'A managed IT and cybersecurity firm with a CMMC readiness self-check and per-user pricing plans.',
     ...sample('it-services'),
-  },
-  {
-    name: 'Soldier to Millionaire',
-    category: 'Personal & Community',
-    desc: 'My personal finance site for service members, with a blog, newsletter and free military money calculators.',
-    href: 'https://soldiertomillionaire.com',
-    domain: 'soldiertomillionaire.com',
-    image: '/images/work/stm.jpg',
   },
   {
     name: 'Steadfast Builders',
