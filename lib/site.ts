@@ -1,9 +1,8 @@
-// Brand name and domain are placeholders until a domain is purchased.
-// Change them here and everything on the site follows.
+// Brand: Dogtag Sites (dogtagsites.com). Change the name or URL here and the whole site follows.
 export const site = {
-  name: 'Squared Away Sites',
-  short: 'Squared Away',
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://squaredawaysites.com',
+  name: 'Dogtag Sites',
+  short: 'Dogtag',
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://dogtagsites.com',
   owner: 'Joe Do',
   price: 50,
   tagline: 'Websites for veteran-owned businesses. Built, hosted and maintained for $50 a month.',

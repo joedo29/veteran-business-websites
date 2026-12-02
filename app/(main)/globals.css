@@ -96,9 +96,10 @@ h3 { font-size: 26px; margin-bottom: 8px; }
   border-bottom: 2px solid var(--army);
 }
 .logo { display: inline-flex; align-items: center; gap: 10px; }
-.logo-mark { width: 34px; height: 34px; flex: none; }
-.logo-text { font-family: var(--font-display), var(--font-viet), Impact, sans-serif; font-size: 24px; letter-spacing: 1px; color: #fff; line-height: 1; }
-.logo-text span { color: var(--gold); }
+.logo-mark { width: 46px; height: 39px; flex: none; }
+.logo-text { font-family: var(--font-mono), ui-monospace, monospace; font-weight: 800; font-size: 19px; letter-spacing: 1px; color: #fff; line-height: 1; white-space: nowrap; }
+.logo-text span { color: var(--gold); font-weight: 700; margin-left: 6px; }
+@media (max-width: 380px) { .logo-text { font-size: 17px; } .logo-mark { width: 40px; height: 34px; } }
 
 .nav-desktop { display: none; align-items: center; gap: 2px; }
 .nav-link { padding: 8px 12px; border-radius: 6px; font-size: 14px; font-weight: 500; color: rgba(255,255,255,0.7); transition: all 0.15s; }

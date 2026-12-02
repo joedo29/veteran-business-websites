@@ -1,11 +1,12 @@
-# Squared Away Sites (working name)
+# Dogtag Sites (dogtagsites.com)
 
 Next.js 15 App Router + TypeScript. Marketing site for Joe Do's website service for
 veteran-owned businesses: design, build, hosting and maintenance for a flat $50/month.
 Deployed on Vercel from `main`.
 
 - Brand name, price, URL, feature list, process steps, portfolio and FAQ all live in `lib/site.ts`.
-  The brand name and domain are placeholders until a domain is purchased.
+  Logo: concept B "stamped tag" (`components/Logo.tsx`, favicon `app/icon.svg`, share image
+  `app/opengraph-image.png`, brand PNGs in `public/brand/`). Wordmark font is JetBrains Mono (`--font-mono`).
 - Routes: `/`, `/about`, `/contact`, `/privacy`. Contact form posts to `app/api/contact/route.ts` (Resend).
 - Two route groups with separate root layouts: `app/(main)` is the marketing site (header, footer,
   `globals.css`); `app/(samples)` holds the fictional sample sites at `/samples/<slug>` with their own

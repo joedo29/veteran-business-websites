@@ -14,4 +14,4 @@
 
 ## 3. Contact form email (Resend)
 1. Add the domain in Resend → Domains and add its DKIM/SPF records at the registrar.
-2. Set `RESEND_FROM_EMAIL="Squared Away Sites <website@yourdomain.com>"`.
+2. Set `RESEND_FROM_EMAIL="Dogtag Sites <website@dogtagsites.com>"`.
