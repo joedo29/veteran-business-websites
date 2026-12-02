@@ -1,7 +1,14 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { faqs, included, site, steps } from '@/lib/site'
+import { comparison, faqs, included, site, steps } from '@/lib/site'
 import Portfolio from '@/components/Portfolio'
+
+// FAQ structured data so search engines (and AI answers) can read the questions directly.
+const faqJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+}
 
 export default function Home() {
   return (
@@ -102,6 +109,34 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ── COMPARE ── */}
+      <section id="compare" className="section">
+        <div className="container">
+          <p className="eyebrow eyebrow-army">Compare your options</p>
+          <h2 className="section-title">Three ways to get a website.</h2>
+          <p className="section-lead">Most owners weigh doing it themselves, hiring an agency, or a monthly service. Here is how they stack up.</p>
+          <div className="compare-wrap">
+            <table className="compare">
+              <thead>
+                <tr>
+                  <th scope="col"><span className="sr-only">Feature</span></th>
+                  {comparison.columns.map((c, i) => <th key={c} scope="col" className={i === 0 ? 'us' : undefined}>{c}</th>)}
+                </tr>
+              </thead>
+              <tbody>
+                {comparison.rows.map(([label, ...cells]) => (
+                  <tr key={label}>
+                    <th scope="row">{label}</th>
+                    {cells.map((c, i) => <td key={i} data-label={comparison.columns[i]} className={i === 0 ? 'us' : undefined}>{c}</td>)}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="compare-note">{comparison.note}</p>
+        </div>
+      </section>
+
       {/* ── PROCESS ── */}
       <section id="process" className="section">
         <div className="container">
@@ -171,6 +206,7 @@ export default function Home() {
               </details>
             ))}
           </div>
+          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
         </div>
       </section>
 

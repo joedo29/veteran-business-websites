@@ -250,6 +250,28 @@ h3 { font-size: 26px; margin-bottom: 8px; }
 .work-tags li { font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: var(--army-dim); color: var(--army); }
 @media (min-width: 960px) { .work-grid-2 { grid-template-columns: 1fr 1fr; } }
 .sample-card .work-body p:not(.work-type) { font-size: 15px; }
+/* Compare */
+.compare-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); background: #fff; }
+.compare { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 15px; }
+.compare th, .compare td { padding: 14px 16px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); }
+.compare tbody tr:last-child th, .compare tbody tr:last-child td { border-bottom: 0; }
+.compare thead th { font-family: var(--font-display), Impact, sans-serif; font-weight: 400; font-size: 20px; letter-spacing: 0.5px; color: var(--dark); background: var(--cream); }
+.compare tbody th { font-weight: 600; color: var(--dark); width: 20%; }
+.compare td { color: var(--text-light); }
+.compare .us { background: rgba(45,74,30,0.07); color: var(--dark); font-weight: 600; }
+.compare thead .us { background: var(--army); color: #fff; }
+.compare-note { font-size: 13px; color: var(--muted); margin-top: 12px; }
+@media (max-width: 699px) {
+  .compare-wrap { overflow: visible; border: 0; background: transparent; }
+  .compare, .compare tbody, .compare tr, .compare th, .compare td { display: block; min-width: 0; width: auto; }
+  .compare thead { display: none; }
+  .compare tr { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); margin-bottom: 12px; overflow: hidden; }
+  .compare tbody th { width: auto; background: var(--cream); font-family: var(--font-display), Impact, sans-serif; font-weight: 400; font-size: 20px; letter-spacing: 0.5px; padding: 10px 14px; }
+  .compare td { display: grid; grid-template-columns: 112px 1fr; gap: 10px; padding: 10px 14px; border-bottom: 1px solid var(--border); }
+  .compare td::before { content: attr(data-label); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; color: var(--muted); padding-top: 2px; }
+  .compare td.us::before { color: var(--army); }
+  .compare tbody tr td:last-child { border-bottom: 0; }
+}
 /* Work filter */
 .filters { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 8px; scrollbar-width: thin; }
 .filters button {

@@ -80,6 +80,20 @@ export const steps = [
   },
 ]
 
+export const comparison = {
+  columns: ['Dogtag Sites', 'DIY site builder', 'Typical agency'],
+  rows: [
+    ['Upfront cost', '$0', '$0', 'A one-time build fee, often in the thousands'],
+    ['Monthly cost', '$50, everything included', 'A plan fee, plus your time', 'Hosting and update fees vary'],
+    ['Who builds it', 'Me, a software engineer', 'You', 'The agency team'],
+    ['Changes and updates', 'Text or email me, included', 'You make them', 'Often billed per change'],
+    ['Hosting and SSL', 'Included', 'Included in the plan', 'Varies'],
+    ['Your domain', 'Registered in your name', 'Yours', 'Check the contract'],
+    ['If you leave', 'Keep your domain and get your site files', 'Rebuild somewhere else', 'Check the contract'],
+  ],
+  note: 'General comparison. Builder plans and agency contracts vary, so read the terms before you sign anything.',
+}
+
 export const faqs = [
   {
     q: 'Who is this for?',
@@ -100,6 +114,22 @@ export const faqs = [
   {
     q: 'What if I need more than 5 pages or an online store?',
     a: 'Tell me what you need on the briefing call. Larger sites, online booking and online stores are quoted separately so the $50 plan stays simple.',
+  },
+  {
+    q: 'How does $50 a month compare to hiring an agency?',
+    a: 'Many local agencies charge a one-time build fee in the thousands, then bill separately for hosting and changes. Here there is no upfront fee. $50 a month is $600 a year, and it covers the build, hosting and your monthly updates.',
+  },
+  {
+    q: 'Is hosting included?',
+    a: 'Yes. Hosting on Vercel, the SSL certificate (the padlock in the browser) and security updates are all part of the $50.',
+  },
+  {
+    q: 'I already have a website. Will I lose my Google rankings if you rebuild it?',
+    a: 'I keep your existing page addresses where possible and set up redirects for any that change, so links and search results keep working. I did this when I moved Corchos Hardwood Floors off its old site builder.',
+  },
+  {
+    q: 'How long does it take?',
+    a: 'It depends on how quickly I get your photos and details. You review the site on a private preview link first, and it goes live only after you approve it.',
   },
   {
     q: 'Can I edit the site myself?',
