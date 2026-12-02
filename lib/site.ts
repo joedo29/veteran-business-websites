@@ -1,8 +1,23 @@
 // Brand: Dogtag Sites (dogtagsites.com). Change the name or URL here and the whole site follows.
+const DEFAULT_URL = 'https://dogtagsites.com'
+
+// Accepts "dogtagsites.com", "www.dogtagsites.com/", "https://dogtagsites.com" or nothing, and always
+// returns a full https URL without a trailing slash. A bad value falls back to the default instead of
+// failing the build (new URL() throws on a value with no protocol).
+function siteUrl(raw: string | undefined) {
+  const value = raw?.trim()
+  if (!value) return DEFAULT_URL
+  try {
+    return new URL(/^https?:\/\//i.test(value) ? value : `https://${value}`).origin
+  } catch {
+    return DEFAULT_URL
+  }
+}
+
 export const site = {
   name: 'Dogtag Sites',
   short: 'Dogtag',
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://dogtagsites.com',
+  url: siteUrl(process.env.NEXT_PUBLIC_SITE_URL),
   owner: 'Joe Do',
   price: 50,
   tagline: 'Websites for veteran-owned businesses. Built, hosted and maintained for $50 a month.',
