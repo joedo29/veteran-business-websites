@@ -188,11 +188,9 @@ h3 { font-size: 26px; margin-bottom: 8px; }
 .section-dark { background: var(--dark); color: #fff; }
 .camo {
   background-color: var(--dark);
-  background-image:
-    radial-gradient(circle at 20% 30%, rgba(61,100,41,0.22) 0 80px, transparent 81px),
-    radial-gradient(circle at 75% 20%, rgba(45,74,30,0.28) 0 110px, transparent 111px),
-    radial-gradient(circle at 60% 80%, rgba(34,40,27,0.9) 0 90px, transparent 91px),
-    radial-gradient(circle at 10% 85%, rgba(61,100,41,0.18) 0 70px, transparent 71px);
+  /* Seamless tile: bubbles that cross an edge are repeated on the opposite edge so the
+     pattern joins up when it repeats (no sliced, flat-edged circles). */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='420' viewBox='0 0 520 420'%3E%3Ccircle cx='104' cy='126' r='80' fill='rgb(61,100,41)' fill-opacity='0.22'/%3E%3Ccircle cx='390' cy='84' r='110' fill='rgb(45,74,30)' fill-opacity='0.28'/%3E%3Ccircle cx='390' cy='504' r='110' fill='rgb(45,74,30)' fill-opacity='0.28'/%3E%3Ccircle cx='312' cy='-84' r='90' fill='rgb(34,40,27)' fill-opacity='0.9'/%3E%3Ccircle cx='312' cy='336' r='90' fill='rgb(34,40,27)' fill-opacity='0.9'/%3E%3Ccircle cx='52' cy='-63' r='70' fill='rgb(61,100,41)' fill-opacity='0.18'/%3E%3Ccircle cx='52' cy='357' r='70' fill='rgb(61,100,41)' fill-opacity='0.18'/%3E%3Ccircle cx='572' cy='-63' r='70' fill='rgb(61,100,41)' fill-opacity='0.18'/%3E%3Ccircle cx='572' cy='357' r='70' fill='rgb(61,100,41)' fill-opacity='0.18'/%3E%3C/svg%3E");
   background-size: 520px 420px;
 }
 @media (min-width: 900px) { .section { padding: 96px 0; } }
