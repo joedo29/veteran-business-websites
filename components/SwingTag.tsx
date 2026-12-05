@@ -3,20 +3,21 @@
 import { useRef } from 'react'
 
 // Wraps the hero dog tag. The outer element runs the CSS land-and-sway animation; the inner one
-// takes a "nudge" swing (Web Animations API) whenever the pointer moves onto the tag, swinging
-// away from the side the pointer came from. Skipped for reduced motion.
+// takes a "nudge" swing (Web Animations API) when the pointer moves onto the tag (mouse) or when
+// the tag is tapped (touch), swinging away from the side of the pointer or tap. Tapping the
+// "Enlist" link just follows it. Skipped for reduced motion; never restarts mid-swing.
 export default function SwingTag({ children }: { children: React.ReactNode }) {
   const kick = useRef<HTMLDivElement>(null)
   const running = useRef<Animation | null>(null)
 
-  function nudge(e: React.PointerEvent<HTMLDivElement>) {
+  function swing(clientX: number) {
     const el = kick.current
-    if (!el || e.pointerType === 'touch') return
+    if (!el) return
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
     if (running.current && running.current.playState === 'running') return
     const r = el.getBoundingClientRect()
-    // Pivot is above the tag, so a negative angle moves the tag body right. Entered from the left: push it right.
-    const dir = e.clientX < r.left + r.width / 2 ? -1 : 1
+    // Pivot is above the tag, so a negative angle moves the tag body right. Pointer on the left: push it right.
+    const dir = clientX < r.left + r.width / 2 ? -1 : 1
     const a = 9 * dir
     running.current = el.animate(
       [
@@ -32,9 +33,20 @@ export default function SwingTag({ children }: { children: React.ReactNode }) {
     )
   }
 
+  // Mouse: nudge when the pointer arrives.
+  function onPointerEnter(e: React.PointerEvent<HTMLDivElement>) {
+    if (e.pointerType === 'mouse' || e.pointerType === 'pen') swing(e.clientX)
+  }
+
+  // Tap (or click): click only fires for a real tap, so scrolling across the tag does not trigger it.
+  function onClick(e: React.MouseEvent<HTMLDivElement>) {
+    if ((e.target as HTMLElement).closest('a, button')) return
+    swing(e.clientX)
+  }
+
   return (
     <div className="tag-swing">
-      <div ref={kick} className="tag-kick" onPointerEnter={nudge}>
+      <div ref={kick} className="tag-kick" onPointerEnter={onPointerEnter} onClick={onClick}>
         {children}
       </div>
     </div>
