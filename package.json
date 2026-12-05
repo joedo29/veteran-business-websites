@@ -11,12 +11,14 @@
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
     "next": "^15.3.2",
+    "nodemailer": "^6.10.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "resend": "^6.12.4"
   },
   "devDependencies": {
     "@types/node": "^20",
+    "@types/nodemailer": "^6.4.24",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "typescript": "^5"

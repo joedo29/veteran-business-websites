@@ -7,7 +7,9 @@ Deployed on Vercel from `main`.
 - Brand name, price, URL, feature list, process steps, portfolio and FAQ all live in `lib/site.ts`.
   Logo: concept B "stamped tag" (`components/Logo.tsx`, favicon `app/icon.svg`, share image
   `app/opengraph-image.png`, brand PNGs in `public/brand/`). Wordmark font is JetBrains Mono (`--font-mono`).
-- Routes: `/`, `/about`, `/contact`, `/privacy`. Contact form posts to `app/api/contact/route.ts` (Resend).
+- Routes: `/`, `/about`, `/contact`, `/privacy`. Contact form posts to `app/api/contact/route.ts`, which delivers
+  through Gmail SMTP (nodemailer, `GMAIL_USER` + `GMAIL_APP_PASSWORD`), optional Resend and optional Discord
+  webhook; it succeeds if any configured channel delivers. Env vars in `.env.local.example`.
 - Two route groups with separate root layouts: `app/(main)` is the marketing site (header, footer,
   `globals.css`); `app/(samples)` holds the fictional sample sites at `/samples/<slug>` with their own
   `samples.css` and fonts. Navigating between the two groups does a full page load; that is expected.
