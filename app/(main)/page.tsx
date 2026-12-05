@@ -42,20 +42,25 @@ export default function Home() {
             </ul>
           </div>
 
-          <div className="dogtag" aria-label={`Plan summary: $${site.price} per month`}>
-            <div className="dogtag-hole" aria-hidden="true" />
-            <p className="dogtag-label">Website Service Plan</p>
-            <p className="dogtag-price">
-              <span className="cur">$</span>{site.price}<span className="per">/mo</span>
-            </p>
-            <ul className="dogtag-list">
-              <li>Custom design, mobile first</li>
-              <li>Hosting + SSL included</li>
-              <li>Up to 5 pages</li>
-              <li>Contact form to your inbox</li>
-              <li>Monthly content updates</li>
-            </ul>
-            <Link href="/contact" className="btn btn-army btn-block">Enlist Your Business</Link>
+          <div className="tag-stage">
+            <div className="tag-swing">
+              <span className="tag-chain" aria-hidden="true"><i /><i /></span>
+              <div className="dogtag" aria-label={`Plan summary: $${site.price} per month`}>
+                <span className="dogtag-hole" aria-hidden="true" />
+                <p className="dogtag-label">Website Service Plan</p>
+                <p className="dogtag-price">
+                  <span className="cur">$</span>{site.price}<span className="per">/MO</span>
+                </p>
+                <ul className="dogtag-list">
+                  <li>Custom design, mobile first</li>
+                  <li>Hosting + SSL included</li>
+                  <li>Up to 5 pages</li>
+                  <li>Contact form to your inbox</li>
+                  <li>Monthly content updates</li>
+                </ul>
+                <Link href="/contact" className="btn btn-army btn-block dogtag-cta">Enlist Your Business</Link>
+              </div>
+            </div>
           </div>
         </div>
       </section>

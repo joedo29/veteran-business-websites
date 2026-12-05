@@ -154,24 +154,69 @@ h3 { font-size: 26px; margin-bottom: 8px; }
 .hero-proof span { color: var(--gold); margin-right: 4px; }
 
 
-/* Dog tag pricing card */
-.dogtag {
-  position: relative;
-  background: linear-gradient(145deg, #E9E4D6 0%, #C9C3B2 45%, #E4DFD0 100%);
-  color: var(--dark);
-  border-radius: 46px 46px 28px 28px;
-  padding: 44px 26px 26px;
-  box-shadow: 0 24px 50px rgba(0,0,0,0.45), inset 0 0 0 3px rgba(255,255,255,0.45), inset 0 0 0 5px rgba(0,0,0,0.08);
-  max-width: 400px; width: 100%; justify-self: center;
+/* Dog tag pricing card: brushed steel tag with a rubber silencer, on a ball chain, swinging in on load */
+.tag-stage { --chain: 96px; position: relative; justify-self: center; width: 100%; max-width: 380px; padding-top: var(--chain); }
+.tag-swing { position: relative; transform-origin: 50% calc(-1 * var(--chain)); animation: tag-swing 3.2s cubic-bezier(0.37, 0, 0.3, 1) both, tag-idle 7s ease-in-out 3.2s infinite; }
+/* chain rises from the hole (33px below the tag's top edge) up out of view */
+.tag-chain { position: absolute; left: 50%; bottom: calc(100% - 33px); height: calc(var(--chain) + 33px); width: 0; z-index: 2; pointer-events: none; }
+.tag-chain i {
+  position: absolute; bottom: 0; left: -4px; width: 8px; height: 100%; transform-origin: 50% 100%;
+  background: radial-gradient(circle at 50% 50%, #f4f1e8 0 1.4px, #b9b4a5 2.2px, #6f6b61 3.6px, transparent 4px) 0 0 / 8px 9px repeat-y;
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 45%); mask-image: linear-gradient(180deg, transparent 0%, #000 45%);
 }
-.dogtag-hole { position: absolute; top: 16px; left: 50%; width: 16px; height: 16px; margin-left: -8px; border-radius: 50%; background: var(--dark-2); box-shadow: inset 0 2px 3px rgba(0,0,0,0.6); }
-.dogtag-label { font-family: ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; text-align: center; color: var(--text-light); }
-.dogtag-price { font-family: var(--font-display), var(--font-viet), Impact, sans-serif; font-size: 96px; line-height: 1; text-align: center; color: var(--army); margin: 6px 0 14px; }
-.dogtag-price .cur { font-size: 44px; vertical-align: top; position: relative; top: 12px; }
-.dogtag-price .per { font-size: 28px; color: var(--text-light); }
-.dogtag-list { list-style: none; font-family: ui-monospace, Menlo, monospace; font-size: 14px; margin-bottom: 22px; border-top: 1px dashed rgba(0,0,0,0.25); }
-.dogtag-list li { padding: 9px 0 9px 26px; border-bottom: 1px dashed rgba(0,0,0,0.25); position: relative; }
-.dogtag-list li::before { content: '✓'; position: absolute; left: 4px; color: var(--army); font-weight: 700; }
+.tag-chain i:first-child { transform: rotate(-11deg); }
+.tag-chain i:last-child { transform: rotate(11deg); }
+
+.dogtag {
+  position: relative; overflow: hidden; color: #2b2e28;
+  border-radius: 40px; padding: 54px 26px 26px;
+  /* brushed steel with a soft sheen */
+  background:
+    repeating-linear-gradient(90deg, rgba(255,255,255,0.06) 0 1px, rgba(0,0,0,0.035) 1px 2px, transparent 2px 4px),
+    linear-gradient(135deg, #f1eee6 0%, #cfcabd 32%, #e9e5da 52%, #bdb8a9 78%, #dedad0 100%);
+  /* rubber silencer rim + raised inner edge */
+  border: 7px solid #23271f;
+  box-shadow: 0 30px 60px -18px rgba(0,0,0,0.7), 0 0 0 1px rgba(255,255,255,0.06), inset 0 0 0 2px rgba(255,255,255,0.55), inset 0 0 0 4px rgba(0,0,0,0.12), inset 0 10px 24px rgba(255,255,255,0.35);
+}
+.dogtag::after { /* light glint that crosses the steel once */
+  content: ''; position: absolute; top: -20%; bottom: -20%; left: -60%; width: 40%; pointer-events: none;
+  background: linear-gradient(100deg, transparent, rgba(255,255,255,0.55), transparent);
+  transform: translateX(-100%) skewX(-12deg); animation: tag-glint 1.4s ease-out 2.6s both;
+}
+.dogtag-hole { position: absolute; top: 16px; left: 50%; width: 20px; height: 20px; margin-left: -10px; border-radius: 50%; background: #1a1f14; box-shadow: inset 0 2px 4px rgba(0,0,0,0.8), 0 1px 0 rgba(255,255,255,0.8), 0 0 0 3px rgba(0,0,0,0.12); z-index: 3; }
+/* stamped (debossed) lettering */
+.dogtag-label, .dogtag-list { font-family: var(--font-mono), ui-monospace, monospace; text-transform: uppercase; color: #4a4c45; text-shadow: 0 1px 0 rgba(255,255,255,0.75), 0 -1px 0 rgba(0,0,0,0.22); }
+.dogtag-label { font-size: 12px; font-weight: 700; letter-spacing: 3px; text-align: center; }
+.dogtag-price { font-family: var(--font-display), var(--font-viet), Impact, sans-serif; font-size: 104px; line-height: 0.95; text-align: center; color: var(--army); margin: 6px 0 14px; text-shadow: 0 2px 0 rgba(255,255,255,0.7), 0 -1px 0 rgba(0,0,0,0.3); }
+.dogtag-price .cur { font-size: 46px; vertical-align: top; position: relative; top: 14px; margin-right: 2px; }
+.dogtag-price .per { font-size: 30px; color: #55574f; margin-left: 2px; }
+.dogtag-list { list-style: none; font-size: 12.5px; font-weight: 700; letter-spacing: 0.6px; margin-bottom: 22px; border-top: 1px dashed rgba(0,0,0,0.25); }
+.dogtag-list li { padding: 10px 0 10px 26px; border-bottom: 1px dashed rgba(0,0,0,0.25); position: relative; }
+.dogtag-list li::before { content: '★'; position: absolute; left: 3px; top: 9px; color: var(--army); font-size: 13px; text-shadow: 0 1px 0 rgba(255,255,255,0.7); }
+.dogtag-cta { position: relative; z-index: 1; }
+
+@keyframes tag-swing {
+  0% { transform: rotate(-16deg); }
+  18% { transform: rotate(11deg); }
+  34% { transform: rotate(-7deg); }
+  50% { transform: rotate(4.5deg); }
+  65% { transform: rotate(-2.6deg); }
+  80% { transform: rotate(1.4deg); }
+  92% { transform: rotate(-0.6deg); }
+  100% { transform: rotate(0deg); }
+}
+@keyframes tag-idle { 0%, 100% { transform: rotate(0deg); } 25% { transform: rotate(1.1deg); } 75% { transform: rotate(-1.1deg); } }
+@keyframes tag-glint { to { transform: translateX(520%) skewX(-12deg); } }
+@media (max-width: 560px) {
+  .tag-stage { --chain: 72px; max-width: 340px; }
+  .dogtag { padding: 50px 20px 22px; border-width: 6px; border-radius: 34px; }
+  .dogtag-price { font-size: 92px; }
+  .dogtag-list { font-size: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tag-swing { animation: none !important; }
+  .dogtag::after { display: none; }
+}
 
 @media (min-width: 600px) {
   .hero-actions { flex-direction: row; }
@@ -179,7 +224,6 @@ h3 { font-size: 26px; margin-bottom: 8px; }
 @media (min-width: 900px) {
   .hero { padding: 88px 0 96px; }
   .hero-grid { grid-template-columns: 1.3fr 1fr; align-items: center; gap: 56px; }
-  .dogtag { transform: rotate(2deg); }
 }
 
 /* ══ SECTIONS ══ */
