@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import { site } from '@/lib/site'
+import Timeline, { type TimelineItem } from '@/components/Timeline'
 
 export const metadata: Metadata = {
   title: 'About Joe Do',
@@ -9,15 +10,15 @@ export const metadata: Metadata = {
     'Joe Do came to the U.S. from Vietnam in 2008, built a career in software and data engineering, grew his net worth to $750,000 by 38, and enlisted in the U.S. Army in 2026.',
 }
 
-const timeline = [
-  { year: '2008', title: 'Arrived from Vietnam', body: 'Age 20, no money, limited English. Worked three jobs while studying computer science.' },
-  { year: 'Seattle', title: 'Software developer', body: 'Built websites and mobile apps for clients at Ratio. This is where I learned to ship production sites.' },
-  { year: 'Bellevue', title: 'Data analyst', body: 'Learned to read patterns in numbers, which changed how I looked at my own money.' },
-  { year: 'Age 30', title: 'Started saving and investing', body: 'Ten years of living paycheck to paycheck was enough. I read The Intelligent Investor and Naked Statistics and built a plan.' },
-  { year: 'Age 35', title: 'First $100,000 net worth', body: 'Index funds, tax-advantaged accounts and a high savings rate, repeated every month.' },
-  { year: '2022', title: 'Healthcare IT at Duke University', body: 'Worked as a data engineer on large-scale healthcare data in North Carolina.' },
-  { year: 'Age 38', title: '$750,000 net worth', body: 'Documented publicly on Soldier to Millionaire, with the real numbers.' },
-  { year: 'Jan 2026', title: 'Enlisted in the U.S. Army', body: 'Chose to serve. Since Basic Combat Training I have shared my financial system with 29+ soldiers.' },
+const timeline: TimelineItem[] = [
+  { when: '2008', tag: 'Age 20 · Arrived in America', title: 'Arrived from Vietnam', body: 'No money and limited English. Worked three jobs while studying computer science.' },
+  { when: 'Seattle', tag: 'Career', title: 'Software developer', body: 'Built websites and mobile apps for clients at Ratio. This is where I learned to ship production sites.' },
+  { when: 'Bellevue', tag: 'Career', title: 'Data analyst', body: 'Learned to read patterns in numbers, which changed how I looked at my own money.' },
+  { when: 'Age 30', tag: 'The turning point', title: 'Started saving and investing', body: 'Ten years of living paycheck to paycheck was enough. I read The Intelligent Investor and Naked Statistics and built a plan.' },
+  { when: 'Age 35', tag: 'First milestone', title: 'Net worth', body: 'Index funds, tax-advantaged accounts and a high savings rate, repeated every month.', stat: 100000 },
+  { when: '2022', tag: 'North Carolina', title: 'Healthcare IT at Duke University', body: 'Worked as a data engineer on large-scale healthcare data.' },
+  { when: 'Age 38', tag: 'Documented publicly', title: 'Net worth', body: 'Shared on Soldier to Millionaire, with the real numbers.', stat: 750000 },
+  { when: '2026', tag: 'January', title: 'Enlisted in the U.S. Army', body: 'Chose to serve. Since Basic Combat Training I have shared my financial system with 29+ soldiers.', highlight: true },
 ]
 
 const pillars = [
@@ -72,16 +73,9 @@ export default function About() {
       <section className="section section-dark camo">
         <div className="container">
           <p className="eyebrow">Service record</p>
-          <h2 className="section-title light">The timeline.</h2>
-          <ol className="timeline">
-            {timeline.map((t) => (
-              <li key={t.title}>
-                <span className="tl-year">{t.year}</span>
-                <h3>{t.title}</h3>
-                <p>{t.body}</p>
-              </li>
-            ))}
-          </ol>
+          <h2 className="section-title light">How I got here.</h2>
+          <p className="tl-intro">Eighteen years, from three jobs and no savings to software, investing and the Army.</p>
+          <Timeline items={timeline} />
         </div>
       </section>
 
