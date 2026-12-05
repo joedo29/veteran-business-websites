@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { comparison, faqs, included, site, steps } from '@/lib/site'
 import Portfolio from '@/components/Portfolio'
 import Timeline from '@/components/Timeline'
+import RevealGrid from '@/components/RevealGrid'
 
 // FAQ structured data so search engines (and AI answers) can read the questions directly.
 const faqJsonLd = {
@@ -68,23 +69,14 @@ export default function Home() {
             When someone hears about your business, the next thing they do is search for it on their phone. Small business owners
             I talk to usually land in one of three spots.
           </p>
-          <div className="cards-3">
-            <article className="card">
-              <p className="card-num">01</p>
-              <h3>No website yet</h3>
-              <p>The customer searches, finds a competitor with a website, and calls them instead.</p>
-            </article>
-            <article className="card">
-              <p className="card-num">02</p>
-              <h3>A DIY site nobody updates</h3>
-              <p>You pay a site builder every month, but the hours, photos and prices are from two years ago because you never have time.</p>
-            </article>
-            <article className="card">
-              <p className="card-num">03</p>
-              <h3>An agency quote you can&apos;t justify</h3>
-              <p>A large upfront bill for the build, then hourly charges every time you want a change.</p>
-            </article>
-          </div>
+          <RevealGrid
+            columns={3}
+            cards={[
+              { title: 'No website yet', body: 'The customer searches, finds a competitor with a website, and calls them instead.' },
+              { title: 'A DIY site nobody updates', body: 'You pay a site builder every month, but the hours, photos and prices are from two years ago because you never have time.' },
+              { title: "An agency quote you can't justify", body: 'A large upfront bill for the build, then hourly charges every time you want a change.' },
+            ]}
+          />
         </div>
       </section>
 

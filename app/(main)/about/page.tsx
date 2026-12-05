@@ -24,8 +24,8 @@ const timeline: TimelineItem[] = [
 
 const pillars = [
   { title: 'Freedom through discipline', body: 'Discipline with money and with my health, so my family and my parents have freedom and options.' },
-  { title: 'Fully present', body: 'Present with Truc and Summer now, while I am building it, so the time we have together counts.' },
-  { title: 'Teach Summer, then others', body: 'Show Summer how to build freedom for herself, and then help others do the same. Soldier to Millionaire and Dogtag Sites are part of that.' },
+  { title: 'Fully present', body: 'Present with my wife and daughter now, while I am building it, so the time we have together counts.' },
+  { title: 'Teach my daughter, then others', body: 'Show my daughter how to build freedom for herself, and then help others do the same. Soldier to Millionaire and Dogtag Sites are part of that.' },
   { title: 'A long, joyful life', body: 'Live long enough and joyfully enough to enjoy it all with them. Health is part of the plan.' },
 ]
 
@@ -86,7 +86,7 @@ export default function About() {
           <h2 className="section-title">Four things I work for.</h2>
           <blockquote className="creed">
             I&apos;m here to build freedom through discipline: for my health, my family, and my parents. I want to be fully
-            present with Truc and Summer while I build it. I want to teach Summer, and then others, how to build it for
+            present with my wife and daughter while I build it. I want to teach my daughter, and then others, how to build it for
             themselves. And I want to live long enough and joyfully enough to enjoy it with them.
           </blockquote>
           <RevealGrid cards={pillars} />

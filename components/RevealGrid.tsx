@@ -7,7 +7,7 @@ export type RevealCard = { title: string; body: string }
 // Cards that rise in as they scroll into view: the gold top rule draws across, the number fills in,
 // and on wide screens neighbours arrive a beat apart. Without JavaScript, or with reduced motion,
 // the cards are simply visible.
-export default function RevealGrid({ cards }: { cards: RevealCard[] }) {
+export default function RevealGrid({ cards, columns = 2 }: { cards: RevealCard[]; columns?: 2 | 3 }) {
   const ref = useRef<HTMLDivElement>(null)
   const [enhanced, setEnhanced] = useState(false)
   const [shown, setShown] = useState<boolean[]>(() => cards.map(() => false))
@@ -32,9 +32,9 @@ export default function RevealGrid({ cards }: { cards: RevealCard[] }) {
   }, [])
 
   return (
-    <div ref={ref} className={`rg ${enhanced ? 'rg-js' : ''}`}>
+    <div ref={ref} className={`rg ${columns === 3 ? 'rg-3' : ''} ${enhanced ? 'rg-js' : ''}`}>
       {cards.map((c, i) => (
-        <article key={c.title} data-i={i} className={`rg-card ${shown[i] ? 'is-in' : ''}`} style={{ ['--d' as string]: `${(i % 2) * 140}ms` }}>
+        <article key={c.title} data-i={i} className={`rg-card ${shown[i] ? 'is-in' : ''}`} style={{ ['--d' as string]: `${(i % columns) * 140}ms` }}>
           <span className="rg-rule" aria-hidden="true" />
           <span className="rg-num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
           <h3>{c.title}</h3>

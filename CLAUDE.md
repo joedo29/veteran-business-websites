@@ -35,7 +35,8 @@ Deployed on Vercel from `main`.
   and the homepage "How it works" (`theme="light"`,
   steps and their `tag` in `lib/site.ts`). Keep it working without JS and with reduced motion.
 - `components/RevealGrid.tsx` is the card grid reveal (cards rise in, gold rule draws, outlined number fills),
-  used for "Four things I work for" on `/about` under Joe's own statement (`.creed`). Keep his statement verbatim.
+  used for "Four things I work for" on `/about` (under Joe's statement, `.creed`) and "The situation" on the homepage
+  (`columns={3}`). Keep his statement as he wrote it; refer to his family as "my wife and daughter", not by name.
 - Palette and fonts match soldiertomillionaire.com (army `#2D4A1E`, gold `#C9A84C`, Bebas Neue + DM Sans).
 - Mobile first. Check every change at phone width (390px) with no horizontal scroll.
 - Copy rules (same as soldiertomillionaire.com): no negative parallelism ("not just X, it's Y"),
