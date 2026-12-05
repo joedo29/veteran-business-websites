@@ -93,15 +93,7 @@ export default function Home() {
         <div className="container">
           <p className="eyebrow">Your $50 a month covers</p>
           <h2 className="section-title light">Everything a small business site needs.</h2>
-          <div className="cards-3">
-            {included.map((item) => (
-              <article key={item.title} className="card card-dark">
-                <span className="card-icon" aria-hidden="true">✓</span>
-                <h3>{item.title}</h3>
-                <p>{item.body}</p>
-              </article>
-            ))}
-          </div>
+          <Timeline items={included.map((it, i) => ({ when: String(i + 1).padStart(2, '0'), tag: it.tag, title: it.title, body: it.body }))} />
           <div className="why">
             <h3>Why only $50?</h3>
             <p>

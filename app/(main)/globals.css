@@ -202,12 +202,8 @@ h3 { font-size: 26px; margin-bottom: 8px; }
 .card { background: #fff; border: 1px solid var(--border); border-top: 4px solid var(--army); border-radius: var(--radius); padding: 24px; }
 .card p { color: var(--text-light); }
 .card-num { font-family: var(--font-display), var(--font-viet), Impact, sans-serif; font-size: 18px; letter-spacing: 2px; color: var(--gold); margin-bottom: 6px; }
-.card-dark { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.09); border-top: 4px solid var(--gold); backdrop-filter: blur(2px); }
-.card-dark h3 { color: #fff; }
-.card-dark p { color: rgba(255,255,255,0.7); }
-.card-icon { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 6px; background: var(--gold-dim); color: var(--gold); font-weight: 700; margin-bottom: 12px; }
 
-.why { margin-top: 32px; padding: 24px; border: 1px dashed var(--gold-border); border-radius: var(--radius); background: rgba(201,168,76,0.06); }
+.why { margin-top: 56px; padding: 24px; border: 1px dashed var(--gold-border); border-radius: var(--radius); background: rgba(201,168,76,0.06); }
 .why h3 { color: var(--gold); }
 .why p { color: rgba(255,255,255,0.78); max-width: 820px; }
 

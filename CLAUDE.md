@@ -31,7 +31,8 @@ Deployed on Vercel from `main`.
   the cards (owner's decision); every card opens in a new tab. The "fictional business" banner stays at the
   top of every sample site itself. Never describe the samples as clients or add reviews/results for them.
 - `components/Timeline.tsx` is the scroll-driven timeline (filling gold line, focused item, count-up stats,
-  pinned chapter panel on desktop). Used on `/about` (dark) and the homepage "How it works" (`theme="light"`,
+  pinned chapter panel on desktop). Used on `/about` (dark), the homepage "What's included" (dark, `included` + `tag` in `lib/site.ts`)
+  and the homepage "How it works" (`theme="light"`,
   steps and their `tag` in `lib/site.ts`). Keep it working without JS and with reduced motion.
 - Palette and fonts match soldiertomillionaire.com (army `#2D4A1E`, gold `#C9A84C`, Bebas Neue + DM Sans).
 - Mobile first. Check every change at phone width (390px) with no horizontal scroll.

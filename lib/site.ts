@@ -40,26 +40,32 @@ export const nav = [
 export const included = [
   {
     title: 'Custom design',
+    tag: 'Designed for phones first',
     body: 'Built around your business, your colors and your logo. Every page is designed for phones first, because that is where most of your customers will find you.',
   },
   {
     title: 'Hosting and SSL',
+    tag: 'Secure and included',
     body: 'Your site runs on Vercel, the same platform I use for my own sites. The padlock in the browser (HTTPS) is included.',
   },
   {
     title: 'Up to 5 pages',
+    tag: 'The pages that matter',
     body: 'A typical setup is Home, Services, About, Gallery and Contact. Need something different? We pick the 5 that matter for your customers.',
   },
   {
     title: 'Contact form to your inbox',
+    tag: 'Leads straight to your email',
     body: 'Customers fill out a form on your site and the request lands in your email, with spam filtering built in.',
   },
   {
     title: 'Google basics',
+    tag: 'Set up for Google',
     body: 'Page titles, descriptions, a sitemap and business details written so Google can read and list your site.',
   },
   {
     title: 'Monthly updates',
+    tag: 'Text me a change',
     body: 'Text me or email me a change: new hours, a new photo, a price update. I make it. You never log into anything.',
   },
 ]
