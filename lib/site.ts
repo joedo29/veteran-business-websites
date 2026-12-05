@@ -67,18 +67,22 @@ export const included = [
 export const steps = [
   {
     title: 'Briefing',
+    tag: 'A 20-minute call',
     body: 'A 20-minute call. You tell me what you do, who your customers are and what you want them to do when they land on your site.',
   },
   {
     title: 'Build',
+    tag: 'Private preview link',
     body: 'I design and build the site. You get a private preview link to review on your phone and send back changes.',
   },
   {
     title: 'Launch',
+    tag: 'Your site goes live',
     body: 'Once you approve, I connect your domain and the site goes live. I help you register a domain if you do not have one yet.',
   },
   {
     title: 'Maintain',
+    tag: 'Every month after',
     body: 'Every month after launch I keep the site online and make your updates. Your job is running the business.',
   },
 ]

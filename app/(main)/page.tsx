@@ -2,6 +2,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { comparison, faqs, included, site, steps } from '@/lib/site'
 import Portfolio from '@/components/Portfolio'
+import Timeline from '@/components/Timeline'
 
 // FAQ structured data so search engines (and AI answers) can read the questions directly.
 const faqJsonLd = {
@@ -145,17 +146,10 @@ export default function Home() {
         <div className="container">
           <p className="eyebrow eyebrow-army">How it works</p>
           <h2 className="section-title">Four steps from briefing to live site.</h2>
-          <ol className="steps">
-            {steps.map((s, i) => (
-              <li key={s.title} className="step">
-                <span className="step-badge">{String(i + 1).padStart(2, '0')}</span>
-                <div>
-                  <h3>{s.title}</h3>
-                  <p>{s.body}</p>
-                </div>
-              </li>
-            ))}
-          </ol>
+          <Timeline
+            theme="light"
+            items={steps.map((st, i) => ({ when: String(i + 1).padStart(2, '0'), tag: st.tag, title: st.title, body: st.body }))}
+          />
         </div>
       </section>
 

@@ -38,7 +38,7 @@ function CountUp({ to, run }: { to: number; run: boolean }) {
 // Scroll-driven timeline: a gold line fills as you read, the item at the center of the screen is in
 // focus, items ease in as they arrive, and on desktop a pinned panel shows the current chapter.
 // Without JavaScript, or with reduced motion, everything is simply visible.
-export default function Timeline({ items }: { items: TimelineItem[] }) {
+export default function Timeline({ items, theme = 'dark' }: { items: TimelineItem[]; theme?: 'dark' | 'light' }) {
   const listRef = useRef<HTMLOListElement>(null)
   const [enhanced, setEnhanced] = useState(false)
   const [active, setActive] = useState(0)
@@ -96,7 +96,7 @@ export default function Timeline({ items }: { items: TimelineItem[] }) {
   const current = items[active]
 
   return (
-    <div className={`tl ${enhanced ? 'tl-js' : ''}`}>
+    <div className={`tl ${theme === 'light' ? 'tl-light' : ''} ${enhanced ? 'tl-js' : ''}`}>
       <aside className="tl-pin" aria-hidden="true">
         <div className="tl-pin-inner">
           <span className="tl-count">{String(active + 1).padStart(2, '0')} <i>/ {String(items.length).padStart(2, '0')}</i></span>
