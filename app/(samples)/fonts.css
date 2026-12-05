@@ -1,0 +1,39 @@
+/* Every sample site's fonts, self-hosted from npm (Fontsource) so builds never download from Google
+   Fonts. Each @font-face only downloads in the browser when a page actually uses that font. */
+@import '@fontsource-variable/oswald/index.css';
+@import '@fontsource-variable/playfair-display/index.css';
+@import '@fontsource-variable/playfair-display/wght-italic.css';
+@import '@fontsource-variable/montserrat/index.css';
+@import '@fontsource/barlow-condensed/500.css';
+@import '@fontsource/barlow-condensed/600.css';
+@import '@fontsource/barlow-condensed/700.css';
+@import '@fontsource-variable/lora/index.css';
+@import '@fontsource-variable/lora/wght-italic.css';
+@import '@fontsource-variable/inter/index.css';
+@import '@fontsource-variable/source-sans-3/index.css';
+@import '@fontsource-variable/space-grotesk/index.css';
+@import '@fontsource-variable/jetbrains-mono/index.css';
+@import '@fontsource-variable/nunito/index.css';
+@import '@fontsource/cormorant-garamond/500.css';
+@import '@fontsource/cormorant-garamond/600.css';
+@import '@fontsource/cormorant-garamond/700.css';
+@import '@fontsource/cormorant-garamond/500-italic.css';
+@import '@fontsource/cormorant-garamond/600-italic.css';
+@import '@fontsource/libre-baskerville/400.css';
+@import '@fontsource/libre-baskerville/700.css';
+@import '@fontsource/libre-baskerville/400-italic.css';
+
+:root {
+  --f-oswald: 'Oswald Variable';
+  --f-playfair: 'Playfair Display Variable';
+  --f-montserrat: 'Montserrat Variable';
+  --f-barlow: 'Barlow Condensed';
+  --f-lora: 'Lora Variable';
+  --f-inter: 'Inter Variable';
+  --f-source: 'Source Sans 3 Variable';
+  --f-grotesk: 'Space Grotesk Variable';
+  --f-mono: 'JetBrains Mono Variable';
+  --f-nunito: 'Nunito Variable';
+  --f-cormorant: 'Cormorant Garamond';
+  --f-baskerville: 'Libre Baskerville';
+}

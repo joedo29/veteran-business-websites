@@ -1,17 +1,10 @@
 import type { Metadata, Viewport } from 'next'
-import { Bebas_Neue, DM_Sans, JetBrains_Mono, Oswald } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import { site } from '@/lib/site'
+import './fonts.css'
 import './globals.css'
-
-const display = Bebas_Neue({ weight: '400', subsets: ['latin'], variable: '--font-display', display: 'swap' })
-// Bebas Neue has no Vietnamese glyphs; Oswald fills in letters like Ẹ in names such as Hẹn Hò.
-const viet = Oswald({ weight: '500', subsets: ['vietnamese'], variable: '--font-viet', display: 'swap' })
-const body = DM_Sans({ subsets: ['latin'], variable: '--font-body', display: 'swap' })
-// Stamped-tag lettering in the Dogtag Sites logo.
-const mono = JetBrains_Mono({ weight: ['700', '800'], subsets: ['latin'], variable: '--font-mono', display: 'swap' })
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -42,7 +35,7 @@ const jsonLd = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${display.variable} ${viet.variable} ${body.variable} ${mono.variable}`}>
+    <html lang="en">
       <body>
         <Header />
         <main>{children}</main>

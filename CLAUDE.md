@@ -7,6 +7,8 @@ Deployed on Vercel from `main`.
 - Brand name, price, URL, feature list, process steps, portfolio and FAQ all live in `lib/site.ts`.
   Logo: concept B "stamped tag" (`components/Logo.tsx`, favicon `app/icon.svg`, share image
   `app/opengraph-image.png`, brand PNGs in `public/brand/`). Wordmark font is JetBrains Mono (`--font-mono`).
+- Fonts are self-hosted from npm (Fontsource) via `app/(main)/fonts.css` and `app/(samples)/fonts.css`.
+  Never use `next/font/google`: Google sometimes serves extensionless font URLs and it breaks Vercel builds.
 - Routes: `/`, `/about`, `/contact`, `/privacy`. Contact form posts to `app/api/contact/route.ts`, which delivers
   through Gmail SMTP (nodemailer, `GMAIL_USER` + `GMAIL_APP_PASSWORD`), optional Resend and optional Discord
   webhook; it succeeds if any configured channel delivers. Env vars in `.env.local.example`.
@@ -18,7 +20,7 @@ Deployed on Vercel from `main`.
   architecture. Do not merge them back into a shared template; the point is that they look unrelated.
   Shared pieces live in `components/samples/` only: `SampleBanner` (required at the top of every sample),
   `SampleForm` (never sends anything) and `NavLinks` (active-page marking). Fonts for all samples are
-  declared in `app/(samples)/layout.tsx`. `lib/samples.ts` lists each sample's slug and pages for reference;
+  declared in `app/(samples)/fonts.css`. `lib/samples.ts` lists each sample's slug and pages for reference;
   homepage card copy (name, category, location, description, order) lives in `lib/portfolio.ts`.
   Every sample is `noindex`, has no JSON-LD, uses 555-01xx phone numbers, and says it is fictional.
   Photos are public domain / CC0 from Openverse, in `public/images/samples/photos/`, credited in

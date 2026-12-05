@@ -1,0 +1,15 @@
+/* Fonts are self-hosted from npm (Fontsource) so builds never download from Google Fonts.
+   (next/font/google broke Vercel builds when Google served font files without an extension.) */
+@import '@fontsource/bebas-neue/400.css';
+@import '@fontsource-variable/dm-sans/index.css';
+@import '@fontsource-variable/oswald/index.css';
+@import '@fontsource-variable/jetbrains-mono/index.css';
+
+:root {
+  --font-display: 'Bebas Neue';
+  /* Bebas Neue has no Vietnamese glyphs; Oswald fills in letters like Ẹ in names such as Hẹn Hò. */
+  --font-viet: 'Oswald Variable';
+  --font-body: 'DM Sans Variable';
+  /* Stamped-tag lettering in the Dogtag Sites logo. */
+  --font-mono: 'JetBrains Mono Variable';
+}
