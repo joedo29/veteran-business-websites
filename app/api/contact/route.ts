@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { Resend } from 'resend'
+import { site } from '@/lib/site'
 
 function esc(value: string) {
   return value
@@ -37,7 +38,7 @@ export async function POST(req: NextRequest) {
 
   if (!apiKey || !to) {
     console.error('Missing RESEND_API_KEY or CONTACT_TO')
-    return NextResponse.json({ error: 'The form is not configured yet. Please try again later.' }, { status: 500 })
+    return NextResponse.json({ error: `The form is not working right now. Please call or text ${site.phone} and I will help you directly.` }, { status: 500 })
   }
 
   const row = (label: string, value: string) => (value ? `<p><strong>${label}:</strong> ${esc(value)}</p>` : '')
@@ -62,8 +63,13 @@ export async function POST(req: NextRequest) {
   })
 
   if (error) {
-    console.error('Contact email failed:', error)
-    return NextResponse.json({ error: 'Failed to send your request. Please try again.' }, { status: 502 })
+    // Shows up in Vercel → Logs. A common cause is an unverified sender domain in Resend
+    // (RESEND_FROM_EMAIL on a domain whose DNS records are not added and verified yet).
+    console.error('Contact email failed:', error.name, error.message, { from, to })
+    return NextResponse.json(
+      { error: `Sorry, your request did not go through. Please call or text ${site.phone} and I will get back to you.` },
+      { status: 502 },
+    )
   }
   return NextResponse.json({ ok: true })
 }
