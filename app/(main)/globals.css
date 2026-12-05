@@ -97,6 +97,8 @@ h3 { font-size: 26px; margin-bottom: 8px; }
 }
 .logo { display: inline-flex; align-items: center; gap: 10px; }
 .logo-mark { width: 46px; height: 39px; flex: none; }
+/* header/footer logo swing pivots at the top of its little chain (3, 9 in the 52x44 viewBox) */
+.logo-swing { transform-box: view-box; transform-origin: 3px 9px; }
 .logo-text { font-family: var(--font-mono), ui-monospace, monospace; font-weight: 800; font-size: 19px; letter-spacing: 1px; color: #fff; line-height: 1; white-space: nowrap; }
 .logo-text span { color: var(--gold); font-weight: 700; margin-left: 6px; }
 @media (max-width: 380px) { .logo-text { font-size: 17px; } .logo-mark { width: 40px; height: 34px; } }
