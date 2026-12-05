@@ -157,6 +157,7 @@ h3 { font-size: 26px; margin-bottom: 8px; }
 /* Dog tag pricing card: brushed steel tag with a rubber silencer, on a ball chain, swinging in on load */
 .tag-stage { --chain: 96px; position: relative; justify-self: center; width: 100%; max-width: 380px; padding-top: var(--chain); }
 .tag-swing { position: relative; transform-origin: 50% calc(-1 * var(--chain)); animation: tag-swing 3.2s cubic-bezier(0.37, 0, 0.3, 1) both, tag-idle 7s ease-in-out 3.2s infinite; }
+.tag-kick { position: relative; transform-origin: 50% calc(-1 * var(--chain)); }
 /* chain rises from the hole (33px below the tag's top edge) up out of view */
 .tag-chain { position: absolute; left: 50%; bottom: calc(100% - 33px); height: calc(var(--chain) + 33px); width: 0; z-index: 2; pointer-events: none; }
 .tag-chain i {

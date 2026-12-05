@@ -4,6 +4,7 @@ import { comparison, faqs, included, site, steps } from '@/lib/site'
 import Portfolio from '@/components/Portfolio'
 import Timeline from '@/components/Timeline'
 import RevealGrid from '@/components/RevealGrid'
+import SwingTag from '@/components/SwingTag'
 
 // FAQ structured data so search engines (and AI answers) can read the questions directly.
 const faqJsonLd = {
@@ -43,7 +44,7 @@ export default function Home() {
           </div>
 
           <div className="tag-stage">
-            <div className="tag-swing">
+            <SwingTag>
               <span className="tag-chain" aria-hidden="true"><i /><i /></span>
               <div className="dogtag" aria-label={`Plan summary: $${site.price} per month`}>
                 <span className="dogtag-hole" aria-hidden="true" />
@@ -60,7 +61,7 @@ export default function Home() {
                 </ul>
                 <Link href="/contact" className="btn btn-army btn-block dogtag-cta">Enlist Your Business</Link>
               </div>
-            </div>
+            </SwingTag>
           </div>
         </div>
       </section>
