@@ -328,6 +328,30 @@ h3 { font-size: 26px; margin-bottom: 8px; }
 /* Page hero */
 .page-hero { background: linear-gradient(180deg, var(--dark), var(--dark-2)); color: #fff; padding: 56px 0 52px; border-bottom: 4px solid var(--gold); }
 
+/* Reveal grid (About page "Four things I work for") */
+.creed { font-family: var(--font-body), sans-serif; font-weight: 500; font-size: clamp(20px, 2.6vw, 26px); line-height: 1.55; color: var(--dark); border-left: 4px solid var(--gold); padding: 6px 0 6px 22px; margin: 8px 0 40px; max-width: 880px; }
+.rg { display: grid; gap: 18px; }
+@media (min-width: 760px) { .rg { grid-template-columns: 1fr 1fr; gap: 22px; } }
+.rg-card { position: relative; overflow: hidden; background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 30px 26px 28px; transition: transform 0.3s, box-shadow 0.3s; }
+.rg-card:hover { transform: translateY(-3px); box-shadow: 0 18px 40px -24px rgba(26,31,20,0.35); }
+.rg-rule { position: absolute; left: 0; right: 0; top: 0; height: 4px; background: linear-gradient(90deg, var(--army), var(--gold)); transform-origin: left; }
+.rg-num { display: block; font-family: var(--font-display), Impact, sans-serif; font-size: 64px; line-height: 0.9; letter-spacing: 1px; color: var(--gold); margin-bottom: 14px; }
+.rg-card h3 { font-size: 30px; color: var(--dark); margin-bottom: 8px; }
+.rg-card p { color: var(--text-light); font-size: 16px; }
+
+.rg-js .rg-card { opacity: 0; transform: translateY(36px) scale(0.98); transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1) var(--d), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1) var(--d), box-shadow 0.3s; }
+.rg-js .rg-rule { transform: scaleX(0); transition: transform 1s cubic-bezier(0.22, 1, 0.36, 1) calc(var(--d) + 0.25s); }
+.rg-js .rg-num { color: transparent; -webkit-text-stroke: 1.5px var(--gold); transition: color 0.9s ease calc(var(--d) + 0.5s); }
+.rg-js .rg-card.is-in { opacity: 1; transform: none; }
+.rg-js .rg-card.is-in .rg-rule { transform: scaleX(1); }
+.rg-js .rg-card.is-in .rg-num { color: var(--gold); }
+.rg-js .rg-card.is-in:hover { transform: translateY(-3px); transition-delay: 0s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .rg-js .rg-card, .rg-js .rg-rule, .rg-js .rg-num { opacity: 1 !important; transform: none !important; color: var(--gold); transition: none !important; }
+  .rg-js .rg-card h3 { color: var(--dark); }
+}
+
 /* Timeline (About page): scroll-driven story */
 .tl-intro { color: rgba(255,255,255,0.72); font-size: 18px; max-width: 560px; margin: -4px 0 40px; }
 .tl { position: relative; display: grid; gap: 0; }

@@ -3,6 +3,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { site } from '@/lib/site'
 import Timeline, { type TimelineItem } from '@/components/Timeline'
+import RevealGrid from '@/components/RevealGrid'
 
 export const metadata: Metadata = {
   title: 'About Joe Do',
@@ -22,10 +23,10 @@ const timeline: TimelineItem[] = [
 ]
 
 const pillars = [
-  { title: 'Wealth', body: 'A business that gets found online brings in customers. Customers build wealth.' },
-  { title: 'Family', body: 'My wife Truc, our daughter Summer and my mom are the reason I work. Your family is probably yours.' },
-  { title: 'Freedom', body: 'A movie on a Tuesday afternoon without saying "Dad has to work." Your website should run without needing you.' },
-  { title: 'Helping others', body: 'Building tools and content that help other people reach the first three is what fulfills me most.' },
+  { title: 'Freedom through discipline', body: 'Discipline with money and with my health, so my family and my parents have freedom and options.' },
+  { title: 'Fully present', body: 'Present with Truc and Summer now, while I am building it, so the time we have together counts.' },
+  { title: 'Teach Summer, then others', body: 'Show Summer how to build freedom for herself, and then help others do the same. Soldier to Millionaire and Dogtag Sites are part of that.' },
+  { title: 'A long, joyful life', body: 'Live long enough and joyfully enough to enjoy it all with them. Health is part of the plan.' },
 ]
 
 export default function About() {
@@ -83,15 +84,12 @@ export default function About() {
         <div className="container">
           <p className="eyebrow eyebrow-army">What drives me</p>
           <h2 className="section-title">Four things I work for.</h2>
-          <div className="cards-2">
-            {pillars.map((p, i) => (
-              <article key={p.title} className="card">
-                <p className="card-num">{String(i + 1).padStart(2, '0')}</p>
-                <h3>{p.title}</h3>
-                <p>{p.body}</p>
-              </article>
-            ))}
-          </div>
+          <blockquote className="creed">
+            I&apos;m here to build freedom through discipline: for my health, my family, and my parents. I want to be fully
+            present with Truc and Summer while I build it. I want to teach Summer, and then others, how to build it for
+            themselves. And I want to live long enough and joyfully enough to enjoy it with them.
+          </blockquote>
+          <RevealGrid cards={pillars} />
         </div>
       </section>
 
