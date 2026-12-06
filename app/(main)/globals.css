@@ -286,8 +286,11 @@ h3 { font-size: 26px; margin-bottom: 8px; }
 .hero-call a, .brief-call a, .footer-phone a { color: var(--gold-light); font-weight: 700; white-space: nowrap; }
 .hero-call a:hover, .footer-phone a:hover { text-decoration: underline; }
 .cta-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+@media (max-width: 560px) { .cta-actions { flex-direction: column; max-width: 340px; margin-left: auto; margin-right: auto; } }
 .brief-call { margin-top: 18px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.12); color: rgba(255,255,255,0.8); }
 .footer-phone { margin-top: 10px; font-size: 14px; }
+.brief-book { margin-top: 20px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,0.12); display: grid; gap: 12px; color: rgba(255,255,255,0.8); }
+.rf-book { margin-top: 14px; }
 
 /* Compare */
 .compare-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); background: #fff; }

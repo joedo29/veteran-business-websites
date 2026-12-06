@@ -14,7 +14,7 @@ export default function Contact() {
         <div className="container">
           <p className="eyebrow">Get started</p>
           <h1 className="display">Request your website.</h1>
-          <p className="lead">Fill this out and I&apos;ll reply within 2 business days to schedule a 20-minute briefing call.</p>
+          <p className="lead">Fill this out and I&apos;ll reply within 2 business days, or skip ahead and book your 20-minute briefing call now.</p>
         </div>
       </section>
       <section className="section">
@@ -28,6 +28,12 @@ export default function Contact() {
               <li>I build the site and send you a private preview link.</li>
               <li>You approve, we launch, and billing starts at ${site.price}/mo.</li>
             </ol>
+            <div className="brief-book">
+              <p>Ready to talk now? Pick a time for your briefing call.</p>
+              <a href={site.bookingUrl} className="btn btn-gold btn-block" target="_blank" rel="noopener">
+                Book a 20-Minute Call
+              </a>
+            </div>
             <p className="brief-call">
               Prefer to talk? Call or text <a href={site.phoneHref}>{site.phone}</a>
             </p>

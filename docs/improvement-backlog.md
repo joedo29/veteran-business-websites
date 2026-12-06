@@ -71,7 +71,9 @@ SEO work comes first every run, ahead of other items. The main lever is local la
       payment."
 - [ ] **Real testimonials.** Ask Ivan (Corchos) and the Do Quang Sang site owner for a 1–2 sentence
       quote and permission to use their name. Never invent or paraphrase reviews.
-- [ ] **Google Business Profile** for Dogtag Sites, then ask happy customers for Google reviews.
+- [x] **Google Business Profile** created (2026-12-06). Review link and profile are in `lib/site.ts`.
+- [ ] **Ask for Google reviews**: send the review link (`site.googleReviewUrl`) to Ivan (Corchos) and the
+      Do Quang Sang site owner. Never invent or paraphrase reviews.
 - [ ] **Google Search Console and Bing Webmaster Tools**: verify dogtagsites.com and submit
       `https://dogtagsites.com/sitemap.xml`.
 - [ ] **Primary domain**: in Vercel set `dogtagsites.com` (no www) as primary and redirect `www`.
@@ -104,3 +106,6 @@ SEO work comes first every run, ahead of other items. The main lever is local la
   (Denver, Colorado Springs, Lone Tree, Parker, Castle Rock, Highlands Ranch, Fort Collins, Loveland,
   Greeley, Longmont) with unique local copy, Service + Breadcrumb + FAQ structured data, canonical
   URLs and sitemap entries. Footer links to the service area.
+- 2026-12-06: Joe shared his Google Business Profile and Cal.com booking link. Added "Book a 20-Minute
+  Call" buttons (contact page, form success, every closing CTA), a "Review us on Google" footer link,
+  and the profile in the structured data (`sameAs`).

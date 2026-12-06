@@ -18,6 +18,7 @@ export default function Footer() {
           <Link href="/service-area">Service Area</Link>
           <Link href="/contact">Contact</Link>
           <Link href="/privacy">Privacy</Link>
+          <a href={site.googleReviewUrl} target="_blank" rel="noopener">Review us on Google ↗</a>
           <a href={site.soldierToMillionaire} target="_blank" rel="noopener">Soldier to Millionaire ↗</a>
         </nav>
       </div>

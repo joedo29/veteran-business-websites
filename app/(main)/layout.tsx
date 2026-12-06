@@ -30,6 +30,7 @@ const jsonLd = {
   telephone: '+1-425-449-3635',
   description: site.description,
   founder: { '@type': 'Person', name: site.owner },
+  sameAs: [site.googleProfileUrl, site.soldierToMillionaire],
   offers: { '@type': 'Offer', price: site.price, priceCurrency: 'USD', description: 'Website design, hosting and maintenance, billed monthly' },
 }
 

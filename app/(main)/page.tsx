@@ -204,6 +204,7 @@ export default function Home() {
           <p>Tell me about your business. I&apos;ll reply within 2 business days to set up a 20-minute briefing call.</p>
           <div className="cta-actions">
             <Link href="/contact" className="btn btn-gold">Request Your Website</Link>
+            <a href={site.bookingUrl} className="btn btn-ghost" target="_blank" rel="noopener">Book a 20-Minute Call</a>
             <a href={site.phoneHref} className="btn btn-ghost">Call {site.phone}</a>
           </div>
         </div>

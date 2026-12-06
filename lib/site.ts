@@ -27,6 +27,11 @@ export const site = {
   description:
     'Joe Do, a U.S. Army soldier and software engineer, designs, builds, hosts and maintains websites for veteran-owned businesses for a flat $50 a month.',
   soldierToMillionaire: 'https://soldiertomillionaire.com',
+  // 20-minute briefing call booking page (Cal.com)
+  bookingUrl: 'https://cal.com/soldiertomillionaire/20-minute-briefing',
+  // Google Business Profile: review link (asks the visitor to sign in and leave a review) and the profile itself
+  googleReviewUrl: 'https://g.page/r/CZtLJY5FxG7WEAI/review',
+  googleProfileUrl: 'https://www.google.com/maps?cid=15451503174571346843',
 }
 
 export const nav = [

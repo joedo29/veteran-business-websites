@@ -1,6 +1,7 @@
 'use client'
 
 import { FormEvent, useEffect, useRef, useState } from 'react'
+import { site } from '@/lib/site'
 
 // Contact form styled as a military "request for service" document: stamped header strip,
 // numbered sections, dog-tag radio chips instead of dropdowns, and a rubber stamp on success.
@@ -97,7 +98,10 @@ export default function ContactForm() {
             <span>Received</span>
           </div>
           <h2>Thank you. Your request is in.</h2>
-          <p>I&apos;ll reply within 2 business days to set up your 20-minute briefing call.</p>
+          <p>I&apos;ll reply within 2 business days. Want to skip the wait? Pick a time for your 20-minute briefing call now.</p>
+          <a href={site.bookingUrl} className="btn btn-gold rf-book" target="_blank" rel="noopener">
+            Book My Briefing Call
+          </a>
         </div>
       </div>
     )
