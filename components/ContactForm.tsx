@@ -52,7 +52,6 @@ function Header() {
     <div className="rf-head" aria-hidden="true">
       <span className="rf-hole" />
       <span className="rf-title">Request for Service</span>
-      <span className="rf-code">Form DT-50</span>
     </div>
   )
 }
