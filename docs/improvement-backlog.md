@@ -6,6 +6,24 @@ Benchmark: the first Google result for "website design near me" (a Colorado Spri
 reviewed 2026-12-02). Our edge over them: $50/month with no upfront fee vs. their $1,850+ one-time
 price, and a focus on veteran-owned businesses.
 
+## Focus: SEO (Joe, 2026-12-06)
+
+Joe wants dogtagsites.com found when people search "web design" / "website design" plus a city.
+SEO work comes first every run, ahead of other items. The main lever is local landing pages:
+
+- City pages live in `lib/cities.ts` and render at `/web-design/<city>-co`; the hub is `/service-area`.
+  To add a city, move it from `plannedCities` into `cities` with its own facts (county, region,
+  landmarks or local economy, nearby military installations if any, 3 site ideas, nearby slugs) and
+  add its slug to the `nearby` list of 1-2 neighboring pages. The sitemap picks it up automatically.
+- Add **2 city pages per run** (largest cities first: Aurora, Lakewood, Thornton, Arvada,
+  Westminster, Pueblo, Centennial, Boulder, ...), then continue with other SEO items.
+- Every city page must be genuinely different: Google treats name-swapped pages as doorway pages and
+  can demote the whole site. Use only facts you can verify; when unsure, leave it out.
+- Never imply an office or in-person presence in a city. Joe works remotely by phone, text and video.
+- Other SEO items to work through between cities: internal links to city pages from relevant
+  homepage/about copy, "web design for <industry>" pages, Open Graph images per page, page speed
+  (Lighthouse), and checking Search Console data if Joe shares it.
+
 ## Rules for each run
 
 1. Pick the **first unchecked item in "Up next"** that is not blocked. Do only that item (or split it
@@ -20,6 +38,10 @@ price, and a focus on veteran-owned businesses.
 5. If an item needs something only Joe can provide, move it to "Needs Joe" with the exact question.
 
 ## Up next (Claude can do these)
+
+- [ ] City pages, 2 per run, from `plannedCities` in `lib/cities.ts` (see Focus above).
+- [ ] Link to `/service-area` from the homepage (a short "Serving Colorado and nationwide" line near
+      the FAQ or footer CTA) so the city pages get internal links beyond the footer.
 
 - [ ] Hero trust strip: replace "Month to month" with three short facts visitors scan first:
       no setup fee, month to month, your domain stays yours.
@@ -53,6 +75,8 @@ price, and a focus on veteran-owned businesses.
 - [ ] **Google Search Console and Bing Webmaster Tools**: verify dogtagsites.com and submit
       `https://dogtagsites.com/sitemap.xml`.
 - [ ] **Primary domain**: in Vercel set `dogtagsites.com` (no www) as primary and redirect `www`.
+- [ ] **Search Console**: once the new pages deploy, request indexing for `/service-area` and
+      resubmit the sitemap. Share the Performance report (queries) so runs can target real searches.
 - [ ] **Where you are based** (city/state) for a "Serving veteran-owned businesses nationwide from
       ___" line and the structured data.
 
@@ -76,3 +100,7 @@ price, and a focus on veteran-owned businesses.
 - 2026-12-02 (daily run, test): Replaced the "Current website" question with "What do you need?" and
   put the answer in the email subject line, so Joe can see the type of job before opening the email.
 - 2026-12-02: Joe provided his phone number; added call/text links site-wide. Schedule changed to weekly.
+- 2026-12-06: SEO focus added at Joe's request. Built `/service-area` and 10 Colorado city pages
+  (Denver, Colorado Springs, Lone Tree, Parker, Castle Rock, Highlands Ranch, Fort Collins, Loveland,
+  Greeley, Longmont) with unique local copy, Service + Breadcrumb + FAQ structured data, canonical
+  URLs and sitemap entries. Footer links to the service area.

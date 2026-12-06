@@ -15,6 +15,7 @@ export default function Footer() {
           <Link href="/#included">What&apos;s Included</Link>
           <Link href="/#process">How It Works</Link>
           <Link href="/about">About Joe</Link>
+          <Link href="/service-area">Service Area</Link>
           <Link href="/contact">Contact</Link>
           <Link href="/privacy">Privacy</Link>
           <a href={site.soldierToMillionaire} target="_blank" rel="noopener">Soldier to Millionaire ↗</a>
