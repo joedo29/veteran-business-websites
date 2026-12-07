@@ -43,7 +43,7 @@ export default function About() {
       <section className="section">
         <div className="container about-grid">
           <div className="about-photo">
-            <Image src="/images/joe-do.jpg" alt="Joe Do in U.S. Army uniform" width={1023} height={1537} priority sizes="(min-width: 860px) 380px, 90vw" />
+            <Image src="/images/joe-do-2.jpg" alt="Joe Do in U.S. Army uniform" width={1023} height={1537} priority sizes="(min-width: 860px) 380px, 90vw" />
           </div>
           <div className="prose">
             <p>

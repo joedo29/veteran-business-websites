@@ -160,7 +160,7 @@ export default function Home() {
       <section className="section">
         <div className="container about-grid">
           <div className="about-photo">
-            <Image src="/images/joe-do.jpg" alt="Joe Do in U.S. Army uniform" width={1023} height={1537} sizes="(min-width: 860px) 380px, 90vw" />
+            <Image src="/images/joe-do-2.jpg" alt="Joe Do in U.S. Army uniform" width={1023} height={1537} sizes="(min-width: 860px) 380px, 90vw" />
           </div>
           <div>
             <p className="eyebrow eyebrow-army">Who builds your site</p>
