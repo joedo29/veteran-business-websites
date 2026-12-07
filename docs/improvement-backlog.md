@@ -15,8 +15,9 @@ SEO work comes first every run, ahead of other items. The main lever is local la
   To add a city, move it from `plannedCities` into `cities` with its own facts (county, region,
   landmarks or local economy, nearby military installations if any, 3 site ideas, nearby slugs) and
   add its slug to the `nearby` list of 1-2 neighboring pages. The sitemap picks it up automatically.
-- Add **2 city pages per run** (largest cities first: Aurora, Lakewood, Thornton, Arvada,
-  Westminster, Pueblo, Centennial, Boulder, ...), then continue with other SEO items.
+- Add **2 city pages per run** (largest cities first: Thornton, Arvada, Westminster, Pueblo,
+  Centennial, Boulder, ...), then continue with other SEO items. Joe's goal: 20 city pages that match
+  the 20 service areas on his Google Business Profile. Once 20 exist, stop adding cities unless Joe asks.
 - Every city page must be genuinely different: Google treats name-swapped pages as doorway pages and
   can demote the whole site. Use only facts you can verify; when unsure, leave it out.
 - Never imply an office or in-person presence in a city. Joe works remotely by phone, text and video.
@@ -109,3 +110,4 @@ SEO work comes first every run, ahead of other items. The main lever is local la
 - 2026-12-06: Joe shared his Google Business Profile and Cal.com booking link. Added "Book a 20-Minute
   Call" buttons (contact page, form success, every closing CTA), a "Review us on Google" footer link,
   and the profile in the structured data (`sameAs`).
+- 2026-12-07: Added Aurora and Lakewood city pages (12 of 20), linked from Denver and Parker.

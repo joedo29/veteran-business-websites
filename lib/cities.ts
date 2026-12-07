@@ -36,7 +36,7 @@ export const cities: City[] = [
       { title: 'Hours and parking', body: 'For a shop or restaurant: hours, parking and the nearest light rail stop, right on the home page.' },
       { title: 'Licenses up front', body: 'For trades and professional services: license and insurance details where a careful customer looks for them.' },
     ],
-    nearby: ['lone-tree-co', 'highlands-ranch-co', 'parker-co', 'longmont-co'],
+    nearby: ['aurora-co', 'lakewood-co', 'lone-tree-co', 'highlands-ranch-co', 'parker-co', 'longmont-co'],
   },
   {
     slug: 'colorado-springs-co',
@@ -86,7 +86,7 @@ export const cities: City[] = [
       { title: 'Easy to book', body: 'A short request form or a booking link, so busy parents can reach you after the kids are in bed.' },
       { title: 'Mainstreet details', body: 'For shops and restaurants on or near Mainstreet: hours, events and parking in one place.' },
     ],
-    nearby: ['lone-tree-co', 'castle-rock-co', 'highlands-ranch-co', 'colorado-springs-co'],
+    nearby: ['aurora-co', 'lone-tree-co', 'castle-rock-co', 'highlands-ranch-co', 'colorado-springs-co'],
   },
   {
     slug: 'castle-rock-co',
@@ -190,12 +190,46 @@ export const cities: City[] = [
     ],
     nearby: ['fort-collins-co', 'loveland-co', 'greeley-co', 'denver-co'],
   },
+  {
+    slug: 'aurora-co',
+    name: 'Aurora',
+    county: 'Arapahoe, Adams and Douglas Counties',
+    region: 'Denver Metro',
+    intro: [
+      'Aurora is the third-largest city in Colorado and stretches across three counties on the east side of the metro. It is home to the University of Colorado Anschutz Medical Campus and some of the most diverse neighborhoods in the state.',
+      'Along East Colfax and Havana Street you will find restaurants, markets and shops run by owners from all over the world. Customers there search in more than one language, and a clear website helps them find you and trust you before they walk in.',
+    ],
+    military:
+      'Buckley Space Force Base is in Aurora, and so is the Rocky Mountain Regional VA Medical Center, so the city has a large community of service members, veterans and their families.',
+    ideas: [
+      { title: 'More than one language', body: 'If your customers speak Spanish, Korean, Amharic or another language, we can plan translated versions of your key pages on the briefing call.' },
+      { title: 'Near the medical campus', body: 'For clinics, pharmacies and services near Anschutz or the VA: hours, parking and how to book, easy to find on a phone.' },
+      { title: 'Military-friendly, said clearly', body: 'If you serve the Buckley community or offer a military discount, put it on the site with the details.' },
+    ],
+    nearby: ['denver-co', 'parker-co', 'lone-tree-co', 'lakewood-co'],
+  },
+  {
+    slug: 'lakewood-co',
+    name: 'Lakewood',
+    county: 'Jefferson County',
+    region: 'Denver Metro',
+    intro: [
+      'Lakewood is the largest city in Jefferson County and sits between Denver and the foothills. It is home to the Belmar shopping district, Bear Creek Lake Park and the Denver Federal Center, a large campus of federal agencies.',
+      'Its location puts local businesses on the edge of two markets: the city to the east and the foothill towns to the west. Contractors, landscapers and home service companies here often cover both.',
+    ],
+    ideas: [
+      { title: 'City and foothills', body: 'If you work in Golden, Morrison, Evergreen or up the canyons, list those areas so customers there know you come to them.' },
+      { title: 'Belmar shops and restaurants', body: 'Hours, menus, events and parking for businesses in and around Belmar, kept current every month.' },
+      { title: 'Before and after photos', body: 'For remodelers, roofers and landscapers: a gallery of real projects that shows the quality of your work.' },
+    ],
+    nearby: ['denver-co', 'aurora-co', 'highlands-ranch-co'],
+  },
 ]
 
 // Other Colorado cities served (remote service covers the whole state). No page yet; the weekly
 // improvement job adds pages for these over time, moving each one into `cities` above.
 export const plannedCities = [
-  'Aurora', 'Lakewood', 'Thornton', 'Arvada', 'Westminster', 'Pueblo', 'Centennial', 'Boulder',
+  'Thornton', 'Arvada', 'Westminster', 'Pueblo', 'Centennial', 'Boulder',
   'Broomfield', 'Littleton', 'Englewood', 'Castle Pines', 'Commerce City', 'Brighton', 'Erie',
   'Windsor', 'Monument', 'Fountain', 'Grand Junction', 'Durango', 'Golden', 'Evergreen',
 ]
