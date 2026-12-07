@@ -306,7 +306,7 @@ export const cities: City[] = [
       { title: 'Winter-ready updates', body: 'The Palmer Divide gets snow. Closures, delays and snow-removal services can go on your site the same day you text me.' },
       { title: 'Veteran-owned, front and center', body: 'If you served, say so. Many neighbors here did too.' },
     ],
-    nearby: ['colorado-springs-co', 'castle-rock-co', 'woodland-park-co'],
+    nearby: ['palmer-lake-co', 'colorado-springs-co', 'castle-rock-co', 'woodland-park-co'],
   },
   {
     slug: 'manitou-springs-co',
@@ -408,7 +408,7 @@ export const cities: City[] = [
       { title: 'Shift-friendly hours', body: 'Many locals work shifts. Clear hours and an easy request form help them reach you when they are off.' },
       { title: 'Fremont County coverage', body: 'If you also serve Florence, Penrose and the surrounding area, list those towns on your site.' },
     ],
-    nearby: ['penrose-co', 'pueblo-co', 'colorado-springs-co'],
+    nearby: ['florence-co', 'penrose-co', 'pueblo-co', 'colorado-springs-co'],
   },
   {
     slug: 'penrose-co',
@@ -424,7 +424,7 @@ export const cities: City[] = [
       { title: 'Rural service area', body: 'If you drive to customers, list the towns and roads you cover, from Florence to Pueblo West.' },
       { title: 'Simple and current', body: 'A small site with your services, photos and phone number, kept up to date every month.' },
     ],
-    nearby: ['canon-city-co', 'pueblo-co', 'colorado-springs-co'],
+    nearby: ['florence-co', 'canon-city-co', 'pueblo-co', 'colorado-springs-co'],
   },
   {
     slug: 'fairplay-co',
@@ -442,12 +442,46 @@ export const cities: City[] = [
     ],
     nearby: ['woodland-park-co', 'colorado-springs-co', 'castle-rock-co'],
   },
+  {
+    slug: 'palmer-lake-co',
+    name: 'Palmer Lake',
+    county: 'El Paso County',
+    region: 'Pikes Peak',
+    intro: [
+      'Palmer Lake is a small town tucked against the foothills just north of Monument, at the top of the Palmer Divide. Every winter since the 1930s, a lighted star on the mountainside above town has been visible for miles.',
+      'Hikers head up to the Palmer Lake reservoirs, and cyclists and runners use the Santa Fe Trail that runs through town. Local businesses serve residents and these weekend visitors alike.',
+    ],
+    military:
+      'Palmer Lake is part of the Tri-Lakes area with Monument, a short drive north of the U.S. Air Force Academy, and home to many Academy staff, active-duty families and retirees.',
+    ideas: [
+      { title: 'Trail traffic', body: 'For cafes, bike shops and outfitters: hours and what you offer, readable on a phone at the trailhead.' },
+      { title: 'Tri-Lakes coverage', body: 'If you also serve Monument, Woodmoor and Larkspur, list those areas so customers there find you.' },
+      { title: 'Small-town events', body: 'Seasonal events and holiday hours, posted the same week you text me.' },
+    ],
+    nearby: ['monument-co', 'colorado-springs-co', 'castle-rock-co'],
+  },
+  {
+    slug: 'florence-co',
+    name: 'Florence',
+    county: 'Fremont County',
+    region: 'Southern Colorado',
+    intro: [
+      'Florence is a small city in Fremont County between Cañon City and Pueblo. Its historic Main Street is lined with antique shops, galleries and cafes, and the town promotes itself as the Antique Capital of Colorado.',
+      'It grew up around coal mining and one of the earliest oil fields in the West. Today the federal prison complex just south of town is a major employer alongside the shops downtown.',
+    ],
+    ideas: [
+      { title: 'Antique and gallery shoppers', body: 'Hours, what you carry and photos of the shop, so visitors can plan a Main Street day before they arrive.' },
+      { title: 'Shift-friendly hours', body: 'Many locals work shifts. Clear hours and a simple request form help them reach you on their schedule.' },
+      { title: 'Fremont County reach', body: 'If you also serve Cañon City, Penrose and Rockvale, list those towns on your site.' },
+    ],
+    nearby: ['canon-city-co', 'penrose-co', 'pueblo-co'],
+  },
 ]
 
 // Other Colorado cities served (remote service covers the whole state). No page yet; the weekly
 // improvement job adds pages for these over time, moving each one into `cities` above.
 export const plannedCities = [
-  'Palmer Lake', 'Florence', 'Cripple Creek', 'Castle Pines', 'Littleton', 'Englewood', 'Thornton',
+  'Cripple Creek', 'Castle Pines', 'Littleton', 'Englewood', 'Thornton',
   'Boulder', 'Golden', 'Evergreen', 'Commerce City', 'Brighton', 'Erie', 'Windsor', 'Grand Junction', 'Durango',
 ]
 

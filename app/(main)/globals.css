@@ -368,6 +368,8 @@ h3 { font-size: 26px; margin-bottom: 8px; }
 .cta-inner { position: relative; }
 .cta-inner .display { font-size: clamp(36px, 8vw, 56px); }
 .cta-inner p { color: rgba(255,255,255,0.8); margin: 12px auto 26px; max-width: 520px; }
+.cta-inner .cta-area { margin: 26px auto 0; font-size: 15px; color: rgba(255,255,255,0.72); }
+.cta-area a { color: var(--gold-light); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
 
 /* Page hero */
 .page-hero { background: linear-gradient(180deg, var(--dark), var(--dark-2)); color: #fff; padding: 56px 0 52px; border-bottom: 4px solid var(--gold); }

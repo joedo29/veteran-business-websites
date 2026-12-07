@@ -20,8 +20,8 @@ SEO work comes first every run, ahead of other items. The main lever is local la
   Penrose, Fairplay, Highlands Ranch, Manitou Springs, Colorado Springs, Cañon City,
   Security-Widefield, Woodland Park. Keep these pages. Lone Tree and the Northern Colorado pages are
   extra (not on the profile).
-- Add **2 city pages per run** from `plannedCities`, closest to Colorado Springs first (Palmer Lake,
-  Florence, Cripple Creek, Castle Pines, Littleton, ...), then continue with other SEO items.
+- Add **2 city pages per run** from `plannedCities`, closest to Colorado Springs first (Cripple Creek,
+  Castle Pines, Littleton, Englewood, ...), then continue with other SEO items.
 - Every city page must be genuinely different: Google treats name-swapped pages as doorway pages and
   can demote the whole site. Use only facts you can verify; when unsure, leave it out.
 - Never imply an office or in-person presence in a city. Joe works remotely by phone, text and video.
@@ -45,8 +45,8 @@ SEO work comes first every run, ahead of other items. The main lever is local la
 ## Up next (Claude can do these)
 
 - [ ] City pages, 2 per run, from `plannedCities` in `lib/cities.ts` (see Focus above).
-- [ ] Link to `/service-area` from the homepage (a short "Serving Colorado and nationwide" line near
-      the FAQ or footer CTA) so the city pages get internal links beyond the footer.
+- [ ] Homepage has no canonical URL (other pages do). Add `alternates: { canonical: '/' }` in a
+      `metadata` export on `app/(main)/page.tsx` (not in the layout, or every page would point to `/`).
 
 - [ ] Hero trust strip: replace "Month to month" with three short facts visitors scan first:
       no setup fee, month to month, your domain stays yours.
@@ -89,6 +89,8 @@ SEO work comes first every run, ahead of other items. The main lever is local la
 
 ## Done
 
+- [x] 2026-12-07 Homepage closing call-to-action links to `/service-area` ("Find your city").
+
 - [x] 2026-12-02 Comparison section "Three ways to get a website" (Dogtag Sites vs. DIY builder vs.
       typical agency), stacked cards on phones.
 - [x] 2026-12-02 Four new buyer FAQs (agency cost, hosting, keeping Google rankings on a rebuild,
@@ -117,3 +119,6 @@ SEO work comes first every run, ahead of other items. The main lever is local la
 - 2026-12-07: Added Aurora and Lakewood city pages (12 of 20), linked from Denver and Parker.
 - 2026-12-07: Added 13 city pages so all 20 Google Business Profile service areas have one (25 city
   pages total). New "Southern Colorado" group on /service-area; neighbors cross-linked.
+- 2026-12-07 (weekly run): Added Palmer Lake and Florence city pages (27 city pages), linked from
+  Monument, Cañon City and Penrose. Homepage CTA now links to the service area. Found the homepage
+  has no canonical URL; queued it as the next SEO item.

@@ -207,6 +207,10 @@ export default function Home() {
             <a href={site.bookingUrl} className="btn btn-ghost" target="_blank" rel="noopener">Book a 20-Minute Call</a>
             <a href={site.phoneHref} className="btn btn-ghost">Call {site.phone}</a>
           </div>
+          <p className="cta-area">
+            Serving businesses across Colorado, from Denver to Colorado Springs and Pueblo, and veteran-owned businesses
+            nationwide. <Link href="/service-area">Find your city</Link>
+          </p>
         </div>
       </section>
     </>
