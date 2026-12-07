@@ -8,7 +8,7 @@ export type City = {
   slug: string
   name: string
   county: string
-  region: 'Denver Metro' | 'Pikes Peak' | 'Northern Colorado'
+  region: 'Denver Metro' | 'Pikes Peak' | 'Southern Colorado' | 'Northern Colorado'
   intro: string[]
   military?: string
   ideas: { title: string; body: string }[]
@@ -17,7 +17,7 @@ export type City = {
 
 export const state = { name: 'Colorado', abbr: 'CO' }
 
-export const regions: City['region'][] = ['Denver Metro', 'Northern Colorado', 'Pikes Peak']
+export const regions: City['region'][] = ['Denver Metro', 'Pikes Peak', 'Southern Colorado', 'Northern Colorado']
 
 export const cities: City[] = [
   {
@@ -36,7 +36,7 @@ export const cities: City[] = [
       { title: 'Hours and parking', body: 'For a shop or restaurant: hours, parking and the nearest light rail stop, right on the home page.' },
       { title: 'Licenses up front', body: 'For trades and professional services: license and insurance details where a careful customer looks for them.' },
     ],
-    nearby: ['aurora-co', 'lakewood-co', 'lone-tree-co', 'highlands-ranch-co', 'parker-co', 'longmont-co'],
+    nearby: ['arvada-co', 'westminster-co', 'aurora-co', 'lakewood-co', 'lone-tree-co', 'highlands-ranch-co'],
   },
   {
     slug: 'colorado-springs-co',
@@ -54,7 +54,7 @@ export const cities: City[] = [
       { title: 'Built for PCS season', body: 'New arrivals search from their phones before they know the city. A fast mobile site with your service area answers their first questions.' },
       { title: 'Military discounts', body: 'If you offer one, put it on the site with the details, so nobody has to call to ask.' },
     ],
-    nearby: ['castle-rock-co', 'parker-co', 'denver-co'],
+    nearby: ['fountain-co', 'monument-co', 'manitou-springs-co', 'security-widefield-co', 'pueblo-co', 'castle-rock-co'],
   },
   {
     slug: 'lone-tree-co',
@@ -70,7 +70,7 @@ export const cities: City[] = [
       { title: 'Health and professional services', body: 'For clinics and offices near Sky Ridge or the business parks: services, insurance notes and how to book.' },
       { title: 'South metro coverage', body: 'Many Lone Tree businesses also serve Highlands Ranch, Centennial and Parker. Your site can say that plainly.' },
     ],
-    nearby: ['highlands-ranch-co', 'parker-co', 'castle-rock-co', 'denver-co'],
+    nearby: ['centennial-co', 'highlands-ranch-co', 'parker-co', 'castle-rock-co', 'denver-co'],
   },
   {
     slug: 'parker-co',
@@ -104,7 +104,7 @@ export const cities: City[] = [
       { title: 'Welcome new residents', body: 'A simple "new to Castle Rock?" section for the services newcomers look for first.' },
       { title: 'Current hours and prices', body: 'Hours, menus and prices that stay up to date, because I make the updates for you every month.' },
     ],
-    nearby: ['parker-co', 'lone-tree-co', 'colorado-springs-co', 'highlands-ranch-co'],
+    nearby: ['monument-co', 'parker-co', 'lone-tree-co', 'colorado-springs-co', 'highlands-ranch-co'],
   },
   {
     slug: 'highlands-ranch-co',
@@ -120,7 +120,7 @@ export const cities: City[] = [
       { title: 'Trust signals', body: 'Licenses, insurance and photos of real work. Add reviews when you have real ones to share.' },
       { title: 'Fast on every phone', body: 'A site that loads quickly on a phone, since that is where most local searches start.' },
     ],
-    nearby: ['lone-tree-co', 'parker-co', 'castle-rock-co', 'denver-co'],
+    nearby: ['centennial-co', 'lone-tree-co', 'parker-co', 'castle-rock-co', 'denver-co'],
   },
   {
     slug: 'fort-collins-co',
@@ -188,7 +188,7 @@ export const cities: City[] = [
       { title: 'Main Street presence', body: 'For downtown shops and restaurants: hours, events and what is new this month.' },
       { title: 'Boulder County and beyond', body: 'If you also serve Boulder, Niwot, Berthoud or Firestone, your site can say so.' },
     ],
-    nearby: ['fort-collins-co', 'loveland-co', 'greeley-co', 'denver-co'],
+    nearby: ['broomfield-co', 'fort-collins-co', 'loveland-co', 'greeley-co', 'denver-co'],
   },
   {
     slug: 'aurora-co',
@@ -224,14 +224,231 @@ export const cities: City[] = [
     ],
     nearby: ['denver-co', 'aurora-co', 'highlands-ranch-co'],
   },
+  {
+    slug: 'arvada-co',
+    name: 'Arvada',
+    county: 'Jefferson and Adams Counties',
+    region: 'Denver Metro',
+    intro: [
+      'Arvada sits northwest of Denver, with Olde Town Arvada at its heart: a walkable historic district of shops, restaurants and breweries, now with its own stop on the G Line commuter train.',
+      'The Arvada Center brings in crowds for theater and concerts, and the neighborhoods stretch west toward the foothills. Families here look for local contractors, dentists, tutors and places to eat, usually starting with a search on their phone.',
+    ],
+    ideas: [
+      { title: 'Olde Town foot traffic', body: 'For shops and restaurants in Olde Town: hours, menus, events and the nearest parking or train stop.' },
+      { title: 'Before a show', body: 'If you are near the Arvada Center, a dinner-before-the-show note or special can bring in theatergoers.' },
+      { title: 'West side coverage', body: 'Home service companies can list the areas they cover, from Westminster and Wheat Ridge to the foothills.' },
+    ],
+    nearby: ['westminster-co', 'lakewood-co', 'broomfield-co', 'denver-co'],
+  },
+  {
+    slug: 'westminster-co',
+    name: 'Westminster',
+    county: 'Adams and Jefferson Counties',
+    region: 'Denver Metro',
+    intro: [
+      'Westminster sits along US 36 between Denver and Boulder, with Standley Lake on its west side and a commuter rail station on the B Line. It mixes established neighborhoods with newer development around the Downtown Westminster area.',
+      'Commuters pass through every day in both directions. A business here can reach customers on both ends of the corridor if its website says where it works.',
+    ],
+    ideas: [
+      { title: 'US 36 corridor', body: 'List the towns you serve between Denver and Boulder, so customers along the corridor know you cover them.' },
+      { title: 'Outdoor and recreation', body: 'For businesses tied to Standley Lake, trails or sports: seasons, rentals and what to bring.' },
+      { title: 'Quick quotes', body: 'For home services: a short quote request form that works well on a phone.' },
+    ],
+    nearby: ['arvada-co', 'broomfield-co', 'denver-co', 'longmont-co'],
+  },
+  {
+    slug: 'broomfield-co',
+    name: 'Broomfield',
+    county: 'City and County of Broomfield',
+    region: 'Denver Metro',
+    intro: [
+      'Broomfield became its own city and county in 2001, which makes it the newest county in Colorado. It sits on US 36 between Denver and Boulder, with the FlatIron Crossing shopping area and a large base of office and tech employers.',
+      'Many residents work nearby and shop close to home. A business that shows up clearly on a phone search, with its hours and location up front, has an easy edge.',
+    ],
+    ideas: [
+      { title: 'Lunch-hour customers', body: 'For restaurants and services near the office parks: hours, online ordering links and how fast you can fit someone in.' },
+      { title: 'Between two cities', body: 'If you also serve Boulder, Westminster, Louisville or Thornton, your site can say so plainly.' },
+      { title: 'Professional polish', body: 'For consultants, accountants and agencies: a clean, credible site that matches the clients you want.' },
+    ],
+    nearby: ['westminster-co', 'arvada-co', 'longmont-co', 'denver-co'],
+  },
+  {
+    slug: 'centennial-co',
+    name: 'Centennial',
+    county: 'Arapahoe County',
+    region: 'Denver Metro',
+    intro: [
+      'Centennial incorporated in 2001 and is one of the larger cities in the south metro. It includes part of the Denver Tech Center area and Centennial Airport, one of the busiest general aviation airports in the country.',
+      'Office workers, aviation businesses and established neighborhoods all sit within a few miles of each other, so local customers range from corporate clients to families.',
+    ],
+    military:
+      'The Colorado National Guard has its joint force headquarters in Centennial, and Buckley Space Force Base is a short drive northeast in Aurora.',
+    ideas: [
+      { title: 'Business-to-business', body: 'For companies that serve other businesses near the Tech Center: services, credentials and a fast way to request a quote.' },
+      { title: 'Aviation services', body: 'For flight schools, mechanics and charters near the airport: what you offer, ratings and how to book.' },
+      { title: 'South metro coverage', body: 'Many Centennial businesses also serve Littleton, Lone Tree, Highlands Ranch and Aurora.' },
+    ],
+    nearby: ['lone-tree-co', 'highlands-ranch-co', 'aurora-co', 'parker-co'],
+  },
+  {
+    slug: 'monument-co',
+    name: 'Monument',
+    county: 'El Paso County',
+    region: 'Pikes Peak',
+    intro: [
+      'Monument is a small town on I-25 north of Colorado Springs, up on the Palmer Divide. Together with Palmer Lake it makes up the Tri-Lakes area, with a historic downtown and fast-growing neighborhoods around it.',
+      'Residents often split their week between Monument and the Springs or the Denver metro, so they look for local businesses that are easy to find and quick to reach.',
+    ],
+    military:
+      'The north gate of the U.S. Air Force Academy is just south of town, and many Academy staff, active-duty families and retirees live in the Tri-Lakes area.',
+    ideas: [
+      { title: 'Tri-Lakes service area', body: 'List Monument, Palmer Lake, Woodmoor and Gleneagle so customers across the area know you serve them.' },
+      { title: 'Winter-ready updates', body: 'The Palmer Divide gets snow. Closures, delays and snow-removal services can go on your site the same day you text me.' },
+      { title: 'Veteran-owned, front and center', body: 'If you served, say so. Many neighbors here did too.' },
+    ],
+    nearby: ['colorado-springs-co', 'castle-rock-co', 'woodland-park-co'],
+  },
+  {
+    slug: 'manitou-springs-co',
+    name: 'Manitou Springs',
+    county: 'El Paso County',
+    region: 'Pikes Peak',
+    intro: [
+      'Manitou Springs sits at the foot of Pikes Peak, known for its natural mineral springs, a historic downtown, the Manitou Incline and the depot for the Pikes Peak Cog Railway.',
+      'It is a small town with a lot of visitors. Many of the people walking down Manitou Avenue found their lunch spot, gallery or tour on a phone that morning.',
+    ],
+    ideas: [
+      { title: 'Built for visitors', body: 'Hours, location and what makes you worth the stop, readable on a phone from the parking lot.' },
+      { title: 'Seasonal hours', body: 'Summer and winter schedules change. Text me and your site is updated the same week.' },
+      { title: 'Tours and bookings', body: 'For guides, lodging and experiences: a clear booking link or request form on every page.' },
+    ],
+    nearby: ['colorado-springs-co', 'woodland-park-co', 'fountain-co'],
+  },
+  {
+    slug: 'woodland-park-co',
+    name: 'Woodland Park',
+    county: 'Teller County',
+    region: 'Pikes Peak',
+    intro: [
+      'Woodland Park is the largest city in Teller County, nicknamed the City Above the Clouds at about 8,500 feet. It sits on US 24 west of Colorado Springs, surrounded by Pike National Forest.',
+      'Local businesses serve both year-round residents and travelers heading to the mountains, and many residents drive down to the Springs for work.',
+    ],
+    ideas: [
+      { title: 'Mountain service area', body: 'If you work in Divide, Florissant, Cripple Creek or down the pass, list those areas clearly.' },
+      { title: 'Road and weather updates', body: 'Closures and changed hours during storms, posted fast because you just text me.' },
+      { title: 'Cabins and outdoor trades', body: 'For builders, well and septic, firewood and outdoor outfitters: real photos of your work in the high country.' },
+    ],
+    nearby: ['manitou-springs-co', 'colorado-springs-co', 'monument-co', 'fairplay-co'],
+  },
+  {
+    slug: 'fountain-co',
+    name: 'Fountain',
+    county: 'El Paso County',
+    region: 'Pikes Peak',
+    intro: [
+      'Fountain sits along Fountain Creek just south of Colorado Springs on I-25. It started as a small farming town and has grown quickly with new neighborhoods on its east side.',
+      'Its location right next to Fort Carson shapes the community: many households are military families, and they look for local businesses they can trust while they are stationed here.',
+    ],
+    military:
+      'Fort Carson borders Fountain, and many soldiers and their families live in Fountain and nearby Security-Widefield.',
+    ideas: [
+      { title: 'Ready for PCS season', body: 'Families arriving on orders search for everything at once. Clear services, prices and a phone number help them pick you.' },
+      { title: 'Military discount details', body: 'If you offer one, spell it out on the site so nobody has to call to ask.' },
+      { title: 'Veteran-owned, said clearly', body: 'Your service and any VetCert status, where military customers will see it.' },
+    ],
+    nearby: ['security-widefield-co', 'colorado-springs-co', 'pueblo-co'],
+  },
+  {
+    slug: 'security-widefield-co',
+    name: 'Security-Widefield',
+    county: 'El Paso County',
+    region: 'Pikes Peak',
+    intro: [
+      'Security-Widefield is an unincorporated community south of Colorado Springs, made up of the neighborhoods of Security and Widefield. It is not a city on paper, but tens of thousands of people live here and search for it by name.',
+      'It sits between Colorado Springs, Fountain and Fort Carson, so local businesses serve a mix of long-time residents and military families.',
+    ],
+    military:
+      'Fort Carson is minutes away, and Peterson Space Force Base and Schriever Space Force Base are a short drive to the north and east.',
+    ideas: [
+      { title: 'Use the names people search', body: 'Security, Widefield and Security-Widefield, used naturally on your site along with Fountain and south Colorado Springs.' },
+      { title: 'Fast quotes for families', body: 'A short request form for movers, cleaners, lawn care and repairs, built for a phone.' },
+      { title: 'Military-friendly', body: 'Discounts, flexible scheduling around duty hours, or a note that you understand PCS moves.' },
+    ],
+    nearby: ['fountain-co', 'colorado-springs-co', 'pueblo-co'],
+  },
+  {
+    slug: 'pueblo-co',
+    name: 'Pueblo',
+    county: 'Pueblo County',
+    region: 'Southern Colorado',
+    intro: [
+      'Pueblo is the Pueblo County seat and the largest city in southern Colorado. Its steel mill history, the Historic Arkansas Riverwalk and its famous Pueblo chile give it a character all its own.',
+      'Local businesses range from restaurants and chile farms to trades, medical offices and shops downtown and along the Riverwalk.',
+    ],
+    military:
+      'Pueblo calls itself the Home of Heroes because four Medal of Honor recipients lived here. The city has a strong veteran community and its own VA clinic.',
+    ideas: [
+      { title: 'Riverwalk and downtown', body: 'For restaurants and shops: hours, menus, events and where to park, all easy to find on a phone.' },
+      { title: 'Chile season', body: 'For farms and markets: what is in season, where to buy and how to order, updated as the harvest changes.' },
+      { title: 'Serve southern Colorado', body: 'If you cover Cañon City, Penrose or beyond, list it so customers outside Pueblo find you too.' },
+    ],
+    nearby: ['canon-city-co', 'penrose-co', 'fountain-co', 'colorado-springs-co'],
+  },
+  {
+    slug: 'canon-city-co',
+    name: 'Cañon City',
+    county: 'Fremont County',
+    region: 'Southern Colorado',
+    intro: [
+      'Cañon City is the Fremont County seat, just east of the Royal Gorge Bridge and Park on the Arkansas River. Rafting, hiking and the Royal Gorge Route Railroad bring visitors in every season.',
+      'It is also home to many of the state prisons in Colorado, with the federal prison complex in nearby Florence, and corrections is a major local employer. The Museum of Colorado Prisons tells that story downtown.',
+    ],
+    ideas: [
+      { title: 'Royal Gorge visitors', body: 'For outfitters, lodging and restaurants: what you offer, seasons and how to book, ready for visitors searching on the road.' },
+      { title: 'Shift-friendly hours', body: 'Many locals work shifts. Clear hours and an easy request form help them reach you when they are off.' },
+      { title: 'Fremont County coverage', body: 'If you also serve Florence, Penrose and the surrounding area, list those towns on your site.' },
+    ],
+    nearby: ['penrose-co', 'pueblo-co', 'colorado-springs-co'],
+  },
+  {
+    slug: 'penrose-co',
+    name: 'Penrose',
+    county: 'Fremont County',
+    region: 'Southern Colorado',
+    intro: [
+      'Penrose is a small unincorporated community in Fremont County on US 50, between Cañon City and Pueblo. It has a long history of fruit orchards and is now known for rural acreage and small farms.',
+      'Small towns run on word of mouth, but people still check online before they call. A simple, current website makes a small business look as established as it is.',
+    ],
+    ideas: [
+      { title: 'Farm and ranch', body: 'For orchards, farm stands and ranches: what you sell, when, and how to buy or pick up.' },
+      { title: 'Rural service area', body: 'If you drive to customers, list the towns and roads you cover, from Florence to Pueblo West.' },
+      { title: 'Simple and current', body: 'A small site with your services, photos and phone number, kept up to date every month.' },
+    ],
+    nearby: ['canon-city-co', 'pueblo-co', 'colorado-springs-co'],
+  },
+  {
+    slug: 'fairplay-co',
+    name: 'Fairplay',
+    county: 'Park County',
+    region: 'Southern Colorado',
+    intro: [
+      'Fairplay is the Park County seat, a mountain town in the South Park basin at nearly 10,000 feet. It began as a gold mining camp, and the South Park City museum preserves that history.',
+      'Ranching, tourism and travelers on US 285 and Highway 9 keep local businesses going, and many customers are passing through on their way to the mountains or the ski areas.',
+    ],
+    ideas: [
+      { title: 'Catch the travelers', body: 'Hours, location and what you offer, easy to read on a phone from a car on US 285.' },
+      { title: 'Seasons and weather', body: 'Winter closures and summer hours, updated the same week you text me.' },
+      { title: 'Wide service area', body: 'If you cover Alma, Jefferson, Hartsel or the rest of Park County, list it on your site.' },
+    ],
+    nearby: ['woodland-park-co', 'colorado-springs-co', 'castle-rock-co'],
+  },
 ]
 
 // Other Colorado cities served (remote service covers the whole state). No page yet; the weekly
 // improvement job adds pages for these over time, moving each one into `cities` above.
 export const plannedCities = [
-  'Thornton', 'Arvada', 'Westminster', 'Pueblo', 'Centennial', 'Boulder',
-  'Broomfield', 'Littleton', 'Englewood', 'Castle Pines', 'Commerce City', 'Brighton', 'Erie',
-  'Windsor', 'Monument', 'Fountain', 'Grand Junction', 'Durango', 'Golden', 'Evergreen',
+  'Palmer Lake', 'Florence', 'Cripple Creek', 'Castle Pines', 'Littleton', 'Englewood', 'Thornton',
+  'Boulder', 'Golden', 'Evergreen', 'Commerce City', 'Brighton', 'Erie', 'Windsor', 'Grand Junction', 'Durango',
 ]
 
 export const getCity = (slug: string) => cities.find((c) => c.slug === slug)
