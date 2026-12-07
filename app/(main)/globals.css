@@ -520,7 +520,8 @@ h3 { font-size: 26px; margin-bottom: 8px; }
 .rf-chips { border: 0; min-width: 0; display: grid; gap: 10px; }
 .rf-chips legend { margin-bottom: 10px; }
 .rf-chip-row { display: flex; flex-wrap: wrap; gap: 10px; }
-.rf-chip { position: relative; cursor: pointer; }
+.rf-chip { position: relative; display: inline-flex; border-radius: 999px; cursor: pointer; -webkit-tap-highlight-color: transparent; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+.rf { -webkit-tap-highlight-color: transparent; }
 .rf-chip input { position: absolute; opacity: 0; width: 1px; height: 1px; }
 .rf-chip-tag {
   display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 10px 16px 10px 12px;
@@ -530,7 +531,8 @@ h3 { font-size: 26px; margin-bottom: 8px; }
   transition: border-color .2s, box-shadow .2s, transform .15s, background .2s, color .2s;
 }
 .rf-chip-tag i { flex: none; width: 12px; height: 12px; border-radius: 50%; background: #fff; box-shadow: inset 0 1px 3px rgba(0,0,0,0.45), 0 0 0 2px rgba(0,0,0,0.06); transition: background .2s, box-shadow .2s; }
-.rf-chip:hover .rf-chip-tag { border-color: var(--army-light); transform: translateY(-1px); }
+@media (hover: hover) { .rf-chip:hover .rf-chip-tag { border-color: var(--army-light); transform: translateY(-1px); } }
+.rf-chip:active .rf-chip-tag { transform: scale(0.97); }
 .rf-chip input:checked + .rf-chip-tag {
   color: #fff; border-color: #1a1f14;
   background: repeating-linear-gradient(90deg, rgba(255,255,255,0.04) 0 1px, transparent 1px 3px), linear-gradient(135deg, var(--army-light) 0%, var(--army) 100%);
