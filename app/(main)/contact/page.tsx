@@ -3,6 +3,7 @@ import ContactForm from '@/components/ContactForm'
 import { site } from '@/lib/site'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/contact' },
   title: 'Request Your Website',
   description: `Tell Joe about your business and get a website built, hosted and maintained for $${site.price} a month.`,
 }

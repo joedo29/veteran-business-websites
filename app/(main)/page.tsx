@@ -1,3 +1,4 @@
+import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import { comparison, faqs, included, site, steps } from '@/lib/site'
@@ -5,6 +6,8 @@ import Portfolio from '@/components/Portfolio'
 import Timeline from '@/components/Timeline'
 import RevealGrid from '@/components/RevealGrid'
 import SwingTag from '@/components/SwingTag'
+
+export const metadata: Metadata = { alternates: { canonical: '/' } }
 
 // FAQ structured data so search engines (and AI answers) can read the questions directly.
 const faqJsonLd = {

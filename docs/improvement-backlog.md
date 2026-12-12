@@ -45,8 +45,6 @@ SEO work comes first every run, ahead of other items. The main lever is local la
 ## Up next (Claude can do these)
 
 - [ ] City pages, 2 per run, from `plannedCities` in `lib/cities.ts` (see Focus above).
-- [ ] Homepage has no canonical URL (other pages do). Add `alternates: { canonical: '/' }` in a
-      `metadata` export on `app/(main)/page.tsx` (not in the layout, or every page would point to `/`).
 
 - [ ] Hero trust strip: replace "Month to month" with three short facts visitors scan first:
       no setup fee, month to month, your domain stays yours.
@@ -89,6 +87,9 @@ SEO work comes first every run, ahead of other items. The main lever is local la
 
 ## Done
 
+- [x] 2026-12-12 Canonical URLs on home, About, Contact and Privacy; robots.txt blocks `/api/`;
+      sitemap no longer sends a fake lastModified (build time) for every page.
+
 - [x] 2026-12-07 Homepage closing call-to-action links to `/service-area` ("Find your city").
 
 - [x] 2026-12-02 Comparison section "Three ways to get a website" (Dogtag Sites vs. DIY builder vs.
@@ -122,3 +123,6 @@ SEO work comes first every run, ahead of other items. The main lever is local la
 - 2026-12-07 (weekly run): Added Palmer Lake and Florence city pages (27 city pages), linked from
   Monument, Cañon City and Penrose. Homepage CTA now links to the service area. Found the homepage
   has no canonical URL; queued it as the next SEO item.
+- 2026-12-12: Joe asked why some pages are not indexed. Live audit: all 32 sitemap URLs return 200;
+  home/about/contact/privacy had no canonical (fixed). Sample sites are noindex on purpose; www/http
+  and trailing-slash URLs redirect (expected "Page with redirect").

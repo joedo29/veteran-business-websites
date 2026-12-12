@@ -6,6 +6,7 @@ import Timeline, { type TimelineItem } from '@/components/Timeline'
 import RevealGrid from '@/components/RevealGrid'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/about' },
   title: 'About Joe Do',
   description:
     'Joe Do came to the U.S. from Vietnam in 2008, built a career in software and data engineering, grew his net worth to $750,000 by 38, and enlisted in the U.S. Army in 2026.',

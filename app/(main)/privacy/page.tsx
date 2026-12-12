@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import { site } from '@/lib/site'
 
-export const metadata: Metadata = { title: 'Privacy Policy' }
+export const metadata: Metadata = { title: 'Privacy Policy', alternates: { canonical: '/privacy' } }
 
 export default function Privacy() {
   return (
