@@ -20,8 +20,8 @@ SEO work comes first every run, ahead of other items. The main lever is local la
   Penrose, Fairplay, Highlands Ranch, Manitou Springs, Colorado Springs, Cañon City,
   Security-Widefield, Woodland Park. Keep these pages. Lone Tree and the Northern Colorado pages are
   extra (not on the profile).
-- Add **2 city pages per run** from `plannedCities`, closest to Colorado Springs first (Cripple Creek,
-  Castle Pines, Littleton, Englewood, ...), then continue with other SEO items.
+- Add **2 city pages per run** from `plannedCities`, closest to Colorado Springs first (Littleton,
+  Englewood, Thornton, Golden, ...), then continue with other SEO items.
 - Every city page must be genuinely different: Google treats name-swapped pages as doorway pages and
   can demote the whole site. Use only facts you can verify; when unsure, leave it out.
 - Never imply an office or in-person presence in a city. Joe works remotely by phone, text and video.
@@ -49,8 +49,6 @@ SEO work comes first every run, ahead of other items. The main lever is local la
 - [ ] Hero trust strip: replace "Month to month" with three short facts visitors scan first:
       no setup fee, month to month, your domain stays yours.
 - [ ] Mobile sticky call-to-action bar on the homepage ("Request your website"), hidden on desktop.
-- [ ] Enrich the homepage structured data: `areaServed` (United States), `priceRange`, `founder`,
-      `sameAs` (soldiertomillionaire.com), `makesOffer` with the $50/month plan.
 - [ ] Industry pages under `/websites-for/<industry>` (contractors, law and tax offices, restaurants,
       health care, retail). One per run. Each needs unique, useful copy: what that kind of business
       needs on its site, the matching sample site, and 3 industry FAQs. No thin copy-paste pages.
@@ -86,6 +84,9 @@ SEO work comes first every run, ahead of other items. The main lever is local la
       ___" line and the structured data.
 
 ## Done
+
+- [x] 2026-12-14 Site-wide structured data: `areaServed` (Colorado, every city page, United States)
+      and `priceRange`; `founder`, `sameAs` and the $50 offer were already there.
 
 - [x] 2026-12-12 Canonical URLs on home, About, Contact and Privacy; robots.txt blocks `/api/`;
       sitemap no longer sends a fake lastModified (build time) for every page.
@@ -126,3 +127,5 @@ SEO work comes first every run, ahead of other items. The main lever is local la
 - 2026-12-12: Joe asked why some pages are not indexed. Live audit: all 32 sitemap URLs return 200;
   home/about/contact/privacy had no canonical (fixed). Sample sites are noindex on purpose; www/http
   and trailing-slash URLs redirect (expected "Page with redirect").
+- 2026-12-14 (weekly run): Added Cripple Creek and Castle Pines city pages (29 city pages), linked
+  from Woodland Park, Castle Rock and Lone Tree. Structured data now lists every served city.

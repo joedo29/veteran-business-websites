@@ -3,6 +3,7 @@ import { Analytics } from '@vercel/analytics/next'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import { site } from '@/lib/site'
+import { cities, state } from '@/lib/cities'
 import './fonts.css'
 import './globals.css'
 
@@ -31,6 +32,12 @@ const jsonLd = {
   description: site.description,
   founder: { '@type': 'Person', name: site.owner },
   sameAs: [site.googleProfileUrl, site.soldierToMillionaire],
+  priceRange: `$${site.price}/month`,
+  areaServed: [
+    { '@type': 'State', name: state.name },
+    ...cities.map((c) => ({ '@type': 'City', name: `${c.name}, ${state.name}` })),
+    { '@type': 'Country', name: 'United States' },
+  ],
   offers: { '@type': 'Offer', price: site.price, priceCurrency: 'USD', description: 'Website design, hosting and maintenance, billed monthly' },
 }
 

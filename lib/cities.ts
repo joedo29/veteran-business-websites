@@ -70,7 +70,7 @@ export const cities: City[] = [
       { title: 'Health and professional services', body: 'For clinics and offices near Sky Ridge or the business parks: services, insurance notes and how to book.' },
       { title: 'South metro coverage', body: 'Many Lone Tree businesses also serve Highlands Ranch, Centennial and Parker. Your site can say that plainly.' },
     ],
-    nearby: ['centennial-co', 'highlands-ranch-co', 'parker-co', 'castle-rock-co', 'denver-co'],
+    nearby: ['castle-pines-co', 'centennial-co', 'highlands-ranch-co', 'parker-co', 'castle-rock-co', 'denver-co'],
   },
   {
     slug: 'parker-co',
@@ -104,7 +104,7 @@ export const cities: City[] = [
       { title: 'Welcome new residents', body: 'A simple "new to Castle Rock?" section for the services newcomers look for first.' },
       { title: 'Current hours and prices', body: 'Hours, menus and prices that stay up to date, because I make the updates for you every month.' },
     ],
-    nearby: ['monument-co', 'parker-co', 'lone-tree-co', 'colorado-springs-co', 'highlands-ranch-co'],
+    nearby: ['castle-pines-co', 'monument-co', 'parker-co', 'lone-tree-co', 'colorado-springs-co', 'highlands-ranch-co'],
   },
   {
     slug: 'highlands-ranch-co',
@@ -338,7 +338,7 @@ export const cities: City[] = [
       { title: 'Road and weather updates', body: 'Closures and changed hours during storms, posted fast because you just text me.' },
       { title: 'Cabins and outdoor trades', body: 'For builders, well and septic, firewood and outdoor outfitters: real photos of your work in the high country.' },
     ],
-    nearby: ['manitou-springs-co', 'colorado-springs-co', 'monument-co', 'fairplay-co'],
+    nearby: ['cripple-creek-co', 'manitou-springs-co', 'colorado-springs-co', 'monument-co', 'fairplay-co'],
   },
   {
     slug: 'fountain-co',
@@ -476,12 +476,44 @@ export const cities: City[] = [
     ],
     nearby: ['canon-city-co', 'penrose-co', 'pueblo-co'],
   },
+  {
+    slug: 'cripple-creek-co',
+    name: 'Cripple Creek',
+    county: 'Teller County',
+    region: 'Pikes Peak',
+    intro: [
+      'Cripple Creek is the Teller County seat, a historic gold mining town at about 9,500 feet on the back side of Pikes Peak. Its 1890s gold rush made it one of the richest mining districts in the country, and a large gold mine still operates between Cripple Creek and Victor.',
+      'Since 1991 the town has also allowed limited-stakes casinos, and visitors come for the casinos, the Mollie Kathleen Gold Mine tour, the narrow gauge railroad and the historic Bennett Avenue.',
+    ],
+    ideas: [
+      { title: 'For day-trippers', body: 'Visitors drive up from Colorado Springs for the day. Hours, location and what makes you worth the stop, readable on a phone.' },
+      { title: 'Lodging and tours', body: 'For inns, guides and attractions: a booking link or request form on every page, with seasonal hours.' },
+      { title: 'High-country trades', body: 'For contractors and services covering Teller County: the towns you reach, from Victor to Divide and Woodland Park.' },
+    ],
+    nearby: ['woodland-park-co', 'colorado-springs-co', 'manitou-springs-co'],
+  },
+  {
+    slug: 'castle-pines-co',
+    name: 'Castle Pines',
+    county: 'Douglas County',
+    region: 'Denver Metro',
+    intro: [
+      'Castle Pines sits on I-25 between Lone Tree and Castle Rock. The city incorporated in 2008 as Castle Pines North and later shortened its name, and it borders the gated Village at Castle Pines, home of the Castle Pines Golf Club, which hosted a PGA Tour event for two decades.',
+      'New neighborhoods in The Canyons on the east side are growing fast, and families moving in look for nearly every local service at once.',
+    ],
+    ideas: [
+      { title: 'Two communities, one search', body: 'Customers search for both the city and the Village. Your site can name both, along with Castle Rock and Lone Tree.' },
+      { title: 'Home services for new builds', body: 'For landscapers, window coverings, fencing and cleaners: a gallery of finished work and a quick quote form.' },
+      { title: 'Polished and professional', body: 'For financial advisors, health providers and consultants: a clean, credible site that matches the neighborhood.' },
+    ],
+    nearby: ['castle-rock-co', 'lone-tree-co', 'highlands-ranch-co', 'parker-co'],
+  },
 ]
 
 // Other Colorado cities served (remote service covers the whole state). No page yet; the weekly
 // improvement job adds pages for these over time, moving each one into `cities` above.
 export const plannedCities = [
-  'Cripple Creek', 'Castle Pines', 'Littleton', 'Englewood', 'Thornton',
+  'Littleton', 'Englewood', 'Thornton',
   'Boulder', 'Golden', 'Evergreen', 'Commerce City', 'Brighton', 'Erie', 'Windsor', 'Grand Junction', 'Durango',
 ]
 
