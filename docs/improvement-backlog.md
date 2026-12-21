@@ -20,8 +20,8 @@ SEO work comes first every run, ahead of other items. The main lever is local la
   Penrose, Fairplay, Highlands Ranch, Manitou Springs, Colorado Springs, Cañon City,
   Security-Widefield, Woodland Park. Keep these pages. Lone Tree and the Northern Colorado pages are
   extra (not on the profile).
-- Add **2 city pages per run** from `plannedCities`, closest to Colorado Springs first (Littleton,
-  Englewood, Thornton, Golden, ...), then continue with other SEO items.
+- Add **2 city pages per run** from `plannedCities`, closest to Colorado Springs first (Thornton,
+  Golden, Evergreen, Boulder, ...), then continue with other SEO items.
 - Every city page must be genuinely different: Google treats name-swapped pages as doorway pages and
   can demote the whole site. Use only facts you can verify; when unsure, leave it out.
 - Never imply an office or in-person presence in a city. Joe works remotely by phone, text and video.
@@ -60,7 +60,7 @@ SEO work comes first every run, ahead of other items. The main lever is local la
       monthly as a separate item.
 - [ ] Accessibility audit (axe-core via Playwright) of the same pages; fix the top issue found.
 - [ ] Branded 404 page with links back to Work, Pricing and Contact.
-- [ ] Breadcrumb structured data on `/about`, `/contact` and any guide or industry pages.
+- [ ] Breadcrumb structured data on any future guide or industry pages (about/contact done).
 - [ ] About page: add a short "How I work" list (one point of contact, preview before launch,
       month to month) and a link to Soldier to Millionaire.
 - [ ] Per-page Open Graph titles and descriptions for every route.
@@ -84,6 +84,8 @@ SEO work comes first every run, ahead of other items. The main lever is local la
       ___" line and the structured data.
 
 ## Done
+
+- [x] 2026-12-21 Breadcrumb structured data on `/about` and `/contact`.
 
 - [x] 2026-12-14 Site-wide structured data: `areaServed` (Colorado, every city page, United States)
       and `priceRange`; `founder`, `sameAs` and the $50 offer were already there.
@@ -129,3 +131,5 @@ SEO work comes first every run, ahead of other items. The main lever is local la
   and trailing-slash URLs redirect (expected "Page with redirect").
 - 2026-12-14 (weekly run): Added Cripple Creek and Castle Pines city pages (29 city pages), linked
   from Woodland Park, Castle Rock and Lone Tree. Structured data now lists every served city.
+- 2026-12-21 (weekly run): Added Littleton and Englewood city pages (31 city pages), linked from
+  Highlands Ranch, Denver and Centennial. Breadcrumb structured data on About and Contact.

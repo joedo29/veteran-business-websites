@@ -8,6 +8,15 @@ export const metadata: Metadata = {
   description: `Tell Joe about your business and get a website built, hosted and maintained for $${site.price} a month.`,
 }
 
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: site.url },
+    { '@type': 'ListItem', position: 2, name: 'Contact', item: `${site.url}/contact` },
+  ],
+}
+
 export default function Contact() {
   return (
     <>
@@ -41,6 +50,7 @@ export default function Contact() {
           </aside>
         </div>
       </section>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
     </>
   )
 }

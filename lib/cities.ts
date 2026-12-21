@@ -36,7 +36,7 @@ export const cities: City[] = [
       { title: 'Hours and parking', body: 'For a shop or restaurant: hours, parking and the nearest light rail stop, right on the home page.' },
       { title: 'Licenses up front', body: 'For trades and professional services: license and insurance details where a careful customer looks for them.' },
     ],
-    nearby: ['arvada-co', 'westminster-co', 'aurora-co', 'lakewood-co', 'lone-tree-co', 'highlands-ranch-co'],
+    nearby: ['englewood-co', 'arvada-co', 'westminster-co', 'aurora-co', 'lakewood-co', 'lone-tree-co'],
   },
   {
     slug: 'colorado-springs-co',
@@ -120,7 +120,7 @@ export const cities: City[] = [
       { title: 'Trust signals', body: 'Licenses, insurance and photos of real work. Add reviews when you have real ones to share.' },
       { title: 'Fast on every phone', body: 'A site that loads quickly on a phone, since that is where most local searches start.' },
     ],
-    nearby: ['centennial-co', 'lone-tree-co', 'parker-co', 'castle-rock-co', 'denver-co'],
+    nearby: ['littleton-co', 'centennial-co', 'lone-tree-co', 'parker-co', 'castle-rock-co', 'denver-co'],
   },
   {
     slug: 'fort-collins-co',
@@ -288,7 +288,7 @@ export const cities: City[] = [
       { title: 'Aviation services', body: 'For flight schools, mechanics and charters near the airport: what you offer, ratings and how to book.' },
       { title: 'South metro coverage', body: 'Many Centennial businesses also serve Littleton, Lone Tree, Highlands Ranch and Aurora.' },
     ],
-    nearby: ['lone-tree-co', 'highlands-ranch-co', 'aurora-co', 'parker-co'],
+    nearby: ['littleton-co', 'englewood-co', 'lone-tree-co', 'highlands-ranch-co', 'aurora-co', 'parker-co'],
   },
   {
     slug: 'monument-co',
@@ -508,12 +508,44 @@ export const cities: City[] = [
     ],
     nearby: ['castle-rock-co', 'lone-tree-co', 'highlands-ranch-co', 'parker-co'],
   },
+  {
+    slug: 'littleton-co',
+    name: 'Littleton',
+    county: 'Arapahoe, Douglas and Jefferson Counties',
+    region: 'Denver Metro',
+    intro: [
+      'Littleton is the Arapahoe County seat, a southwest suburb of Denver with a historic Main Street that still feels like a small town. Two light rail stations, Hudson Gardens and the South Platte River trail bring people downtown and along the river.',
+      'Many residents and businesses use a Littleton address even when they sit outside the city limits, so customers searching "Littleton" can mean anywhere from the river to the foothills.',
+    ],
+    ideas: [
+      { title: 'Main Street shops and restaurants', body: 'Hours, menus, events and parking near the downtown light rail stop, kept current every month.' },
+      { title: 'Say which Littleton', body: 'If you serve Ken Caryl, Columbine or Highlands Ranch too, name those areas so customers know you come to them.' },
+      { title: 'Family services', body: 'For dentists, tutors, pediatric clinics and coaches: services, how to book and what to expect at the first visit.' },
+    ],
+    nearby: ['englewood-co', 'highlands-ranch-co', 'centennial-co', 'lakewood-co'],
+  },
+  {
+    slug: 'englewood-co',
+    name: 'Englewood',
+    county: 'Arapahoe County',
+    region: 'Denver Metro',
+    intro: [
+      'Englewood borders Denver to the south, with a busy stretch of South Broadway lined with local shops, bars and restaurants, and CityCenter Englewood around its light rail station.',
+      'It is also a medical hub: Swedish Medical Center and Craig Hospital, known for spinal cord and brain injury rehabilitation, are both here, along with the clinics and offices that grow up around them.',
+    ],
+    ideas: [
+      { title: 'South Broadway foot traffic', body: 'For shops, bars and restaurants on Broadway: hours, what is on this week and how to find you.' },
+      { title: 'Near the hospitals', body: 'For clinics, therapists and medical suppliers: services, insurance notes and directions from the medical campus.' },
+      { title: 'City-adjacent', body: 'Many Englewood businesses also serve south Denver, Sheridan and Littleton. Your site can list them.' },
+    ],
+    nearby: ['denver-co', 'littleton-co', 'centennial-co', 'aurora-co'],
+  },
 ]
 
 // Other Colorado cities served (remote service covers the whole state). No page yet; the weekly
 // improvement job adds pages for these over time, moving each one into `cities` above.
 export const plannedCities = [
-  'Littleton', 'Englewood', 'Thornton',
+  'Thornton',
   'Boulder', 'Golden', 'Evergreen', 'Commerce City', 'Brighton', 'Erie', 'Windsor', 'Grand Junction', 'Durango',
 ]
 

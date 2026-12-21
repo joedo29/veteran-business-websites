@@ -30,6 +30,15 @@ const pillars = [
   { title: 'A long, joyful life', body: 'Live long enough and joyfully enough to enjoy it all with them. Health is part of the plan.' },
 ]
 
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: site.url },
+    { '@type': 'ListItem', position: 2, name: 'About', item: `${site.url}/about` },
+  ],
+}
+
 export default function About() {
   return (
     <>
@@ -101,6 +110,7 @@ export default function About() {
           <Link href="/contact" className="btn btn-gold">Request Your Website</Link>
         </div>
       </section>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
     </>
   )
 }
