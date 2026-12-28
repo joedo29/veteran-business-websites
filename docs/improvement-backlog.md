@@ -20,8 +20,8 @@ SEO work comes first every run, ahead of other items. The main lever is local la
   Penrose, Fairplay, Highlands Ranch, Manitou Springs, Colorado Springs, Cañon City,
   Security-Widefield, Woodland Park. Keep these pages. Lone Tree and the Northern Colorado pages are
   extra (not on the profile).
-- Add **2 city pages per run** from `plannedCities`, closest to Colorado Springs first (Thornton,
-  Golden, Evergreen, Boulder, ...), then continue with other SEO items.
+- Add **2 city pages per run** from `plannedCities`, closest to Colorado Springs first (Golden,
+  Evergreen, Commerce City, Brighton, ...), then continue with other SEO items.
 - Every city page must be genuinely different: Google treats name-swapped pages as doorway pages and
   can demote the whole site. Use only facts you can verify; when unsure, leave it out.
 - Never imply an office or in-person presence in a city. Joe works remotely by phone, text and video.
@@ -133,3 +133,5 @@ SEO work comes first every run, ahead of other items. The main lever is local la
   from Woodland Park, Castle Rock and Lone Tree. Structured data now lists every served city.
 - 2026-12-21 (weekly run): Added Littleton and Englewood city pages (31 city pages), linked from
   Highlands Ranch, Denver and Centennial. Breadcrumb structured data on About and Contact.
+- 2026-12-28 (weekly run): Added Thornton and Boulder city pages (33 city pages), linked from
+  Westminster, Broomfield and Longmont. 8 cities left in `plannedCities`.

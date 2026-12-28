@@ -188,7 +188,7 @@ export const cities: City[] = [
       { title: 'Main Street presence', body: 'For downtown shops and restaurants: hours, events and what is new this month.' },
       { title: 'Boulder County and beyond', body: 'If you also serve Boulder, Niwot, Berthoud or Firestone, your site can say so.' },
     ],
-    nearby: ['broomfield-co', 'fort-collins-co', 'loveland-co', 'greeley-co', 'denver-co'],
+    nearby: ['boulder-co', 'broomfield-co', 'fort-collins-co', 'loveland-co', 'greeley-co', 'denver-co'],
   },
   {
     slug: 'aurora-co',
@@ -254,7 +254,7 @@ export const cities: City[] = [
       { title: 'Outdoor and recreation', body: 'For businesses tied to Standley Lake, trails or sports: seasons, rentals and what to bring.' },
       { title: 'Quick quotes', body: 'For home services: a short quote request form that works well on a phone.' },
     ],
-    nearby: ['arvada-co', 'broomfield-co', 'denver-co', 'longmont-co'],
+    nearby: ['thornton-co', 'arvada-co', 'broomfield-co', 'denver-co', 'longmont-co'],
   },
   {
     slug: 'broomfield-co',
@@ -270,7 +270,7 @@ export const cities: City[] = [
       { title: 'Between two cities', body: 'If you also serve Boulder, Westminster, Louisville or Thornton, your site can say so plainly.' },
       { title: 'Professional polish', body: 'For consultants, accountants and agencies: a clean, credible site that matches the clients you want.' },
     ],
-    nearby: ['westminster-co', 'arvada-co', 'longmont-co', 'denver-co'],
+    nearby: ['boulder-co', 'westminster-co', 'arvada-co', 'longmont-co', 'denver-co'],
   },
   {
     slug: 'centennial-co',
@@ -540,13 +540,44 @@ export const cities: City[] = [
     ],
     nearby: ['denver-co', 'littleton-co', 'centennial-co', 'aurora-co'],
   },
+  {
+    slug: 'thornton-co',
+    name: 'Thornton',
+    county: 'Adams County',
+    region: 'Denver Metro',
+    intro: [
+      'Thornton is one of the larger cities in the north metro, stretching along I-25 from the edge of Denver toward the Weld County line. It started as a planned suburb in the 1950s and has kept growing north ever since.',
+      'The N Line commuter train now links Thornton to downtown Denver, and new neighborhoods on the north side bring in families who need nearly every local service at once.',
+    ],
+    ideas: [
+      { title: 'New neighborhoods', body: 'For landscapers, fencing, window coverings and cleaners: real photos of your work and a quick quote form for new homeowners.' },
+      { title: 'North metro coverage', body: 'If you also serve Northglenn, Westminster, Brighton or Commerce City, list them so customers there find you.' },
+      { title: 'Family services', body: 'For dentists, daycares, tutors and youth sports: hours, ages served and how to sign up, easy to find on a phone.' },
+    ],
+    nearby: ['westminster-co', 'broomfield-co', 'denver-co', 'arvada-co'],
+  },
+  {
+    slug: 'boulder-co',
+    name: 'Boulder',
+    county: 'Boulder County',
+    region: 'Northern Colorado',
+    intro: [
+      'Boulder is the Boulder County seat, set against the Flatirons and home to the University of Colorado Boulder, the Pearl Street Mall and federal research labs including NIST, NOAA and the National Center for Atmospheric Research.',
+      'It is known for startups, natural and organic food brands and outdoor companies. Customers here research carefully before they buy, and your website is often where that research starts.',
+    ],
+    ideas: [
+      { title: 'Pearl Street and downtown', body: 'For shops, galleries and restaurants: hours, menus and events, with photos that match the care you put into the place.' },
+      { title: 'Explain what makes you different', body: 'Sourcing, materials, certifications and process, laid out clearly for customers who read before they buy.' },
+      { title: 'Students and visitors', body: 'Move-in season, graduation weekends and summer visitors: seasonal hours and offers, updated when you text me.' },
+    ],
+    nearby: ['longmont-co', 'broomfield-co', 'westminster-co'],
+  },
 ]
 
 // Other Colorado cities served (remote service covers the whole state). No page yet; the weekly
 // improvement job adds pages for these over time, moving each one into `cities` above.
 export const plannedCities = [
-  'Thornton',
-  'Boulder', 'Golden', 'Evergreen', 'Commerce City', 'Brighton', 'Erie', 'Windsor', 'Grand Junction', 'Durango',
+  'Golden', 'Evergreen', 'Commerce City', 'Brighton', 'Erie', 'Windsor', 'Grand Junction', 'Durango',
 ]
 
 export const getCity = (slug: string) => cities.find((c) => c.slug === slug)
