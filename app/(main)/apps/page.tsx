@@ -7,13 +7,13 @@ import { apps } from '@/lib/apps'
 import { site } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Apps by Joe Do: Hello Pip, Pocket QR and Lights Out',
+  title: 'Apps by Joe Do: Money Muster, Hello Pip, Pocket QR and Lights Out',
   description:
-    'Apps for iPhone, iPad and Mac built by Joe Do: Hello Pip for toddlers, Pocket QR for QR code signs and safer scanning, and Lights Out for sleep and focus. No accounts, and no personal data collected.',
+    'Apps for iPhone, iPad and Mac built by Joe Do: Money Muster for budgets and net worth, Hello Pip for toddlers, Pocket QR for QR code signs and safer scanning, and Lights Out for sleep and focus. No accounts, and no personal data collected.',
   alternates: { canonical: '/apps' },
   openGraph: {
     title: `Apps by Joe Do | ${site.name}`,
-    description: 'Hello Pip, Pocket QR and Lights Out: small, private apps for iPhone, iPad and Mac.',
+    description: 'Money Muster, Hello Pip, Pocket QR and Lights Out: small, private apps for iPhone, iPad and Mac.',
     url: '/apps',
   },
 }
@@ -57,7 +57,7 @@ export default function AppsPage() {
             When I am not building websites, I build apps for iPhone, iPad and Mac. None of them need an account or
             collect personal data. Everything you do in them stays on your device.
           </p>
-          <ul className="apx-hero-icons">
+          <ul className="apx-hero-icons" style={{ ['--n' as string]: apps.length }}>
             {apps.map((a, i) => (
               <li key={a.slug} style={{ ['--i' as string]: i }}>
                 <a href={`#${a.slug}`}>

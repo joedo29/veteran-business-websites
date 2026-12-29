@@ -136,3 +136,4 @@ SEO work comes first every run, ahead of other items. The main lever is local la
 - 2026-12-28 (weekly run): Added Thornton and Boulder city pages (33 city pages), linked from
   Westminster, Broomfield and Longmont. 8 cities left in `plannedCities`.
 - 2026-12-29: Added `/apps` (Hello Pip, Pocket QR, Lights Out) with SoftwareApplication JSON-LD, in nav, footer and sitemap. Joe to request indexing.
+- 2026-12-29: Added Money Muster to `/apps` (first section, coming to the App Store).

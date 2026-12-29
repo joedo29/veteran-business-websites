@@ -7,7 +7,7 @@ export type AppShot = { src: string; alt: string; w: number; h: number }
 export type App = {
   slug: string
   name: string
-  theme: 'pip' | 'qr' | 'night'
+  theme: 'pip' | 'qr' | 'night' | 'muster'
   tagline: string
   description: string
   meta: string[] // audience, platforms, price
@@ -24,6 +24,38 @@ export type App = {
 const shot = (slug: string, file: string, alt: string, h = 1564): AppShot => ({ src: `/images/apps/${slug}/${file}`, alt, w: 720, h })
 
 export const apps: App[] = [
+  {
+    slug: 'money-muster',
+    name: 'Money Muster',
+    theme: 'muster',
+    tagline: 'Know where every dollar goes.',
+    description:
+      'A free tracker for your income, spending, budgets and net worth. Your entries stay on your iPhone, and the app never connects to your bank.',
+    meta: ['For everyone', 'iPhone', 'Free'],
+    status: 'coming',
+    detailsUrl: 'https://www.soldiertomillionaire.com/apps/money-muster',
+    category: 'FinanceApplication',
+    os: 'iOS',
+    features: [
+      'Shows what is left after spending, for the month or the year',
+      'Adds an expense, income or investment in a few taps',
+      'Monthly budgets, with a bar that turns gold as you get close to the limit',
+      'Tracks what you own, what you owe and your net worth, month by month',
+      'Adds up your subscriptions and can remind you 3 days before each charge',
+      'Locks with Face ID, hides your amounts in public, and exports to PDF or a spreadsheet',
+    ],
+    stage: [
+      shot('money-muster', '3.jpg', 'Money Muster dashboard with spending by category', 1565),
+      shot('money-muster', '1.jpg', 'Money Muster home screen: what is left after spending this month', 1565),
+      shot('money-muster', '6.jpg', 'Money Muster freedom goal estimate for reaching a net worth goal', 1565),
+    ],
+    more: [
+      shot('money-muster', '2.jpg', 'Money Muster adding an expense with a number pad', 1565),
+      shot('money-muster', '4.jpg', 'Money Muster monthly budgets by category', 1565),
+      shot('money-muster', '5.jpg', 'Money Muster assets, debt and net worth chart', 1565),
+      shot('money-muster', '7.jpg', 'Money Muster monthly summary for the year', 1565),
+    ],
+  },
   {
     slug: 'hello-pip',
     name: 'Hello Pip',
