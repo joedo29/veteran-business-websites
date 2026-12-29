@@ -16,6 +16,7 @@ export default function Footer() {
           <Link href="/#process">How It Works</Link>
           <Link href="/about">About Joe</Link>
           <Link href="/service-area">Service Area</Link>
+          <Link href="/apps">Apps</Link>
           <Link href="/contact">Contact</Link>
           <Link href="/privacy">Privacy</Link>
           <a href={site.googleReviewUrl} target="_blank" rel="noopener">Review us on Google ↗</a>

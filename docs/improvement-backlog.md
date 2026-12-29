@@ -135,3 +135,4 @@ SEO work comes first every run, ahead of other items. The main lever is local la
   Highlands Ranch, Denver and Centennial. Breadcrumb structured data on About and Contact.
 - 2026-12-28 (weekly run): Added Thornton and Boulder city pages (33 city pages), linked from
   Westminster, Broomfield and Longmont. 8 cities left in `plannedCities`.
+- 2026-12-29: Added `/apps` (Hello Pip, Pocket QR, Lights Out) with SoftwareApplication JSON-LD, in nav, footer and sitemap. Joe to request indexing.

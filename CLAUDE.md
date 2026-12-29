@@ -9,7 +9,11 @@ Deployed on Vercel from `main`.
   `app/opengraph-image.png`, brand PNGs in `public/brand/`). Wordmark font is JetBrains Mono (`--font-mono`).
 - Fonts are self-hosted from npm (Fontsource) via `app/(main)/fonts.css` and `app/(samples)/fonts.css`.
   Never use `next/font/google`: Google sometimes serves extensionless font URLs and it breaks Vercel builds.
-- Routes: `/`, `/about`, `/contact`, `/privacy`. Contact form posts to `app/api/contact/route.ts`, which delivers
+- Routes: `/`, `/about`, `/contact`, `/privacy`, `/apps`, `/service-area`, `/web-design/<city>-co`.
+- `/apps` showcases Joe's own iPhone/iPad/Mac apps (Apple-style sections, data in `lib/apps.ts`, images in
+  `public/images/apps/<slug>/` copied from soldiertomillionaire.com). Only Pocket QR is on the App Store; keep
+  the others marked "Coming to the App Store" until Joe says they are live.
+- Contact form posts to `app/api/contact/route.ts`, which delivers
   through Gmail SMTP (nodemailer, `GMAIL_USER` + `GMAIL_APP_PASSWORD`), optional Resend and optional Discord
   webhook; it succeeds if any configured channel delivers. Env vars in `.env.local.example`.
 - Two route groups with separate root layouts: `app/(main)` is the marketing site (header, footer,

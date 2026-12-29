@@ -1,0 +1,126 @@
+// Joe's own apps, shown on /apps. Facts come from each app's page on soldiertomillionaire.com
+// (details, support and privacy live there). Screenshots and icons are Joe's, copied from that site into
+// public/images/apps/<slug>/. Keep the status honest: only Pocket QR is on the App Store so far.
+
+export type AppShot = { src: string; alt: string; w: number; h: number }
+
+export type App = {
+  slug: string
+  name: string
+  theme: 'pip' | 'qr' | 'night'
+  tagline: string
+  description: string
+  meta: string[] // audience, platforms, price
+  status: 'available' | 'coming'
+  appStoreUrl?: string
+  detailsUrl: string
+  category: string // schema.org applicationCategory
+  os: string
+  features: string[]
+  stage: AppShot[] // three screens fanned out at the top of the section (middle one in front)
+  more: AppShot[] // the rest, in the swipeable rail
+}
+
+const shot = (slug: string, file: string, alt: string, h = 1564): AppShot => ({ src: `/images/apps/${slug}/${file}`, alt, w: 720, h })
+
+export const apps: App[] = [
+  {
+    slug: 'hello-pip',
+    name: 'Hello Pip',
+    theme: 'pip',
+    tagline: 'Learning that feels like play.',
+    description:
+      'A learning app for toddlers. Pip, a friendly shark in a red wagon, teaches animals, letters, colors, numbers and shapes, and reads short stories out loud.',
+    meta: ['Ages 2 to 3', 'iPhone, iPad and Mac', 'Free'],
+    status: 'coming',
+    detailsUrl: 'https://www.soldiertomillionaire.com/apps/hello-pip',
+    category: 'EducationalApplication',
+    os: 'iOS, iPadOS, macOS',
+    features: [
+      '44 animals, the letters A to Z, the numbers 1 to 10, 10 colors and 10 shapes',
+      'Small games in every lesson: feed the animals, pop bubbles, match, count, paint and trace',
+      'No timers, scores or losing, and a new mix of games every time',
+      'Ten picture-book stories that Pip reads aloud',
+      'Pip says every word out loud, so your child does not need to read',
+      'Works without the internet, and parents can record lessons in their own voice',
+    ],
+    stage: [
+      shot('hello-pip', 'v16-1.jpg', 'Hello Pip letters lesson: learn the letters from A to Z'),
+      shot('hello-pip', 'v16-4.jpg', 'Hello Pip animals lesson with a cartoon elephant: meet 44 cute animals'),
+      shot('hello-pip', 'v16-2.jpg', 'Hello Pip story screen with three bears: listen to ten little stories'),
+    ],
+    more: [
+      shot('hello-pip', 'v16-3.jpg', 'Hello Pip shadow matching game: learn by playing little games'),
+      shot('hello-pip', 'v16-5.jpg', 'Hello Pip savanna map of animal lessons'),
+      shot('hello-pip', 'v16-6.jpg', 'Hello Pip colors lesson'),
+      shot('hello-pip', 'v16-7.jpg', 'Hello Pip numbers lesson: count from one to ten'),
+      shot('hello-pip', 'v16-8.jpg', 'Hello Pip shapes lesson with a triangle'),
+      shot('hello-pip', 'v16-9.jpg', 'Hello Pip bookshelf of picture-book stories'),
+    ],
+  },
+  {
+    slug: 'pocket-qr',
+    name: 'Pocket QR',
+    theme: 'qr',
+    tagline: 'QR signs for your business. Safer scanning for everyone.',
+    description:
+      'Make QR code signs with your logo and colors, print them, and scan codes knowing where each link goes.',
+    meta: ['For everyone', 'iPhone', 'Free'],
+    status: 'available',
+    appStoreUrl: 'https://apps.apple.com/app/id6851747167',
+    detailsUrl: 'https://www.soldiertomillionaire.com/apps/pocket-qr',
+    category: 'UtilitiesApplication',
+    os: 'iOS',
+    features: [
+      'Signs to print for Wi-Fi, menus, reviews and payments',
+      'Seven sign styles, with your business name, logo and colors',
+      'Print a full page, a table card that folds to stand up, or a sheet of stickers',
+      'Shows the full web address and asks before opening any link',
+      'Warns about common tricks, like misspelled big-brand names and shortened links',
+      'Searchable history, favorites and a Home Screen widget that opens the scanner',
+    ],
+    stage: [
+      shot('pocket-qr', 'v12-1.jpg', 'Pocket QR Wi-Fi sign editor with logo and color choices'),
+      shot('pocket-qr', 'v11-5.jpg', 'Pocket QR scanning a QR code sign: scan QR codes and barcodes'),
+      shot('pocket-qr', 'v11-6.jpg', 'Pocket QR warning about a suspicious link before opening it'),
+    ],
+    more: [
+      shot('pocket-qr', 'v12-3.jpg', 'Pocket QR menu sign printed as a folding table card'),
+      shot('pocket-qr', 'v12-2.jpg', 'Pocket QR review sign with style choices'),
+      shot('pocket-qr', 'v12-4.jpg', 'Pocket QR saved signs and codes'),
+      shot('pocket-qr', 'v11-7.jpg', 'Pocket QR scan history with favorites'),
+    ],
+  },
+  {
+    slug: 'lights-out',
+    name: 'Lights Out',
+    theme: 'night',
+    tagline: 'Fall asleep. Wake up. Focus.',
+    description:
+      'Steady sounds to fall asleep to, an alarm to wake up to, and a focus timer for the daytime.',
+    meta: ['For everyone', 'iPhone', 'Free'],
+    status: 'coming',
+    detailsUrl: 'https://www.soldiertomillionaire.com/apps/lights-out',
+    category: 'LifestyleApplication',
+    os: 'iOS',
+    features: [
+      '16 sounds, from white, pink and brown noise to rain, ocean, a fan and a train',
+      'Mix up to three sounds, each with its own volume',
+      'One tap starts your night: your mix, a sleep timer, the alarm and a dim clock',
+      'Wakes you with bells, a harp or birdsong, even on silent (iOS 26 or later)',
+      '20, 45 and 90 minute naps that end with the alarm',
+      'A focus timer with the countdown on your Lock Screen, and no internet needed',
+    ],
+    stage: [
+      shot('lights-out', '1.jpg', 'Lights Out bedtime screen: start bedtime with one tap', 1558),
+      shot('lights-out', '4.jpg', 'Lights Out now playing the Rainy Night mix with sleep timer', 1558),
+      shot('lights-out', '2.jpg', 'Lights Out sounds library: noise, rain and water', 1558),
+    ],
+    more: [
+      shot('lights-out', '3.jpg', 'Lights Out night screen with a dim clock on black', 1558),
+      shot('lights-out', '6.jpg', 'Lights Out saved mixes and starter mixes', 1558),
+      shot('lights-out', '5.jpg', 'Lights Out Home Screen widget playing a mix', 1558),
+      shot('lights-out', '7.jpg', 'Lights Out focus timer on the Lock Screen', 1558),
+    ],
+  },
+]

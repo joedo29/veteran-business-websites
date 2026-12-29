@@ -38,6 +38,7 @@ export const nav = [
   { href: '/#included', label: "What's Included" },
   { href: '/#process', label: 'How It Works' },
   { href: '/#work', label: 'Work' },
+  { href: '/apps', label: 'Apps' },
   { href: '/about', label: 'About' },
   { href: '/#faq', label: 'FAQ' },
 ]
