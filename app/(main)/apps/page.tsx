@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import Reveal from '@/components/Reveal'
+import ScreenRail from '@/components/ScreenRail'
 import { apps } from '@/lib/apps'
 import { site } from '@/lib/site'
 
@@ -103,16 +104,7 @@ export default function AppsPage() {
             ))}
           </Reveal>
 
-          <div className="apx-rail-wrap">
-            <p className="container apx-rail-label">More screens <span aria-hidden="true">→</span></p>
-            <ul className="apx-rail" aria-label={`More ${a.name} screenshots`}>
-              {a.more.map((s) => (
-                <li key={s.src}>
-                  <Image src={s.src} alt={s.alt} width={s.w} height={s.h} sizes="(min-width: 900px) 240px, 52vw" />
-                </li>
-              ))}
-            </ul>
-          </div>
+          <ScreenRail shots={a.more} name={a.name} />
 
           <Reveal className="container apx-features-wrap">
             <h3 className="apx-features-title">What it does</h3>
