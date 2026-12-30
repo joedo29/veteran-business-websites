@@ -7,7 +7,7 @@ export type AppShot = { src: string; alt: string; w: number; h: number }
 export type App = {
   slug: string
   name: string
-  theme: 'pip' | 'qr' | 'night' | 'muster' | 'habit'
+  theme: 'pip' | 'qr' | 'night' | 'muster' | 'habit' | 'scan'
   tagline: string
   description: string
   meta: string[] // audience, platforms, price
@@ -86,6 +86,38 @@ export const apps: App[] = [
       shot('habit-muster', '4.jpg', 'Habit Muster adding a new habit from the starter habits', 1558),
       shot('habit-muster', '5.jpg', 'Habit Muster choosing a drawn icon for a habit', 1558),
       shot('habit-muster', '7.jpg', 'Habit Muster list of habits with schedules and reminder times', 1558),
+    ],
+  },
+  {
+    slug: 'scan-muster',
+    name: 'Scan Muster',
+    theme: 'scan',
+    tagline: 'Paper in. Searchable PDFs out.',
+    description:
+      'Scan paper into PDFs, sign them, and find them later by the words inside. They stay on your iPhone.',
+    meta: ['For everyone', 'iPhone', 'Free'],
+    status: 'coming',
+    detailsUrl: 'https://www.soldiertomillionaire.com/apps/scan-muster',
+    category: 'BusinessApplication',
+    os: 'iOS',
+    features: [
+      'Scans several pages in a row. The camera finds the edges and takes each picture by itself',
+      'Signs with your finger or a typed name, and saves as many signatures as you need',
+      'Finds a document by its name or by the words printed on it',
+      'Sorts documents into colored folders, and lets you copy the text from a page',
+      'Shares a PDF in one tap, or prints it or saves it to Files',
+      'Can lock with Face ID, and works without the internet',
+    ],
+    stage: [
+      shot('scan-muster', '2.jpg', 'Scan Muster signing a lease agreement with a saved signature', 1558),
+      shot('scan-muster', '1.jpg', 'Scan Muster documents library with scanned pages and folders', 1558),
+      shot('scan-muster', '3.jpg', 'Scan Muster search finding a receipt by the word warranty', 1558),
+    ],
+    more: [
+      shot('scan-muster', '4.jpg', 'Scan Muster colored folders for home, receipts and recipes', 1558),
+      shot('scan-muster', '5.jpg', 'Scan Muster viewing a scanned lease with share, sign and text tools', 1558),
+      shot('scan-muster', '6.jpg', 'Scan Muster copying the text found on a scanned page', 1558),
+      shot('scan-muster', '7.jpg', 'Scan Muster saved signatures', 1558),
     ],
   },
   {
