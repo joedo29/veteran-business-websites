@@ -137,3 +137,4 @@ SEO work comes first every run, ahead of other items. The main lever is local la
   Westminster, Broomfield and Longmont. 8 cities left in `plannedCities`.
 - 2026-12-29: Added `/apps` (Hello Pip, Pocket QR, Lights Out) with SoftwareApplication JSON-LD, in nav, footer and sitemap. Joe to request indexing.
 - 2026-12-29: Added Money Muster to `/apps` (first section, coming to the App Store).
+- 2026-12-30: Added Habit Muster to `/apps` (second section, coming to the App Store).

@@ -7,13 +7,13 @@ import { apps } from '@/lib/apps'
 import { site } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Apps by Joe Do: Money Muster, Hello Pip, Pocket QR and Lights Out',
+  title: 'Apps by Joe Do: Money Muster, Habit Muster, Hello Pip and more',
   description:
-    'Apps for iPhone, iPad and Mac built by Joe Do: Money Muster for budgets and net worth, Hello Pip for toddlers, Pocket QR for QR code signs and safer scanning, and Lights Out for sleep and focus. No accounts, and no personal data collected.',
+    'Apps for iPhone, iPad and Mac built by Joe Do: Money Muster for budgets and net worth, Habit Muster for daily habits and streaks, Hello Pip for toddlers, Pocket QR for QR code signs and safer scanning, and Lights Out for sleep and focus. No accounts, and no personal data collected.',
   alternates: { canonical: '/apps' },
   openGraph: {
     title: `Apps by Joe Do | ${site.name}`,
-    description: 'Money Muster, Hello Pip, Pocket QR and Lights Out: small, private apps for iPhone, iPad and Mac.',
+    description: 'Money Muster, Habit Muster, Hello Pip, Pocket QR and Lights Out: small, private apps for iPhone, iPad and Mac.',
     url: '/apps',
   },
 }

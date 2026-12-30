@@ -7,7 +7,7 @@ export type AppShot = { src: string; alt: string; w: number; h: number }
 export type App = {
   slug: string
   name: string
-  theme: 'pip' | 'qr' | 'night' | 'muster'
+  theme: 'pip' | 'qr' | 'night' | 'muster' | 'habit'
   tagline: string
   description: string
   meta: string[] // audience, platforms, price
@@ -54,6 +54,38 @@ export const apps: App[] = [
       shot('money-muster', '4.jpg', 'Money Muster monthly budgets by category', 1565),
       shot('money-muster', '5.jpg', 'Money Muster assets, debt and net worth chart', 1565),
       shot('money-muster', '7.jpg', 'Money Muster monthly summary for the year', 1565),
+    ],
+  },
+  {
+    slug: 'habit-muster',
+    name: 'Habit Muster',
+    theme: 'habit',
+    tagline: 'Show up every day. Watch the streak grow.',
+    description:
+      'Check in on your habits with one tap, see your streaks, and get reminders at the times you pick.',
+    meta: ['For everyone', 'iPhone', 'Free'],
+    status: 'coming',
+    detailsUrl: 'https://www.soldiertomillionaire.com/apps/habit-muster',
+    category: 'HealthApplication',
+    os: 'iOS',
+    features: [
+      'Lists today\u2019s habits on one screen, with one tap to check in and one to undo',
+      'Works for habits you do every day, on certain days, or a number of times a week',
+      'Counts your streaks. Days off never break one, and neither does flying to another time zone',
+      'Starter habits to pick from, such as drinking water, walking, reading and saving money',
+      'Reminds you at the times you set, and stays quiet once you\u2019ve checked in',
+      'Home Screen widgets that check in without opening the app, and it works without the internet',
+    ],
+    stage: [
+      shot('habit-muster', '6.jpg', 'Habit Muster progress screen with check-ins for the last 7 days and streaks', 1558),
+      shot('habit-muster', '1.jpg', 'Habit Muster today screen: one of three habits done, with streaks', 1558),
+      shot('habit-muster', '2.jpg', 'Habit Muster habit detail with a 54-day streak and a calendar', 1558),
+    ],
+    more: [
+      shot('habit-muster', '3.jpg', 'Habit Muster Home Screen widget for checking in', 1558),
+      shot('habit-muster', '4.jpg', 'Habit Muster adding a new habit from the starter habits', 1558),
+      shot('habit-muster', '5.jpg', 'Habit Muster choosing a drawn icon for a habit', 1558),
+      shot('habit-muster', '7.jpg', 'Habit Muster list of habits with schedules and reminder times', 1558),
     ],
   },
   {
