@@ -139,3 +139,4 @@ SEO work comes first every run, ahead of other items. The main lever is local la
 - 2026-12-29: Added Money Muster to `/apps` (first section, coming to the App Store).
 - 2026-12-30: Added Habit Muster to `/apps` (second section, coming to the App Store).
 - 2026-12-30: Added Scan Muster to `/apps` (third section, coming to the App Store).
+- 2026-12-31: Lights Out approved by Apple; `/apps` now links to its App Store page.
