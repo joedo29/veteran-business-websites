@@ -7,7 +7,7 @@ export type AppShot = { src: string; alt: string; w: number; h: number }
 export type App = {
   slug: string
   name: string
-  theme: 'pip' | 'qr' | 'night' | 'muster' | 'habit' | 'scan' | 'tool' | 'photo'
+  theme: 'pip' | 'qr' | 'night' | 'muster' | 'habit' | 'scan' | 'tool' | 'photo' | 'plant'
   tagline: string
   description: string
   meta: string[] // audience, platforms, price
@@ -182,6 +182,23 @@ export const apps: App[] = [
       shot('photo-muster', '5.jpg', 'Photo Muster Quick Clean choosing extra copies and old screenshots', 1558),
       shot('photo-muster', '6.jpg', 'Photo Muster marked items ready to free up 301.3 MB', 1558),
     ],
+  },
+  {
+    // Only the icon and summary are published so far; add screenshots and features when Joe posts them.
+    slug: 'plant-muster',
+    name: 'Plant Muster',
+    theme: 'plant',
+    tagline: 'Snap a plant. Start your journal.',
+    description:
+      'Take a photo of a plant, see what it is likely to be, and keep a journal of the plants you find.',
+    meta: ['For everyone', 'iPhone', 'Free'],
+    status: 'coming',
+    detailsUrl: 'https://www.soldiertomillionaire.com/apps/plant-muster',
+    category: 'LifestyleApplication',
+    os: 'iOS',
+    features: [],
+    stage: [],
+    more: [],
   },
   {
     slug: 'hello-pip',

@@ -620,7 +620,7 @@ h3 { font-size: 26px; margin-bottom: 8px; }
 .apx-hero-title span { background: linear-gradient(90deg, #f5f5f7 0%, var(--gold-light) 55%, var(--gold) 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .apx-hero-lead { max-width: 640px; margin: 22px auto 0; font-size: clamp(17px, 2.4vw, 21px); line-height: 1.5; color: #a1a1a6; }
 .apx-hero-icons { list-style: none; display: grid; grid-template-columns: repeat(var(--n, 3), minmax(0, 96px)); justify-content: center; gap: clamp(12px, 4vw, 44px); margin-top: 44px; }
-@media (max-width: 599px) { .apx-hero-icons { grid-template-columns: repeat(min(var(--n, 3), 4), minmax(0, 84px)); row-gap: 26px; } }
+@media (max-width: 599px) { .apx-hero-icons { grid-template-columns: repeat(min(var(--n, 3), var(--m, 4)), minmax(0, 84px)); row-gap: 26px; } }
 .apx-hero-icons a { display: grid; justify-items: center; gap: 10px; font-size: clamp(12px, 3.4vw, 14px); line-height: 1.25; text-align: center; font-weight: 600; color: #d2d2d7; transition: color .2s; }
 .apx-hero-icons a:hover { color: #fff; }
 .apx-hero-icons img { width: 100%; height: auto; border-radius: 22.5%; box-shadow: 0 18px 40px -12px rgba(0,0,0,0.8), 0 0 0 1px rgba(255,255,255,0.08); transition: transform .3s cubic-bezier(.2,.8,.2,1); animation: apx-float 6s ease-in-out infinite; animation-delay: calc(var(--i) * -2s); }
@@ -640,6 +640,7 @@ h3 { font-size: 26px; margin-bottom: 8px; }
   linear-gradient(180deg, #fdf8e8 0%, #f7ecc8 100%); }
 .apx-tool .apx-status, .apx-tool .apx-link { color: #3e6a28; }
 .apx-photo { background: linear-gradient(180deg, #fdf3f4 0%, #f7e2e6 100%); --apx-accent: #b43a5c; }
+.apx-plant { background: linear-gradient(180deg, #effaf3 0%, #d9f0e2 100%); --apx-accent: #2f7d4f; }
 .apx-habit { background: linear-gradient(180deg, #f6f3fc 0%, #ebe4f8 100%); --apx-accent: #5b3fc4; }
 .apx-night { background: radial-gradient(120% 70% at 50% 0%, #2a1f5c 0%, #0b0820 45%, #000 100%); --apx-text: #f5f5f7; --apx-muted: #a1a1a6; --apx-accent: #a99bff; --apx-tile: rgba(255,255,255,0.06); --apx-shadow: 0 30px 70px -20px rgba(120,100,255,0.35); }
 

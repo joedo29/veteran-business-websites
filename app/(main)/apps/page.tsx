@@ -9,11 +9,11 @@ import { site } from '@/lib/site'
 export const metadata: Metadata = {
   title: 'Apps by Joe Do: Money Muster, Habit Muster, Scan Muster and more',
   description:
-    'Apps for iPhone, iPad and Mac built by Joe Do: Money Muster for budgets and net worth, Habit Muster for daily habits and streaks, Scan Muster for scanning and signing documents, Tool Muster for measuring and materials, Photo Muster for freeing up photo storage, Hello Pip for toddlers, Pocket QR for QR code signs and safer scanning, and Lights Out for sleep and focus. No accounts, and no personal data collected.',
+    'Apps for iPhone, iPad and Mac built by Joe Do: Money Muster for budgets and net worth, Habit Muster for daily habits and streaks, Scan Muster for scanning and signing documents, Tool Muster for measuring and materials, Photo Muster for freeing up photo storage, Plant Muster for identifying plants, Hello Pip for toddlers, Pocket QR for QR code signs and safer scanning, and Lights Out for sleep and focus. No accounts, and no personal data collected.',
   alternates: { canonical: '/apps' },
   openGraph: {
     title: `Apps by Joe Do | ${site.name}`,
-    description: 'Money Muster, Habit Muster, Scan Muster, Tool Muster, Photo Muster, Hello Pip, Pocket QR and Lights Out: small, private apps for iPhone, iPad and Mac.',
+    description: 'Money Muster, Habit Muster, Scan Muster, Tool Muster, Photo Muster, Plant Muster, Hello Pip, Pocket QR and Lights Out: small, private apps for iPhone, iPad and Mac.',
     url: '/apps',
   },
 }
@@ -57,7 +57,7 @@ export default function AppsPage() {
             When I am not building websites, I build apps for iPhone, iPad and Mac. None of them need an account or
             collect personal data. Everything you do in them stays on your device.
           </p>
-          <ul className="apx-hero-icons" style={{ ['--n' as string]: apps.length }}>
+          <ul className="apx-hero-icons" style={{ ['--n' as string]: apps.length, ['--m' as string]: apps.length % 4 !== 0 && apps.length % 3 === 0 ? 3 : 4 }}>
             {apps.map((a, i) => (
               <li key={a.slug} style={{ ['--i' as string]: i }}>
                 <a href={`#${a.slug}`}>
@@ -96,24 +96,28 @@ export default function AppsPage() {
             </div>
           </Reveal>
 
-          <Reveal className="apx-stage">
-            {a.stage.map((s, i) => (
-              <figure key={s.src} className={`apx-shot apx-shot-${i}`}>
-                <Image src={s.src} alt={s.alt} width={s.w} height={s.h} sizes="(min-width: 900px) 300px, 46vw" />
-              </figure>
-            ))}
-          </Reveal>
-
-          <ScreenRail shots={a.more} name={a.name} />
-
-          <Reveal className="container apx-features-wrap">
-            <h3 className="apx-features-title">What it does</h3>
-            <ul className="apx-features">
-              {a.features.map((f, i) => (
-                <li key={f} style={{ ['--i' as string]: i }}>{f}</li>
+          {a.stage.length > 0 && (
+            <Reveal className="apx-stage">
+              {a.stage.map((s, i) => (
+                <figure key={s.src} className={`apx-shot apx-shot-${i}`}>
+                  <Image src={s.src} alt={s.alt} width={s.w} height={s.h} sizes="(min-width: 900px) 300px, 46vw" />
+                </figure>
               ))}
-            </ul>
-          </Reveal>
+            </Reveal>
+          )}
+
+          {a.more.length > 0 && <ScreenRail shots={a.more} name={a.name} />}
+
+          {a.features.length > 0 && (
+            <Reveal className="container apx-features-wrap">
+              <h3 className="apx-features-title">What it does</h3>
+              <ul className="apx-features">
+                {a.features.map((f, i) => (
+                  <li key={f} style={{ ['--i' as string]: i }}>{f}</li>
+                ))}
+              </ul>
+            </Reveal>
+          )}
         </section>
       ))}
 
