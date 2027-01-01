@@ -9,7 +9,7 @@ import { site } from '@/lib/site'
 export const metadata: Metadata = {
   title: 'Apps by Joe Do: Money Muster, Habit Muster, Scan Muster and more',
   description:
-    'Apps for iPhone, iPad and Mac built by Joe Do: Money Muster for budgets and net worth, Habit Muster for daily habits and streaks, Scan Muster for scanning and signing documents, Tool Muster for measuring and materials, Photo Muster for freeing up photo storage, Plant Muster for identifying plants, Hello Pip for toddlers, Pocket QR for QR code signs and safer scanning, and Lights Out for sleep and focus. No accounts, and no personal data collected.',
+    'Apps for iPhone, iPad and Mac built by Joe Do: Money Muster for budgets and net worth, Habit Muster for daily habits and streaks, Scan Muster for scanning and signing documents, Tool Muster for measuring and materials, Photo Muster for freeing up photo storage, Plant Muster for identifying plants, Hello Pip for toddlers, Pocket QR for QR code signs and safer scanning, and Lights Out for sleep and focus. No accounts, ads or tracking.',
   alternates: { canonical: '/apps' },
   openGraph: {
     title: `Apps by Joe Do | ${site.name}`,
@@ -54,8 +54,8 @@ export default function AppsPage() {
             <span>made with care.</span>
           </h1>
           <p className="apx-hero-lead">
-            When I am not building websites, I build apps for iPhone, iPad and Mac. None of them need an account or
-            collect personal data. Everything you do in them stays on your device.
+            When I am not building websites, I build apps for iPhone, iPad and Mac. None of them need an account, show
+            ads or track you, and each app&rsquo;s privacy page says exactly what stays on your device.
           </p>
           <ul className="apx-hero-icons" style={{ ['--n' as string]: apps.length, ['--m' as string]: apps.length % 4 !== 0 && apps.length % 3 === 0 ? 3 : 4 }}>
             {apps.map((a, i) => (

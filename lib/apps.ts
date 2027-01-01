@@ -184,7 +184,6 @@ export const apps: App[] = [
     ],
   },
   {
-    // Only the icon and summary are published so far; add screenshots and features when Joe posts them.
     slug: 'plant-muster',
     name: 'Plant Muster',
     theme: 'plant',
@@ -196,9 +195,26 @@ export const apps: App[] = [
     detailsUrl: 'https://www.soldiertomillionaire.com/apps/plant-muster',
     category: 'LifestyleApplication',
     os: 'iOS',
-    features: [],
-    stage: [],
-    more: [],
+    features: [
+      'Suggests up to three plants for each photo, with common and scientific names and how sure the match is',
+      'Calls a weak match weak, so you know when it is only a guess',
+      'Keeps every photo in a journal by month, with your own notes and search',
+      'Light, water and soil notes for about 290 common plants, from the North Carolina State University plant guide',
+      'Reminds you to water, feed, turn or repot your plants on the days you pick',
+      'Asks before any photo is sent to be identified. The journal, notes and reminders work without the internet',
+    ],
+    stage: [
+      shot('plant-muster', '1.jpg', 'Plant Muster identify screen with take photo and choose photo buttons', 1565),
+      shot('plant-muster', '2.jpg', 'Plant Muster match result: Swiss cheese plant, 91 percent, strong match', 1565),
+      shot('plant-muster', '3.jpg', 'Plant Muster my plants with a watering reminder for today', 1565),
+    ],
+    more: [
+      shot('plant-muster', '4.jpg', 'Plant Muster care notes for light, water, soil and temperature', 1565),
+      shot('plant-muster', '5.jpg', 'Plant Muster journal of plant photos by month', 1565),
+      shot('plant-muster', '6.jpg', 'Plant Muster tips for taking a photo that can be identified', 1565),
+      shot('plant-muster', '7.jpg', 'Plant Muster before you send screen explaining what leaves the iPhone', 1565),
+      shot('plant-muster', '8.jpg', 'Plant Muster identify screen in dark mode', 1565),
+    ],
   },
   {
     slug: 'hello-pip',

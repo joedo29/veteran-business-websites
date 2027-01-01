@@ -143,3 +143,4 @@ SEO work comes first every run, ahead of other items. The main lever is local la
 - 2027-01-01: Added Tool Muster and Photo Muster to `/apps` (after Scan Muster, coming to the App Store).
 - 2027-01-01: Habit Muster approved by Apple; `/apps` now links to its App Store page.
 - 2027-01-01: Added Plant Muster to `/apps` (icon and summary only; add screenshots and features once published on soldiertomillionaire.com).
+- 2027-01-01: Plant Muster screenshots and features added to `/apps`; /apps intro reworded since Plant Muster sends photos to identify them (with permission).
