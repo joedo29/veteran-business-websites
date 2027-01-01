@@ -7,7 +7,7 @@ export type AppShot = { src: string; alt: string; w: number; h: number }
 export type App = {
   slug: string
   name: string
-  theme: 'pip' | 'qr' | 'night' | 'muster' | 'habit' | 'scan'
+  theme: 'pip' | 'qr' | 'night' | 'muster' | 'habit' | 'scan' | 'tool' | 'photo'
   tagline: string
   description: string
   meta: string[] // audience, platforms, price
@@ -118,6 +118,68 @@ export const apps: App[] = [
       shot('scan-muster', '5.jpg', 'Scan Muster viewing a scanned lease with share, sign and text tools', 1558),
       shot('scan-muster', '6.jpg', 'Scan Muster copying the text found on a scanned page', 1558),
       shot('scan-muster', '7.jpg', 'Scan Muster saved signatures', 1558),
+    ],
+  },
+  {
+    slug: 'tool-muster',
+    name: 'Tool Muster',
+    theme: 'tool',
+    tagline: 'Measure it. Figure it. Keep it with the job.',
+    description:
+      'A free toolbox for building and fixing things. Level, measure, work out materials, and keep it all with the job.',
+    meta: ['For everyone', 'iPhone', 'Free'],
+    status: 'coming',
+    detailsUrl: 'https://www.soldiertomillionaire.com/apps/tool-muster',
+    category: 'UtilitiesApplication',
+    os: 'iOS',
+    features: [
+      'Level, angle finder, protractor, on-screen ruler and compass',
+      'AR tape that estimates length, height and area through the camera',
+      'Calculator for feet, inches and fractions, with a history you can reuse',
+      'Material calculators for concrete, drywall, paint, flooring, decks, roofing, stairs and more',
+      'Jobs that keep measurements, photos you can draw on, notes and hours together',
+      'Material lists to send as text or PDF, and it works without the internet',
+    ],
+    stage: [
+      shot('tool-muster', '3.jpg', 'Tool Muster level reading 0.4 degrees', 1565),
+      shot('tool-muster', '1.jpg', 'Tool Muster home screen with level, angle finder, AR tape and ruler', 1565),
+      shot('tool-muster', '2.jpg', 'Tool Muster concrete calculator showing cubic yards and bags', 1565),
+    ],
+    more: [
+      shot('tool-muster', '5.jpg', 'Tool Muster angle finder with roof pitch and grade', 1565),
+      shot('tool-muster', '4.jpg', 'Tool Muster sound level estimate with a hearing protection warning', 1565),
+      shot('tool-muster', '6.jpg', 'Tool Muster favorites in dark mode: AR tape, length calculator, jobs and paint', 1565),
+    ],
+  },
+  {
+    slug: 'photo-muster',
+    name: 'Photo Muster',
+    theme: 'photo',
+    tagline: 'Free up space. Keep what matters.',
+    description:
+      'Find the extra copies in your photo library, swipe through the rest, and free up space. You confirm everything before it is deleted.',
+    meta: ['For everyone', 'iPhone', 'Free'],
+    status: 'coming',
+    detailsUrl: 'https://www.soldiertomillionaire.com/apps/photo-muster',
+    category: 'UtilitiesApplication',
+    os: 'iOS',
+    features: [
+      'Finds exact duplicates and very similar photos, and suggests the best one to keep',
+      'Lists screenshots, screen recordings, blurry photos and your largest videos, each with its size',
+      'Reviews a month at a time: swipe left to mark, right to keep, and undo any choice',
+      'Quick Clean gathers extra copies and old screenshots in one place. It only marks them',
+      'Deletes nothing until you confirm, and then your iPhone asks once more',
+      'Deleted items go to Recently Deleted in Photos, where you can bring them back for about 30 days',
+    ],
+    stage: [
+      shot('photo-muster', '3.jpg', 'Photo Muster review screen: swipe left to mark, right to keep', 1558),
+      shot('photo-muster', '1.jpg', 'Photo Muster storage screen with space freed and photo library size', 1558),
+      shot('photo-muster', '2.jpg', 'Photo Muster swiping through December photos with mark and keep buttons', 1558),
+    ],
+    more: [
+      shot('photo-muster', '4.jpg', 'Photo Muster similar photos grouped with the best one suggested', 1558),
+      shot('photo-muster', '5.jpg', 'Photo Muster Quick Clean choosing extra copies and old screenshots', 1558),
+      shot('photo-muster', '6.jpg', 'Photo Muster marked items ready to free up 301.3 MB', 1558),
     ],
   },
   {
