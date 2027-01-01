@@ -1,6 +1,6 @@
 // Joe's own apps, shown on /apps. Facts come from each app's page on soldiertomillionaire.com
 // (details, support and privacy live there). Screenshots and icons are Joe's, copied from that site into
-// public/images/apps/<slug>/. Keep the status honest: only Pocket QR and Lights Out are on the App Store so far.
+// public/images/apps/<slug>/. Keep the status honest: only Pocket QR, Lights Out and Habit Muster are on the App Store so far.
 
 export type AppShot = { src: string; alt: string; w: number; h: number }
 
@@ -64,7 +64,8 @@ export const apps: App[] = [
     description:
       'Check in on your habits with one tap, see your streaks, and get reminders at the times you pick.',
     meta: ['For everyone', 'iPhone', 'Free'],
-    status: 'coming',
+    status: 'available',
+    appStoreUrl: 'https://apps.apple.com/app/id6854162694',
     detailsUrl: 'https://www.soldiertomillionaire.com/apps/habit-muster',
     category: 'HealthApplication',
     os: 'iOS',
