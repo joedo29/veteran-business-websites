@@ -11,7 +11,7 @@ Deployed on Vercel from `main`.
   Never use `next/font/google`: Google sometimes serves extensionless font URLs and it breaks Vercel builds.
 - Routes: `/`, `/about`, `/contact`, `/privacy`, `/apps`, `/service-area`, `/web-design/<city>-co`.
 - `/apps` showcases Joe's own iPhone/iPad/Mac apps (Apple-style sections, data in `lib/apps.ts`, images in
-  `public/images/apps/<slug>/` copied from soldiertomillionaire.com). Only Pocket QR and Lights Out are on the App Store;
+  `public/images/apps/<slug>/` copied from soldiertomillionaire.com). Only Pocket QR, Lights Out and Habit Muster are on the App Store;
   keep the others marked "Coming to the App Store" until Joe says they are live.
 - Contact form posts to `app/api/contact/route.ts`, which delivers
   through Gmail SMTP (nodemailer, `GMAIL_USER` + `GMAIL_APP_PASSWORD`), optional Resend and optional Discord
